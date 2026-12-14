@@ -1,0 +1,47 @@
+{
+  "script_version": "SOFC_OTM_CCS_0D_OPEN_SOURCE_V1_0_8",
+  "mode": "FULL",
+  "hard_validation_pass": true,
+  "hard_validation_table": [
+    {
+      "Gate": "OTM_Standalone",
+      "Type": "HARD",
+      "Pass": true,
+      "Metric": "3/3 cases",
+      "Publication_Eligible": true
+    },
+    {
+      "Gate": "Integrated_Mass",
+      "Type": "HARD",
+      "Pass": true,
+      "Metric": "max=1.313e-05%",
+      "Publication_Eligible": true
+    },
+    {
+      "Gate": "Integrated_Elements",
+      "Type": "HARD",
+      "Pass": true,
+      "Metric": "max=0.0001066%",
+      "Publication_Eligible": true
+    },
+    {
+      "Gate": "Integrated_Energy",
+      "Type": "HARD",
+      "Pass": true,
+      "Metric": "max=0.0001528%",
+      "Publication_Eligible": true
+    },
+    {
+      "Gate": "Physical_Feasibility",
+      "Type": "HARD",
+      "Pass": true,
+      "Metric": "PASS=18/18",
+      "Publication_Eligible": true
+    }
+  ],
+  "baseline_pass_cases": 18,
+  "baseline_total_cases": 18,
+  "pareto_points": 67,
+  "knee_points": 3,
+  "provenance_note": "Derived from original final status; machine-local path omitted. Recorded checks are numerical, not independent experimental validation."
+}

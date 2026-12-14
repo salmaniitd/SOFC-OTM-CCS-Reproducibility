@@ -1,0 +1,11 @@
+Gate,Type,Pass,Metric,Publication_Eligible
+Reforming_Methane,SOFT_INTERNAL_QA,False,R2=0.9994; MAPE=12.00%,False
+Reforming_Biogas,SOFT_INTERNAL_QA,True,R2=0.9994; MAPE=7.35%,False
+Reforming_Propane,SOFT_INTERNAL_QA,False,R2=0.9989; MAPE=13.83%,False
+Carbon_Risk_Internal,SAFETY_QA,True,Accuracy=0.9796; FNR=0.0000,False
+OTM_Standalone,HARD,True,3/3 cases,True
+SOFC_Polarization_Internal,SOFT_INTERNAL_QA,False,R2=0.9817; RMSE=0.0172 V,False
+Integrated_Mass,HARD,True,max=1.313e-05%,True
+Integrated_Elements,HARD,True,max=0.0001066%,True
+Integrated_Energy,HARD,True,max=0.0001528%,True
+Physical_Feasibility,HARD,True,PASS=18/18,True

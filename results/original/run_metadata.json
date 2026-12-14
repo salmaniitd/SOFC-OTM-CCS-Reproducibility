@@ -1,0 +1,27 @@
+{
+  "script_version": "SOFC_OTM_CCS_0D_OPEN_SOURCE_V1_0_8",
+  "timestamp": "2026-09-04T19:06:16.536565",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "excel_sha256": "f07ec8831895a8af656aedc258ba9933362935d739581b84c878a9f286e8298d",
+  "omr_upstream_repository": "KabitGit/Ideal-Equilibrium-Oxygen-Membrane-Reactor",
+  "omr_upstream_commit": "bfab7f264b9a768532c30353ec63c30a7eba85ed",
+  "versions": {
+    "python": "3.10.21 | packaged by conda-forge | (main, Aug 21 2026, 22:38:44) [MSC v.1944 64 bit (AMD64)]",
+    "numpy": "2.2.6",
+    "scipy": "1.15.2",
+    "pandas": "2.3.3",
+    "cantera": "3.1.0",
+    "CoolProp": "6.7.0",
+    "tespy": "0.8.0",
+    "pymoo": "0.6.2",
+    "SALib": "1.5.2",
+    "pyomo": "6.10.1",
+    "matplotlib": "3.10.9",
+    "openpyxl": "3.1.5",
+    "OMR_model_sha256": "2aa3b4494a1451eda8e373ab465ca360dc05a6fd2a278501bd4520ba2d0aee65",
+    "OMR_Simulate_OMR_available": "True",
+    "GRI30_species": "53"
+  },
+  "biogas_fossil_carbon_fraction": 0.0,
+  "provenance_note": "Derived from original run manifest; machine-local paths omitted. Source and input hashes retained."
+}

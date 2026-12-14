@@ -1,0 +1,19 @@
+{
+  "baseline_script_sha256": "b6c6575bee326c40b97f3cbc43039b083bf897b67a3fc1e06036d3c3da15a37b",
+  "input_workbook_sha256": "f07ec8831895a8af656aedc258ba9933362935d739581b84c878a9f286e8298d",
+  "original_results_sha256": "d1d82709076c7a857c02c9cb4a252bd86408efcaaa40b4d4c680ced0f5406e48",
+  "public_results_sha256": "40909a2444a40eb9b0593accde24815e8e4b3e7f7d26658f98280935028b35af",
+  "public_results_metadata_changes": [
+    "Run_Summary!D2: machine-local input path replaced with input filename",
+    "Environment!B14: machine-local OMR path replaced with module filename"
+  ],
+  "public_results_cell_verification": "Compared all workbook cell values; only the two path cells differ.",
+  "upstream_omr_repository": "https://github.com/KabitGit/Ideal-Equilibrium-Oxygen-Membrane-Reactor",
+  "upstream_omr_commit": "bfab7f264b9a768532c30353ec63c30a7eba85ed",
+  "upstream_omr_git_blob_sha1": "9d3f0b62a17c8e7a2439855ffc13096e88bcc9e8",
+  "upstream_omr_sha256": "2aa3b4494a1451eda8e373ab465ca360dc05a6fd2a278501bd4520ba2d0aee65",
+  "upstream_omr_verification": "Pinned OMR_model.py bytes retrieved via GitHub connector; SHA-256 matches recorded original installed module.",
+  "run_mode": "FULL",
+  "run_started": "2026-09-04",
+  "note": "Original source and input unchanged. Archived outputs are not new model executions."
+}
