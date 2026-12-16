@@ -1,0 +1,4 @@
+fuel,captured_co2_kg_h,uncaptured_process_co2_kg_h,uncaptured_heater_co2_kg_h,process_capture_pct,plant_capture_pct,dry_co2_purity_pct,gross_direct_intensity_kg_kwh,fossil_direct_emissions_kg_h,biogenic_direct_emissions_kg_h
+Methane,19.751,1.56e-5,0,99.999921,99.999921,99.999525,2.26e-7,1.56e-5,0
+Biogas,32.918,3.35e-5,0,99.999898,99.999898,99.999509,5.19e-7,0,3.35e-5
+Propane,23.254,2.09e-5,0,99.999910,99.999910,99.999544,3.14e-7,2.09e-5,0
