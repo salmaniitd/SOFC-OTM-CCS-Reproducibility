@@ -1,57 +1,45 @@
-# Fuel-dependent SOFC–OTM–CCS reproducibility
+# Fuel-dependent SOFC–OTM–CCS | Computational research archive
 
-Historical steady-state zero-dimensional (0D) model comparing methane, 60/40 biogas and propane at equal 100 kW fresh-fuel LHV input. The integrated framework couples equilibrium reforming, SOFC electrochemistry, thermodynamic carbon activity, upstream oxygen membrane reactor (OMR), oxy-combustion, CO₂ conditioning, heat recovery and techno-economics.
+Steady-state zero-dimensional system modelling of methane, biogas and propane at a common 100 kW fresh-fuel LHV input, integrating reforming, electrochemistry, oxygen transport membranes, carbon capture and techno-economics.
 
-**Scientific status:** This repository archives the original computational study (V1.0.8). Its SOFC/reforming/coking model-development datasets are not independent experimental measurements. The results support comparative model screening, not validated absolute plant predictions or commercial design claims. See [data provenance](docs/DATA_PROVENANCE.md) and [independent benchmark plan](docs/BENCHMARK_PROTOCOL.md).
+## Choose the study version
 
-## Quick start
+| Version | Purpose | Availability |
+|---|---|---|
+| [V1.0.8 — historical archive](versions/v1.0.8/) | Original computational study | Original model, inputs, results and audit tools preserved |
+| [V1.1.0 — revised study](versions/v1.1.0/) | Revised model and expanded comparative assessment | Partial archive: selected summary datasets; executable model and raw records pending |
 
-After cloning, run a dependency-free audit using Python 3:
+The versions are not interchangeable. V1.1.0 changes the electrochemical representation, heat integration and reference-plant economics. Numerical differences are not controlled improvements attributable to a single change.
+
+## Selected results
+
+| Version / OTM knee | Methane | Biogas | Propane |
+|---|---:|---:|---:|
+| V1.0.8 screening feasible / 300 | 201 | 261 | 199 |
+| V1.1.0 screening feasible / 300 | 160 | 143 | 128 |
+| V1.0.8 net electrical efficiency (%) | 41.10 | 39.09 | 39.97 |
+| V1.1.0 net electrical efficiency (%) | 68.87 | 64.50 | 66.35 |
+
+V1.1.0 summary results are transcribed from the revised supplementary material, not independently reproduced here. See [provenance and archive completion status](versions/v1.1.0/PROVENANCE.md). The study is under review; the results support comparative model screening rather than validated commercial plant predictions.
+
+## Reproduce the historical archive
 
 ```bash
+git clone https://github.com/salmaniitd/SOFC-OTM-CCS-Reproducibility.git
+cd SOFC-OTM-CCS-Reproducibility
+git checkout v1.0.8-archive
 python tools/check_archive.py
 ```
 
-This verifies hashes, 18 baseline cases, 900 screening cases (661 feasible), 67 pooled Pareto points, three knee points, original CCA/efficiency arithmetic and recorded QA gates. It does not execute the physical model.
+The frozen historical branch preserves the original checksum manifest, source, data and instructions. Use its README for environment setup and model execution. Do not run the historical model expecting V1.1.0 results.
 
-For full computational reproduction, follow [environment reconstruction](environment/README.md). Then run:
+## Repository organization
 
-```bash
-python tools/check_environment.py
-python tools/run_baseline.py --mode SMOKE
-```
-
-Use `--mode FULL` only when ready for the original full campaign. The historical serial run took approximately 48 hours. New output is stored in a timestamped `local_runs/` folder; the archive remains untouched. The historical source defaults to FULL when called directly without arguments, so use the safe wrapper. The environment reconstruction and fresh full physics run have not yet been tested on a clean independent machine.
-
-## Archived results
-
-| Original result | Methane | Biogas | Propane |
-|---|---:|---:|---:|
-| Feasible cases / 300 | 201 | 261 | 199 |
-| Knee net electrical efficiency (%) | 41.10 | 39.09 | 39.97 |
-| Knee active membrane area (m²) | 16.36 | 12.67 | 26.78 |
-| Knee CCA (USD/tCO₂) | 40.48 | 38.90 | 53.12 |
-
-Near-complete CO₂ capture refers to the process stream, not the whole plant. Supplementary heating and its uncaptured emissions remain part of the historical energy and emissions accounting. The original lumped heat recovery does not explicitly resolve heat exchanger temperature matching. These limitations should be addressed in future model development, not concealed by replacing historical results.
-
-## Repository map
-
-- `SOFC_OTM_CCS_0D_OPEN_SOURCE_V1_0_8.py`: immutable historical model.
-- `SOFC_External_Data_Robust_V8_0D_READY.xlsx`: exact original model input.
-- `results/original/`: archived full results workbook, CSVs, figures and run provenance.
-- `environment/`: recorded environment and pinned direct dependencies.
-- `tools/`: archive audit, upstream OMR retrieval, environment checks and safe run launcher.
-- `docs/`: evidence classification and benchmark development protocol.
-- `validation/`: empty independent-dataset register, not a validated data collection.
-
-## Upstream OMR
-
-The original dependency is Bittner et al.'s OMR model (DOI 10.1016/j.memsci.2023.121955). The pinned upstream repository is [KabitGit/Ideal-Equilibrium-Oxygen-Membrane-Reactor](https://github.com/KabitGit/Ideal-Equilibrium-Oxygen-Membrane-Reactor), commit `bfab7f264b9a768532c30353ec63c30a7eba85ed`. The exact pinned `OMR_model.py` was retrieved and its SHA-256 verified against the historical installed module: `2aa3b4494a1451eda8e373ab465ca360dc05a6fd2a278501bd4520ba2d0aee65`. `python tools/install_omr.py` retrieves the same file, refuses a hash mismatch and does not overwrite a different local file. A local copy of the verified file may alternatively be passed to the helper. Upstream licensing is separate from this study's code and data.
-
-## Development policy
-
-Preserve the historical baseline on `main` and tag `v1.0.8`; conduct independent experimental validation and benchmark development on `benchmark-development`. Do not silently refit, relabel synthetic inputs as measurements or overwrite archived findings. Document model changes, independent tests, failures and computational budgets. No new optimization has been executed as part of this repository preparation.
+- `versions/v1.0.8/`: historical version entry point.
+- `versions/v1.1.0/`: revised study entry point, provenance and summary data.
+- Original root model, workbook, `results/original/`, `environment/`, `tools/`, `docs/` and `validation/`: preserved historical content.
 
 ## Citation and reuse
 
-Reference the study's authors and the exact repository commit/tag when using this archive; the manuscript is under review, not represented here as published. The original source/input remain unchanged, with the archived result workbook redacted only for two local path metadata cells. Consult the authors and third-party source terms for redistribution and reuse. Public visibility does not itself grant an open-source or data license.
+Cite the study authors and exact repository commit or version. Public availability does not itself grant a reuse license. Third-party code and experimental data remain subject to their respective terms. The pinned upstream OMR dependency is documented in the historical archive.
+
