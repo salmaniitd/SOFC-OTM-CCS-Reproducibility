@@ -1,0 +1,4 @@
+fuel,cases,v108_feasible,v110_feasible,v110_feasible_pct,pre_reformer_carbon_fail,anode_carbon_fail,dry_co2_purity_fail,positive_net_power_fail,cell_voltage_low_fail,current_density_limit_fail
+Methane,300,201,160,53.333,86,77,38,28,8,5
+Biogas,300,261,143,47.667,111,53,6,47,9,6
+Propane,300,199,128,42.667,120,98,23,34,10,5
