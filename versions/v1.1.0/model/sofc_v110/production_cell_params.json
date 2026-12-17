@@ -1,0 +1,76 @@
+{
+  "version": "SOFC_OTM_CCS_0D_FUEL_REVISION_V1_1_0",
+  "params": {
+    "s_ohm": 0.7179269895544154,
+    "s_an": 1.2445470942875685,
+    "s_cat": 2.5643019990925873,
+    "psi_an": 0.0296158635182577
+  },
+  "fixed_published": "Leonide 2010 (KIT) Table 12: a=-0.10, b=0.33, m=0.22, alpha_an=0.59, alpha_cat=0.65, E_ohm=90.31, E_an=105.04, E_cat=139.86 kJ/mol, B_ohm, gamma_an/cat per K, psi_cat=0.022, L_an=1 mm, L_cat=45 um, r_pore=600 nm",
+  "calibration_data": "Del Zotto et al. 2021 DATA 2 (Zenodo 10.5281/zenodo.5763484), 24 measured curves, 543 points j>0, 700-800 C, dry H2/N2 (humidity anchored to each measured OCV)",
+  "method": "least squares on cell voltage (equipotential 1-D, n_u=11); grouped hold-out folds by whole temperature and by dilute-H2 curves; FULL fit used for production",
+  "gauss_newton_95CI": {
+    "s_ohm": {
+      "value": 0.7179269895544154,
+      "lo95": 0.6001395934184994,
+      "hi95": 0.8588321250306926
+    },
+    "s_an": {
+      "value": 1.2445470942875685,
+      "lo95": 1.0849539007247877,
+      "hi95": 1.4276159280729916
+    },
+    "s_cat": {
+      "value": 2.5643019990925873,
+      "lo95": 1.6675188140425186,
+      "hi95": 3.943370645761466
+    },
+    "psi_an": {
+      "value": 0.0296158635182577,
+      "lo95": 0.02961313732305921,
+      "hi95": 0.029618589964430616
+    }
+  },
+  "fold_params": {
+    "LOTO_700": {
+      "s_ohm": 0.6984487115144506,
+      "s_an": 1.323963499226279,
+      "s_cat": 1.429748714997574,
+      "psi_an": 0.0291217505353462
+    },
+    "LOTO_750": {
+      "s_ohm": 0.7322263268838011,
+      "s_an": 1.2356564702793387,
+      "s_cat": 2.646237156154119,
+      "psi_an": 0.029567453337266906
+    },
+    "LOTO_800": {
+      "s_ohm": 0.663477785865867,
+      "s_an": 1.2076197815503518,
+      "s_cat": 2.3356986826410955,
+      "psi_an": 0.029566080227322697
+    },
+    "HOLDOUT_dilute_H2": {
+      "s_ohm": 0.9275185651208712,
+      "s_an": 1.0617816171121242,
+      "s_cat": 19.999999575272202,
+      "psi_an": 0.03327815270483461
+    },
+    "FULL": {
+      "s_ohm": 0.7179269895544154,
+      "s_an": 1.2445470942875685,
+      "s_cat": 2.5643019990925873,
+      "psi_an": 0.0296158635182577
+    }
+  },
+  "cross_validation_test_RMSE_mV": {
+    "LOTO_700": 13.03,
+    "LOTO_750": 10.35,
+    "LOTO_800": 9.75,
+    "HOLDOUT_dilute_H2": 29.17
+  },
+  "notes": [
+    "s_cat weakly identifiable (hits 20 in HOLDOUT_dilute fold); GN CI underestimates nonlinear uncertainty; use fold spread for UQ",
+    "button-cell holder includes Ni/Ag mesh current collection; ASR_extra (stack contact) = 0 in base, varied in UQ"
+  ]
+}
