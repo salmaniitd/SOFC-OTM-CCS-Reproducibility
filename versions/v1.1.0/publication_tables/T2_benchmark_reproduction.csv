@@ -1,0 +1,7 @@
+benchmark,target,result,verdict,file
+R1 KIT stationary SOFC model (Leonide 2010),Table 13 simulated voltages,KIT-R max 1.7 mV; printed parameters max 9.8 mV,reproduced,04_REFERENCE_MODEL_REPRODUCTION/R1_KIT_SOFC/
+R2 Cantera SOFC example (v3.1.0),OCV,1.13757685 V reproduced; V1.0.8 Nernst routine agrees to 1.4e-9 V,reproduced,04_REFERENCE_MODEL_REPRODUCTION/R2_CANTERA_SOFC/
+R3 Bittner OMR (oxygen membrane reactor),published example curves,single curves within 0.07 % of axis; validation figures raster (not digitised),reproduced (examples); validation not reproduced,04_REFERENCE_MODEL_REPRODUCTION/R3_BITTNER_OMR/
+R4 Abbas SMR kinetics (Leeds),equilibrium and kinetic curves,equilibrium 0.9955 vs 0.99; printed k2 prefactor and k3 activation energy inconsistent with deposit Fig. 5,partial,04_REFERENCE_MODEL_REPRODUCTION/R4_ABBAS_SMR/
+R5 carbon boundary,Gibbs graphite boundary,aC = 1 boundary equals Gibbs boundary within 6e-5 S/C (42 cases),reproduced,04_REFERENCE_MODEL_REPRODUCTION/R5_CARBON/
+V1.0.8 (owner's archived model),"baselines, knees, calibration","2,142 baseline cells <= 1e-6 rel.; knees <= 6e-13; calibration <= 2.3e-8",reproduced exactly,05_FROZEN_V1_0_8_COMPARISON/B0_reproduction/
