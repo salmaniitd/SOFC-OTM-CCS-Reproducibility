@@ -80,5 +80,5 @@ audit: outside reproduce.py,manuscript_tables_cross_check,PASS,505 consistent / 
 audit: outside reproduce.py,privacy_scan,PASS,0,0,"Repository text files and both release assets: no local paths, e-mail addresses, credentials, account names or correspondence; 180 .npy arrays float64 only",data check
 audit: outside reproduce.py,author_workstation_environment,NOT VERIFIED,,,conda sofc_ccs / Python 3.10.21 / 128 GB / RTX 4060 workstation not available to the audit,-
 audit: outside reproduce.py,full_campaign_reexecution,NOT RUN,,,By design: no new campaigns; archived runs verified by SHA-256 and exact re-derivation; commands printed by reproduce.py full,-
-audit: outside reproduce.py,linux_ci,SEE CI,,,"GitHub Actions ubuntu-latest and windows-latest, Python 3.10, workflow .github/workflows/verify.yml",GitHub Actions
+audit: outside reproduce.py,linux_ci,PASS,62 PASS / 0 FAIL,,"GitHub Actions ubuntu-latest (Python 3.10.22) and windows-latest (Python 3.10.11): reproduce.py all 62 PASS / 0 FAIL / 2 INFO each; figures and legacy archive check PASS; baseline worst 2.7e-10 (Linux), knees 1.7e-7",GitHub Actions
 audit: outside reproduce.py,agh_licence,NOT VERIFIED,,,Licence of doi:10.58032/AGH/MVAWHO could not be established; raw rows not redistributed,-
