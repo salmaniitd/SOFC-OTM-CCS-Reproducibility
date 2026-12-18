@@ -154,6 +154,12 @@ SOLVER_RESIDUALS = {"Max_element_error_pct", "Energy_residual_kW", "Energy_balan
                     "Residual_combustible_fraction", "g_residual_combustibles", "Cascade_closure_kW"}
 
 
+def is_residual(k):
+    """Closure residuals (element, mass and energy balance errors): near zero, compared in absolute terms."""
+    kl = k.lower()
+    return k in SOLVER_RESIDUALS or "err_pct" in kl or "error_pct" in kl or "residual" in kl or "closure" in kl
+
+
 def cmd_baseline(a):
     import pandas as pd
     print("baseline: 18 baseline cases re-simulated with the frozen model (manuscript Tables 4(a), 4(b); Figs. 5, 6)")
@@ -188,7 +194,7 @@ def cmd_baseline(a):
             if math.isnan(x) and math.isnan(y):
                 continue
             nf += 1
-            if k in SOLVER_RESIDUALS:                  # near-zero closure residuals: absolute comparison
+            if is_residual(k):                         # near-zero closure residuals: absolute comparison
                 res_worst = max(res_worst, abs(x - y) if not (math.isnan(x) or math.isnan(y)) else float("inf"))
                 continue
             d = abs(x - y) / max(abs(y), 1e-3 * scale.get(k, 0.0), 1e-12) if not (math.isnan(x) or math.isnan(y)) else float("inf")
