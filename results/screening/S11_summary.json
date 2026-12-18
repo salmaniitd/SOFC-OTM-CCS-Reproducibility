@@ -1,0 +1,68 @@
+{
+  "n_design": 900,
+  "n_v110": 900,
+  "n_v108": 900,
+  "case_ids_identical": true,
+  "input_echo": {
+    "T_SOFC_C": {
+      "n_compared": 900,
+      "max_abs_diff": 0.0,
+      "n_missing": 0
+    },
+    "P_sys_bar": {
+      "n_compared": 900,
+      "max_abs_diff": 0.0,
+      "n_missing": 0
+    },
+    "S_C": {
+      "n_compared": 900,
+      "max_abs_diff": 0.0,
+      "n_missing": 0
+    },
+    "U_f": {
+      "n_compared": 900,
+      "max_abs_diff": 0.0,
+      "n_missing": 0
+    },
+    "j_A_cm2": {
+      "n_compared": 900,
+      "max_abs_diff": 0.0,
+      "n_missing": 0
+    },
+    "Q_LHV_kW": {
+      "n_compared": 879,
+      "max_abs_diff": 0.0,
+      "n_missing": 21
+    }
+  },
+  "fuel_echo_ok": true,
+  "n_in_domain": 238,
+  "eta_rank_agreement_within_fuel": {
+    "Biogas": 0.4011663219409698,
+    "Methane": 0.25910289464432207,
+    "Propane": 0.2766549166819264
+  },
+  "n_design_points_with_all_three_fuels": 1,
+  "best_fuel_counts": {
+    "v108": {
+      "Methane": 1
+    },
+    "v110": {
+      "Methane": 1
+    }
+  },
+  "best_fuel_agreement": 1.0,
+  "status_counts": {
+    "v108": {
+      "PASS": 661,
+      "INFEASIBLE": 239
+    },
+    "v110": {
+      "INFEASIBLE": 469,
+      "PASS": 431
+    }
+  },
+  "error_rows_v110": 0,
+  "energy_closure_max_pct_v110": 0.4245007808488594,
+  "element_error_max_pct_v110": 1.1153170921448149e-07
+}

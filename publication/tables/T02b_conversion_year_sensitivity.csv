@@ -1,0 +1,5 @@
+conversion_year,ECB_annual_average_USD_per_EUR,upper_bound_USD_m2,rel_to_adopted,rationale
+2015,1.10951,2108.07449,-0.02861,year of the DEMOYS report cited by Mastropasqua (price year not stated)
+2020,1.1422,2170.17261,0.0,ADOPTED: year of the study that states and uses the value
+2024,1.08238,2056.52289,-0.05237,price basis of the lower bound and mode (May 2024 CEPCI)
+2025,1.12998,2146.96796,-0.01069,latest complete ECB annual average

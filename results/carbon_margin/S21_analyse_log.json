@@ -1,0 +1,20 @@
+{
+ "mode": "analyse",
+ "started": "2026-12-18 07:03:15",
+ "frozen_manifest_before": "13/13 OK",
+ "runs_ok": 30,
+ "runs_expected": 30,
+ "evaluations_total": 172800,
+ "evaluations_feasible_valid": 141659,
+ "max_aC_among_feasible": 0.499999968196072,
+ "CCA_recompute_vs_archive_max_rel": 4.884981308350689e-15,
+ "CCA_ref_ids": [
+  "C0_Biogas_primary_A-2026-12-15",
+  "C0_Methane_primary_A-2026-12-15",
+  "C0_Propane_primary_A-2026-12-15"
+ ],
+ "I1_rescoring_s": 24.5,
+ "knee_resimulation_max_rel": 1.813099936853746e-08,
+ "frozen_manifest_after": "13/13 OK",
+ "finished": "2026-12-18 07:05:35"
+}

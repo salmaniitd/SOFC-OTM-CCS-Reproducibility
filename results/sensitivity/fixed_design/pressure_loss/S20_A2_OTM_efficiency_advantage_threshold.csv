@@ -1,0 +1,7 @@
+Fuel,allowance,OTM_minus_EXT_pts_f0.00,OTM_minus_EXT_pts_f0.02,OTM_minus_EXT_pts_f0.05,OTM_minus_EXT_pts_f0.10,f_at_which_OTM_eta_advantage_vanishes,note
+Biogas,A (OTM feed channel),-0.8502835100311024,-1.2447447388587718,-1.828836244223253,-2.777517794438167,,OTM knee less efficient than EXT knee already as modelled
+Biogas,ALL (A+B+C+D),-0.8502835100311024,-0.49003611590529017,0.056629587158263384,0.9795160961902027,,OTM knee less efficient than EXT knee already as modelled
+Methane,A (OTM feed channel),0.7532828663660451,0.42502259862551295,-0.08324098424258297,-0.9087628062762754,0.04508674315561663,linear interpolation between computed f levels
+Methane,ALL (A+B+C+D),0.7532828663660451,0.37415556630255864,-0.17326690806674927,-0.9845492943514667,0.0405045783003499,linear interpolation between computed f levels
+Propane,A (OTM feed channel),-0.11016730984833023,-0.46464057710629003,-0.9983695452010832,-1.8652511154920948,,OTM knee less efficient than EXT knee already as modelled
+Propane,ALL (A+B+C+D),-0.11016730984833023,0.27722609836620116,0.8538800478879338,1.8214263927975427,,OTM knee less efficient than EXT knee already as modelled

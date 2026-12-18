@@ -1,0 +1,13 @@
+front,economics,Fuel,comparison,OTM_CCA,EXT_CCA_at_zero_O2_cost,OTM_lower_at_zero_O2_cost,breakeven_O2_price_USD_t
+aC095,I1,Biogas,min_CCA,37.472,36.262,False,14.069
+aC095,I1,Biogas,min_CCA_eta_ge_0.65,59.478,57.003,False,42.975
+aC095,I1,Methane,min_CCA,39.759,38.77,False,8.305
+aC095,I1,Methane,min_CCA_eta_ge_0.65,39.759,39.112,False,5.284
+aC095,I1,Propane,min_CCA,45.067,45.315,True,0.0
+aC095,I1,Propane,min_CCA_eta_ge_0.65,57.183,60.552,True,0.0
+aC050,I1,Biogas,min_CCA,48.671,47.441,False,17.031
+aC050,I1,Biogas,min_CCA_eta_ge_0.65,61.755,63.689,True,0.0
+aC050,I1,Methane,min_CCA,57.368,57.898,True,0.0
+aC050,I1,Methane,min_CCA_eta_ge_0.65,71.592,65.647,False,58.267
+aC050,I1,Propane,min_CCA,67.965,60.25,False,93.832
+aC050,I1,Propane,min_CCA_eta_ge_0.65,71.041,66.648,False,60.995

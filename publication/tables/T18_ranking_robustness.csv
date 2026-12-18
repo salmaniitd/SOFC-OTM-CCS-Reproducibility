@@ -1,0 +1,60 @@
+subset,Arch,metric,item,kind,P_ORIGINAL,n,P_FINAL,d_P
+all_designs_feasible,EXT,CCA,Biogas,P(rank 1),0.64045,267,0.64045,0.0
+all_designs_feasible,EXT,CCA,Biogas > Methane > Propane,"P(order), best first",0.09363,267,0.09363,0.0
+all_designs_feasible,EXT,CCA,Biogas > Propane > Methane,"P(order), best first",0.54682,267,0.54682,0.0
+all_designs_feasible,EXT,CCA,Methane,P(rank 1),0.21723,267,0.21723,0.0
+all_designs_feasible,EXT,CCA,Methane > Biogas > Propane,"P(order), best first",0.07491,267,0.07491,0.0
+all_designs_feasible,EXT,CCA,Methane > Propane > Biogas,"P(order), best first",0.14232,267,0.14232,0.0
+all_designs_feasible,EXT,CCA,Propane,P(rank 1),0.14232,267,0.14232,0.0
+all_designs_feasible,EXT,CCA,Propane > Biogas > Methane,"P(order), best first",0.10112,267,0.10112,0.0
+all_designs_feasible,EXT,CCA,Propane > Methane > Biogas,"P(order), best first",0.0412,267,0.0412,0.0
+all_designs_feasible,EXT,eta,Biogas,P(rank 1),0.0,267,0.0,0.0
+all_designs_feasible,EXT,eta,Methane,P(rank 1),1.0,267,1.0,0.0
+all_designs_feasible,EXT,eta,Methane > Propane > Biogas,"P(order), best first",1.0,267,1.0,0.0
+all_designs_feasible,EXT,eta,Propane,P(rank 1),0.0,267,0.0,0.0
+all_designs_feasible,OTM,CCA,Biogas,P(rank 1),0.67293,266,0.66917,-0.00376
+all_designs_feasible,OTM,CCA,Biogas > Propane > Methane,"P(order), best first",0.67293,266,0.66917,-0.00376
+all_designs_feasible,OTM,CCA,Methane,P(rank 1),0.0,266,0.0,0.0
+all_designs_feasible,OTM,CCA,Propane,P(rank 1),0.32707,266,0.33083,0.00376
+all_designs_feasible,OTM,CCA,Propane > Biogas > Methane,"P(order), best first",0.22932,266,0.23308,0.00376
+all_designs_feasible,OTM,CCA,Propane > Methane > Biogas,"P(order), best first",0.09774,266,0.09774,0.0
+all_designs_feasible,OTM,eta,Biogas,P(rank 1),0.0,266,0.0,0.0
+all_designs_feasible,OTM,eta,Methane,P(rank 1),1.0,266,1.0,0.0
+all_designs_feasible,OTM,eta,Methane > Propane > Biogas,"P(order), best first",1.0,266,1.0,0.0
+all_designs_feasible,OTM,eta,Propane,P(rank 1),0.0,266,0.0,0.0
+all_designs_feasible,OTM_vs_EXT,CCA,Biogas,P(OTM lower CCA),0.71429,21,0.80952,0.09524
+all_designs_feasible,OTM_vs_EXT,CCA,Methane,P(OTM lower CCA),0.0332,512,0.04297,0.00977
+all_designs_feasible,OTM_vs_EXT,CCA,Propane,P(OTM lower CCA),0.57812,512,0.62891,0.05078
+all_designs_feasible,OTM_vs_EXT,eta,Biogas,P(OTM higher eta),0.14286,21,0.14286,0.0
+all_designs_feasible,OTM_vs_EXT,eta,Methane,P(OTM higher eta),1.0,512,1.0,0.0
+all_designs_feasible,OTM_vs_EXT,eta,Propane,P(OTM higher eta),0.85352,512,0.85352,0.0
+all_samples,EXT,CCA,Biogas,P(rank 1),0.64258,512,0.64258,0.0
+all_samples,EXT,CCA,Biogas > Methane > Propane,"P(order), best first",0.11133,512,0.11133,0.0
+all_samples,EXT,CCA,Biogas > Propane > Methane,"P(order), best first",0.53125,512,0.53125,0.0
+all_samples,EXT,CCA,Methane,P(rank 1),0.2168,512,0.2168,0.0
+all_samples,EXT,CCA,Methane > Biogas > Propane,"P(order), best first",0.08008,512,0.08008,0.0
+all_samples,EXT,CCA,Methane > Propane > Biogas,"P(order), best first",0.13672,512,0.13672,0.0
+all_samples,EXT,CCA,Propane,P(rank 1),0.14062,512,0.14062,0.0
+all_samples,EXT,CCA,Propane > Biogas > Methane,"P(order), best first",0.11328,512,0.11328,0.0
+all_samples,EXT,CCA,Propane > Methane > Biogas,"P(order), best first",0.02734,512,0.02734,0.0
+all_samples,EXT,eta,Biogas,P(rank 1),0.0,512,0.0,0.0
+all_samples,EXT,eta,Methane,P(rank 1),1.0,512,1.0,0.0
+all_samples,EXT,eta,Methane > Propane > Biogas,"P(order), best first",1.0,512,1.0,0.0
+all_samples,EXT,eta,Propane,P(rank 1),0.0,512,0.0,0.0
+all_samples,OTM,CCA,Biogas,P(rank 1),0.7168,512,0.71484,-0.00195
+all_samples,OTM,CCA,Biogas > Propane > Methane,"P(order), best first",0.7168,512,0.71484,-0.00195
+all_samples,OTM,CCA,Methane,P(rank 1),0.00195,512,0.00195,0.0
+all_samples,OTM,CCA,Methane > Propane > Biogas,"P(order), best first",0.00195,512,0.00195,0.0
+all_samples,OTM,CCA,Propane,P(rank 1),0.28125,512,0.2832,0.00195
+all_samples,OTM,CCA,Propane > Biogas > Methane,"P(order), best first",0.20703,512,0.20898,0.00195
+all_samples,OTM,CCA,Propane > Methane > Biogas,"P(order), best first",0.07422,512,0.07422,0.0
+all_samples,OTM,eta,Biogas,P(rank 1),0.0,512,0.0,0.0
+all_samples,OTM,eta,Methane,P(rank 1),1.0,512,1.0,0.0
+all_samples,OTM,eta,Methane > Propane > Biogas,"P(order), best first",1.0,512,1.0,0.0
+all_samples,OTM,eta,Propane,P(rank 1),0.0,512,0.0,0.0
+all_samples,OTM_vs_EXT,CCA,Biogas,P(OTM lower CCA),0.75781,512,0.80078,0.04297
+all_samples,OTM_vs_EXT,CCA,Methane,P(OTM lower CCA),0.0332,512,0.04297,0.00977
+all_samples,OTM_vs_EXT,CCA,Propane,P(OTM lower CCA),0.57812,512,0.62891,0.05078
+all_samples,OTM_vs_EXT,eta,Biogas,P(OTM higher eta),0.20703,512,0.20703,0.0
+all_samples,OTM_vs_EXT,eta,Methane,P(OTM higher eta),1.0,512,1.0,0.0
+all_samples,OTM_vs_EXT,eta,Propane,P(OTM higher eta),0.85352,512,0.85352,0.0
