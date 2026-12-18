@@ -1,0 +1,18 @@
+# conda env create -f environment.yml   ->   conda activate sofc_otm_ccs_v110
+# (named differently from an existing personal environment so that it is never overwritten)
+name: sofc_otm_ccs_v110
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+      - numpy==2.2.6
+      - scipy==1.15.2
+      - pandas==2.3.3
+      - cantera==3.1.0
+      - CoolProp==6.7.0
+      - pymoo==0.6.2
+      - SALib==1.5.2
+      - openpyxl==3.1.5
+      - matplotlib==3.10.9

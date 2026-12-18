@@ -6,13 +6,13 @@ __pycache__/
 *.pem
 *.key
 *.log
-local_runs/
-results_SOFC*/
+*.pkl
 *.zip
 *.tar
-*.tif
-*.tiff
 ~$*
-/OMR_model.py
 .DS_Store
 Thumbs.db
+# local outputs of the verification and re-execution workflow
+verification_output/
+full_run/
+release_assets/
