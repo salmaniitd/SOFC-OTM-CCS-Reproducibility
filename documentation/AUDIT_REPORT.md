@@ -75,8 +75,8 @@ Every check is listed in `AUDIT_REPORT.csv`.
 | 15 | Biogas feasibility distinction | capture-plant feasibility 1.000 at the final biogas OTM knee; fixed-reference feasibility 0.500, reported separately | PASS (preserved) |
 | 16 | Legacy V1.0.8 archive | `legacy/v1.0.8/tools/check_archive.py` | PASS |
 | 17 | Figures | all numerical figures regenerated from repository data. Regenerated source data are identical to the published figure source data (F1, F3, F4). | PASS |
-| 18 | Python 3.10 on Windows | clean environment built from `requirements.txt` (Python 3.10.20), `reproduce.py all` | PASS |
-| 19 | Linux | GitHub Actions `ubuntu-latest`, Python 3.10 | see the CI run of the release commit |
+| 18 | Python 3.10 on Windows | clean local environment built from `requirements.txt` (Python 3.10.20): `reproduce.py all figures`; GitHub Actions `windows-latest` (Python 3.10.11) | PASS (62 PASS, 0 FAIL in both) |
+| 19 | Linux | GitHub Actions `ubuntu-latest`, Python 3.10.22: `reproduce.py all`, `figures`, legacy archive check | PASS (62 PASS, 0 FAIL; baseline ≤ 2.7 × 10⁻¹⁰, knees ≤ 1.7 × 10⁻⁷) |
 
 ## 4. Manuscript cross-check
 

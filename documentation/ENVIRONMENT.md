@@ -39,7 +39,7 @@ python -m pip install -r requirements.txt
 | Production runs (local) | Windows 11, Intel Core i7-10510U, 32 GB RAM | 3.11.9 | pinned set (`environment/pip_freeze_local_production_py3.11.9.txt`) |
 | Production runs (cloud) | Kaggle CPU kernels, Linux, 4 vCPU (Xeon 2.2 GHz), 32 GB RAM | 3.13.18 | pinned set installed over the Kaggle image (`environment/pip_freeze_kaggle_production_py3.13.18.txt`, `environment/kaggle_run_info_example.json`) |
 | Verification (`reproduce.py all`) | Windows 11, local | 3.11.9 and 3.10 (clean environment built from `requirements.txt`) | pinned set |
-| Continuous integration | GitHub Actions `windows-latest` and `ubuntu-latest` | 3.10 | `requirements.txt` |
+| Continuous integration | GitHub Actions `windows-latest` and `ubuntu-latest` | 3.10.11 (Windows), 3.10.22 (Linux) | `requirements.txt` |
 
 Results of the same evaluation on the two production platforms agree to within about 10⁻⁷ relative. The largest difference observed
 at the final knees, 1.7 × 10⁻⁷ in a derived CCA value, comes from a Kaggle-produced archive record. `reproduce.py knees` reports the
