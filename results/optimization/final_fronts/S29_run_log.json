@@ -1,0 +1,31 @@
+{
+ "started": "2026-12-18 08:34:22",
+ "frozen_manifest_before": "13/13 OK",
+ "runs": 60,
+ "evaluations_total": 345600,
+ "feasibility_rederivation_vs_archived_flag_mismatches": 0,
+ "rows_invalid_removed": 148,
+ "rows_by_campaign": {
+  "conservative": 172800,
+  "production": 172800
+ },
+ "duplicate_rows_removed": 703,
+ "duplicate_eta_spread_max": 2.777833518763373e-12,
+ "duplicates_across_campaigns": 703,
+ "eligible_aC095_unique": 312383,
+ "eligible_aC050_unique": 145976,
+ "economics_s": 87.2,
+ "ORIGINAL_LCOE_recompute_vs_archive_max_rel": 1.1102230246251565e-15,
+ "I1_changes_EXT_LCOE_max_abs": 0.0,
+ "reference_LCOE_resim_max_rel": 1.6076029396572267e-13,
+ "reference_I1_change_max_abs": 0.0,
+ "V53_reproduction_max_abs": {
+  "knee_eta": 0.0,
+  "knee_CCA": 1.9895196601282805e-13,
+  "min_CCA": 2.8421709430404007e-13,
+  "max_eta": 0.0
+ },
+ "V53_knee_x_max_abs_diff": 0.0,
+ "frozen_manifest_after": "13/13 OK",
+ "finished": "2026-12-18 08:37:22"
+}

@@ -1,0 +1,28 @@
+name,kind,dist,lo,mode,hi,source,applies,fuel
+s_ohm,phys,tri,0.6001395934184994,0.7179269895544154,0.9275185651208712,S6 calibration: envelope of GN 95% CI and grouped hold-out folds,both,all
+s_an,phys,tri,1.0617816171121242,1.2445470942875685,1.4276159280729916,S6 calibration: envelope of GN 95% CI and grouped hold-out folds,both,all
+s_cat,phys,tri,1.429748714997574,2.5643019990925877,3.943370645761466,S6 calibration: envelope of GN 95% CI and grouped hold-out folds; dilute-H2 fold bound hit (20) excluded,both,all
+psi_an,phys,tri,0.0291217505353462,0.0296158635182577,0.0332781527048346,S6 calibration: envelope of GN 95% CI and grouped hold-out folds,both,all
+ASR_extra,phys,uniform,0.0,0.0,0.25,"cross-cell evidence (S16, 2026-12-15): with the measured EIS ohmic resistance substituted, the frozen formulations over-predict the Hoeber 80 cm2 ASC voltage by +22 to +61 mV at 0.12-0.36 A/cm2 (V1.1.0 +51 mV, about 0.25 ohm cm2); range widened from the Gate-3 assumption 0-0.10",both,all
+dTmin_K,phys,tri,10.0,20.0,30.0,engineering assumption (pinch approach temperature),both,all
+eta_is,phys,tri,0.68,0.76,0.84,V8 workbook 10_Uncertainty_Ranges: compressor_isentropic_efficiency,both,all
+eta_burner,phys,tri,0.8,0.9,0.95,V8 workbook 10_Uncertainty_Ranges: external_heat_fuel_efficiency,both,all
+T_cond_C,phys,uniform,20.0,25.0,35.0,V8 workbook 10_Uncertainty_Ranges: condenser_temperature_C,both,all
+P_CO2_final_bar,phys,uniform,80.0,110.0,150.0,V8 workbook 10_Uncertainty_Ranges: CO2_final_pressure_bar,both,all
+dp_cathode_bar,phys,tri,0.02,0.05,0.1,V8 workbook 10_Uncertainty_Ranges: pressure_drop_fraction (read as bar),both,all
+biogas_ch4_fraction,phys,uniform,0.5,0.6,0.7,V8 10_Uncertainty_Ranges: biogas_CH4_fraction,both,Biogas
+w_ASU_kWh_kgO2,phys,tri,0.24,0.34,0.52,V8 10_Uncertainty_Ranges: oxygen_specific_energy,EXT,all
+eta_vac,phys,tri,0.55,0.65,0.75,V8 29_OTM_Uncertainty: vacuum_efficiency,OTM,all
+sigma_LSF_S_m,phys,tri,9.0,11.2,36.6,V8 29_OTM_Uncertainty: LSF_sigma_amb_S_m (applied as L/f),OTM,all
+L_tol,phys,uniform,-0.1,0.0,0.1,V8 29_OTM_Uncertainty: membrane_thickness_tolerance_fraction,OTM,all
+Stack_CAPEX,econ,tri,700.0,1200.0,2000.0,V8 10_Uncertainty_Ranges: stack_CAPEX,both,all
+Stack_lifetime_h,econ,tri,25000.0,40000.0,60000.0,V8 10_Uncertainty_Ranges: stack_lifetime,both,all
+Reformer_CAPEX,econ,tri,250.0,450.0,800.0,V8 10_Uncertainty_Ranges: reformer_CAPEX,both,all
+BOP_CAPEX,econ,tri,200.0,300.0,450.0,V8 10_Uncertainty_Ranges: BOP_CAPEX,both,all
+Discount_Rate,econ,uniform,0.05,0.08,0.12,V8 10_Uncertainty_Ranges: discount_rate,both,all
+Capacity_Factor,econ,tri,0.7,0.85,0.95,V8 10_Uncertainty_Ranges: capacity_factor,both,all
+price_Methane,econ,tri,6.0,10.0,16.0,V8 10_Uncertainty_Ranges: methane_fuelprice,both,Methane
+price_Biogas,econ,tri,4.0,8.0,14.0,V8 10_Uncertainty_Ranges: biogas_fuelprice,both,Biogas
+price_Propane,econ,tri,14.0,22.0,32.0,V8 10_Uncertainty_Ranges: propane_fuelprice,both,Propane
+OTM_membrane_cost,econ,tri,200.0,400.0,1900.0,V8 29_OTM_Uncertainty: OTM_membrane_cost_USD_m2,OTM,all
+OTM_membrane_lifetime,econ,tri,3.0,6.0,15.0,V8 29_OTM_Uncertainty: OTM_membrane_lifetime_y,OTM,all

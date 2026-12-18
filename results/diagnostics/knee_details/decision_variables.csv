@@ -1,0 +1,148 @@
+design_id,Fuel,Arch,variable,value,lower,upper,meaning,at_bound
+FINAL095_KNEE_Biogas_EXT,Biogas,EXT,T_SOFC_C,727.7891409303616,700.0,850.0,mean stack temperature (inlet/outlet ±50 K),
+FINAL095_KNEE_Biogas_EXT,Biogas,EXT,P_sys_bar,1.000000693205406,1.0,2.0,SOFC/anode-loop pressure,lower
+FINAL095_KNEE_Biogas_EXT,Biogas,EXT,j_A_cm2,0.3195988607845809,0.2,0.8,mean current density,
+FINAL095_KNEE_Biogas_EXT,Biogas,EXT,U_f,0.8997373983747468,0.7,0.9,per-pass fuel utilisation of the anode inlet gas (fresh + recycled),upper
+FINAL095_KNEE_Biogas_EXT,Biogas,EXT,S_C,0.5012089764566088,0.5,4.0,steam per hydrocarbon carbon at the pre-reformer inlet (fresh + recycled steam; biogas CO2 not counted),lower
+FINAL095_KNEE_Biogas_EXT,Biogas,EXT,T_pre_C,656.0948454932133,450.0,750.0,pre-reformer temperature (equilibrium),
+FINAL095_KNEE_Biogas_EXT,Biogas,EXT,lambda_excess,0.0018490861753737,0.0,0.15,excess O2 over stoichiometric oxy-combustion of the purge,
+FINAL095_KNEE_Biogas_EXT,Biogas,EXT,r_AOGR,0.370824042380533,0.0,0.6,anode off-gas recirculation ratio,
+FINAL095_KNEE_Biogas_EXT,Biogas,EXT,r_CO2,0.0022600213601435,0.0,0.5,purified CO2 recycled to the anode loop (fraction of product),lower
+FINAL095_KNEE_Methane_EXT,Methane,EXT,T_SOFC_C,725.1447976639946,700.0,850.0,mean stack temperature (inlet/outlet ±50 K),
+FINAL095_KNEE_Methane_EXT,Methane,EXT,P_sys_bar,1.000003070632718,1.0,2.0,SOFC/anode-loop pressure,lower
+FINAL095_KNEE_Methane_EXT,Methane,EXT,j_A_cm2,0.3012875671551364,0.2,0.8,mean current density,
+FINAL095_KNEE_Methane_EXT,Methane,EXT,U_f,0.8996759623690769,0.7,0.9,per-pass fuel utilisation of the anode inlet gas (fresh + recycled),upper
+FINAL095_KNEE_Methane_EXT,Methane,EXT,S_C,2.339196983501594,0.5,4.0,steam per hydrocarbon carbon at the pre-reformer inlet (fresh + recycled steam; biogas CO2 not counted),
+FINAL095_KNEE_Methane_EXT,Methane,EXT,T_pre_C,450.0920090046672,450.0,750.0,pre-reformer temperature (equilibrium),lower
+FINAL095_KNEE_Methane_EXT,Methane,EXT,lambda_excess,0.0050040506127867,0.0,0.15,excess O2 over stoichiometric oxy-combustion of the purge,
+FINAL095_KNEE_Methane_EXT,Methane,EXT,r_AOGR,0.4191062323572097,0.0,0.6,anode off-gas recirculation ratio,
+FINAL095_KNEE_Methane_EXT,Methane,EXT,r_CO2,4.747560173073704e-05,0.0,0.5,purified CO2 recycled to the anode loop (fraction of product),lower
+FINAL095_KNEE_Propane_EXT,Propane,EXT,T_SOFC_C,738.670864750793,700.0,850.0,mean stack temperature (inlet/outlet ±50 K),
+FINAL095_KNEE_Propane_EXT,Propane,EXT,P_sys_bar,1.0000085698717158,1.0,2.0,SOFC/anode-loop pressure,lower
+FINAL095_KNEE_Propane_EXT,Propane,EXT,j_A_cm2,0.3176786027054719,0.2,0.8,mean current density,
+FINAL095_KNEE_Propane_EXT,Propane,EXT,U_f,0.8957919125580387,0.7,0.9,per-pass fuel utilisation of the anode inlet gas (fresh + recycled),
+FINAL095_KNEE_Propane_EXT,Propane,EXT,S_C,1.2908501488379485,0.5,4.0,steam per hydrocarbon carbon at the pre-reformer inlet (fresh + recycled steam; biogas CO2 not counted),
+FINAL095_KNEE_Propane_EXT,Propane,EXT,T_pre_C,657.5850389726307,450.0,750.0,pre-reformer temperature (equilibrium),
+FINAL095_KNEE_Propane_EXT,Propane,EXT,lambda_excess,0.017108781189238,0.0,0.15,excess O2 over stoichiometric oxy-combustion of the purge,
+FINAL095_KNEE_Propane_EXT,Propane,EXT,r_AOGR,0.5097262518768346,0.0,0.6,anode off-gas recirculation ratio,
+FINAL095_KNEE_Propane_EXT,Propane,EXT,r_CO2,0.000444718347015,0.0,0.5,purified CO2 recycled to the anode loop (fraction of product),lower
+FINAL095_KNEE_Biogas_OTM,Biogas,OTM,T_SOFC_C,759.9593607913721,700.0,850.0,mean stack temperature (inlet/outlet ±50 K),
+FINAL095_KNEE_Biogas_OTM,Biogas,OTM,P_sys_bar,1.000828543886553,1.0,2.0,SOFC/anode-loop pressure,lower
+FINAL095_KNEE_Biogas_OTM,Biogas,OTM,j_A_cm2,0.3299874292319356,0.2,0.8,mean current density,
+FINAL095_KNEE_Biogas_OTM,Biogas,OTM,U_f,0.8741024818772745,0.7,0.9,per-pass fuel utilisation of the anode inlet gas (fresh + recycled),
+FINAL095_KNEE_Biogas_OTM,Biogas,OTM,S_C,0.7673203230532111,0.5,4.0,steam per hydrocarbon carbon at the pre-reformer inlet (fresh + recycled steam; biogas CO2 not counted),
+FINAL095_KNEE_Biogas_OTM,Biogas,OTM,T_pre_C,671.7143382698566,450.0,750.0,pre-reformer temperature (equilibrium),
+FINAL095_KNEE_Biogas_OTM,Biogas,OTM,T_OTM_C,805.8590578028344,800.0,950.0,OTM temperature,
+FINAL095_KNEE_Biogas_OTM,Biogas,OTM,P_OTM_feed_bar,1.0004023901827024,1.0,2.5,OTM feed (cathode exhaust) pressure,lower
+FINAL095_KNEE_Biogas_OTM,Biogas,OTM,P_OTM_sweep_bar,0.9891116492879386,0.15,1.0,OTM sweep (anode purge) pressure,
+FINAL095_KNEE_Biogas_OTM,Biogas,OTM,lambda_excess,7.342163057396429e-06,0.0,0.15,excess O2 over stoichiometric oxy-combustion of the purge,lower
+FINAL095_KNEE_Biogas_OTM,Biogas,OTM,r_AOGR,0.3655266345902143,0.0,0.6,anode off-gas recirculation ratio,
+FINAL095_KNEE_Biogas_OTM,Biogas,OTM,r_CO2,0.0013900726189339,0.0,0.5,purified CO2 recycled to the anode loop (fraction of product),lower
+FINAL095_KNEE_Methane_OTM,Methane,OTM,T_SOFC_C,750.3924589366998,700.0,850.0,mean stack temperature (inlet/outlet ±50 K),
+FINAL095_KNEE_Methane_OTM,Methane,OTM,P_sys_bar,1.000938256016852,1.0,2.0,SOFC/anode-loop pressure,lower
+FINAL095_KNEE_Methane_OTM,Methane,OTM,j_A_cm2,0.2817861804968564,0.2,0.8,mean current density,
+FINAL095_KNEE_Methane_OTM,Methane,OTM,U_f,0.85722291063594,0.7,0.9,per-pass fuel utilisation of the anode inlet gas (fresh + recycled),
+FINAL095_KNEE_Methane_OTM,Methane,OTM,S_C,3.0918781007843696,0.5,4.0,steam per hydrocarbon carbon at the pre-reformer inlet (fresh + recycled steam; biogas CO2 not counted),
+FINAL095_KNEE_Methane_OTM,Methane,OTM,T_pre_C,450.4442111271399,450.0,750.0,pre-reformer temperature (equilibrium),lower
+FINAL095_KNEE_Methane_OTM,Methane,OTM,T_OTM_C,800.0919340011641,800.0,950.0,OTM temperature,lower
+FINAL095_KNEE_Methane_OTM,Methane,OTM,P_OTM_feed_bar,1.000009128301084,1.0,2.5,OTM feed (cathode exhaust) pressure,lower
+FINAL095_KNEE_Methane_OTM,Methane,OTM,P_OTM_sweep_bar,0.9986795626088956,0.15,1.0,OTM sweep (anode purge) pressure,upper
+FINAL095_KNEE_Methane_OTM,Methane,OTM,lambda_excess,6.046062512987375e-06,0.0,0.15,excess O2 over stoichiometric oxy-combustion of the purge,lower
+FINAL095_KNEE_Methane_OTM,Methane,OTM,r_AOGR,0.5994086074349859,0.0,0.6,anode off-gas recirculation ratio,upper
+FINAL095_KNEE_Methane_OTM,Methane,OTM,r_CO2,0.0006054060615442,0.0,0.5,purified CO2 recycled to the anode loop (fraction of product),lower
+FINAL095_KNEE_Propane_OTM,Propane,OTM,T_SOFC_C,750.6813663850268,700.0,850.0,mean stack temperature (inlet/outlet ±50 K),
+FINAL095_KNEE_Propane_OTM,Propane,OTM,P_sys_bar,1.000798679445001,1.0,2.0,SOFC/anode-loop pressure,lower
+FINAL095_KNEE_Propane_OTM,Propane,OTM,j_A_cm2,0.2724483334366664,0.2,0.8,mean current density,
+FINAL095_KNEE_Propane_OTM,Propane,OTM,U_f,0.8710285954654113,0.7,0.9,per-pass fuel utilisation of the anode inlet gas (fresh + recycled),
+FINAL095_KNEE_Propane_OTM,Propane,OTM,S_C,3.0107908311574727,0.5,4.0,steam per hydrocarbon carbon at the pre-reformer inlet (fresh + recycled steam; biogas CO2 not counted),
+FINAL095_KNEE_Propane_OTM,Propane,OTM,T_pre_C,450.0677556161837,450.0,750.0,pre-reformer temperature (equilibrium),lower
+FINAL095_KNEE_Propane_OTM,Propane,OTM,T_OTM_C,800.3800511981393,800.0,950.0,OTM temperature,lower
+FINAL095_KNEE_Propane_OTM,Propane,OTM,P_OTM_feed_bar,1.0001943490099052,1.0,2.5,OTM feed (cathode exhaust) pressure,lower
+FINAL095_KNEE_Propane_OTM,Propane,OTM,P_OTM_sweep_bar,0.9994400190198692,0.15,1.0,OTM sweep (anode purge) pressure,upper
+FINAL095_KNEE_Propane_OTM,Propane,OTM,lambda_excess,8.062726004873661e-05,0.0,0.15,excess O2 over stoichiometric oxy-combustion of the purge,lower
+FINAL095_KNEE_Propane_OTM,Propane,OTM,r_AOGR,0.5472059567203402,0.0,0.6,anode off-gas recirculation ratio,
+FINAL095_KNEE_Propane_OTM,Propane,OTM,r_CO2,0.0007909557216031,0.0,0.5,purified CO2 recycled to the anode loop (fraction of product),lower
+FINAL050_KNEE_Biogas_EXT,Biogas,EXT,T_SOFC_C,733.5496756975563,700.0,850.0,mean stack temperature (inlet/outlet ±50 K),
+FINAL050_KNEE_Biogas_EXT,Biogas,EXT,P_sys_bar,1.0001395721195638,1.0,2.0,SOFC/anode-loop pressure,lower
+FINAL050_KNEE_Biogas_EXT,Biogas,EXT,j_A_cm2,0.3001723123924062,0.2,0.8,mean current density,
+FINAL050_KNEE_Biogas_EXT,Biogas,EXT,U_f,0.8997788031494216,0.7,0.9,per-pass fuel utilisation of the anode inlet gas (fresh + recycled),upper
+FINAL050_KNEE_Biogas_EXT,Biogas,EXT,S_C,1.1335296807669843,0.5,4.0,steam per hydrocarbon carbon at the pre-reformer inlet (fresh + recycled steam; biogas CO2 not counted),
+FINAL050_KNEE_Biogas_EXT,Biogas,EXT,T_pre_C,683.2733576079685,450.0,750.0,pre-reformer temperature (equilibrium),
+FINAL050_KNEE_Biogas_EXT,Biogas,EXT,lambda_excess,0.0017625001669446,0.0,0.15,excess O2 over stoichiometric oxy-combustion of the purge,
+FINAL050_KNEE_Biogas_EXT,Biogas,EXT,r_AOGR,0.4167963154132508,0.0,0.6,anode off-gas recirculation ratio,
+FINAL050_KNEE_Biogas_EXT,Biogas,EXT,r_CO2,0.0001601851573331,0.0,0.5,purified CO2 recycled to the anode loop (fraction of product),lower
+FINAL050_KNEE_Methane_EXT,Methane,EXT,T_SOFC_C,743.3810299949814,700.0,850.0,mean stack temperature (inlet/outlet ±50 K),
+FINAL050_KNEE_Methane_EXT,Methane,EXT,P_sys_bar,1.0000149761778152,1.0,2.0,SOFC/anode-loop pressure,lower
+FINAL050_KNEE_Methane_EXT,Methane,EXT,j_A_cm2,0.3452436702131671,0.2,0.8,mean current density,
+FINAL050_KNEE_Methane_EXT,Methane,EXT,U_f,0.8935043078705887,0.7,0.9,per-pass fuel utilisation of the anode inlet gas (fresh + recycled),
+FINAL050_KNEE_Methane_EXT,Methane,EXT,S_C,1.375030310449337,0.5,4.0,steam per hydrocarbon carbon at the pre-reformer inlet (fresh + recycled steam; biogas CO2 not counted),
+FINAL050_KNEE_Methane_EXT,Methane,EXT,T_pre_C,692.6372670409853,450.0,750.0,pre-reformer temperature (equilibrium),
+FINAL050_KNEE_Methane_EXT,Methane,EXT,lambda_excess,0.0001692312867827,0.0,0.15,excess O2 over stoichiometric oxy-combustion of the purge,lower
+FINAL050_KNEE_Methane_EXT,Methane,EXT,r_AOGR,0.4553008323625085,0.0,0.6,anode off-gas recirculation ratio,
+FINAL050_KNEE_Methane_EXT,Methane,EXT,r_CO2,5.180835028357361e-05,0.0,0.5,purified CO2 recycled to the anode loop (fraction of product),lower
+FINAL050_KNEE_Propane_EXT,Propane,EXT,T_SOFC_C,732.9032611018418,700.0,850.0,mean stack temperature (inlet/outlet ±50 K),
+FINAL050_KNEE_Propane_EXT,Propane,EXT,P_sys_bar,1.0000253375775627,1.0,2.0,SOFC/anode-loop pressure,lower
+FINAL050_KNEE_Propane_EXT,Propane,EXT,j_A_cm2,0.2903068418876648,0.2,0.8,mean current density,
+FINAL050_KNEE_Propane_EXT,Propane,EXT,U_f,0.8908678080912543,0.7,0.9,per-pass fuel utilisation of the anode inlet gas (fresh + recycled),
+FINAL050_KNEE_Propane_EXT,Propane,EXT,S_C,1.4542974249972729,0.5,4.0,steam per hydrocarbon carbon at the pre-reformer inlet (fresh + recycled steam; biogas CO2 not counted),
+FINAL050_KNEE_Propane_EXT,Propane,EXT,T_pre_C,683.0317256842471,450.0,750.0,pre-reformer temperature (equilibrium),
+FINAL050_KNEE_Propane_EXT,Propane,EXT,lambda_excess,0.030552236718966,0.0,0.15,excess O2 over stoichiometric oxy-combustion of the purge,
+FINAL050_KNEE_Propane_EXT,Propane,EXT,r_AOGR,0.5544255157756348,0.0,0.6,anode off-gas recirculation ratio,
+FINAL050_KNEE_Propane_EXT,Propane,EXT,r_CO2,0.0003407628170177,0.0,0.5,purified CO2 recycled to the anode loop (fraction of product),lower
+FINAL050_KNEE_Biogas_OTM,Biogas,OTM,T_SOFC_C,752.2160443240498,700.0,850.0,mean stack temperature (inlet/outlet ±50 K),
+FINAL050_KNEE_Biogas_OTM,Biogas,OTM,P_sys_bar,1.0000265693632415,1.0,2.0,SOFC/anode-loop pressure,lower
+FINAL050_KNEE_Biogas_OTM,Biogas,OTM,j_A_cm2,0.3087035559835706,0.2,0.8,mean current density,
+FINAL050_KNEE_Biogas_OTM,Biogas,OTM,U_f,0.8880187329458518,0.7,0.9,per-pass fuel utilisation of the anode inlet gas (fresh + recycled),
+FINAL050_KNEE_Biogas_OTM,Biogas,OTM,S_C,1.4601163538784172,0.5,4.0,steam per hydrocarbon carbon at the pre-reformer inlet (fresh + recycled steam; biogas CO2 not counted),
+FINAL050_KNEE_Biogas_OTM,Biogas,OTM,T_pre_C,675.4900376464362,450.0,750.0,pre-reformer temperature (equilibrium),
+FINAL050_KNEE_Biogas_OTM,Biogas,OTM,T_OTM_C,800.4819584888535,800.0,950.0,OTM temperature,lower
+FINAL050_KNEE_Biogas_OTM,Biogas,OTM,P_OTM_feed_bar,1.0001013274973385,1.0,2.5,OTM feed (cathode exhaust) pressure,lower
+FINAL050_KNEE_Biogas_OTM,Biogas,OTM,P_OTM_sweep_bar,0.9997659873024386,0.15,1.0,OTM sweep (anode purge) pressure,upper
+FINAL050_KNEE_Biogas_OTM,Biogas,OTM,lambda_excess,1.5478350460351626e-06,0.0,0.15,excess O2 over stoichiometric oxy-combustion of the purge,lower
+FINAL050_KNEE_Biogas_OTM,Biogas,OTM,r_AOGR,0.441436235509386,0.0,0.6,anode off-gas recirculation ratio,
+FINAL050_KNEE_Biogas_OTM,Biogas,OTM,r_CO2,0.0001666351849946,0.0,0.5,purified CO2 recycled to the anode loop (fraction of product),lower
+FINAL050_KNEE_Methane_OTM,Methane,OTM,T_SOFC_C,776.071760597762,700.0,850.0,mean stack temperature (inlet/outlet ±50 K),
+FINAL050_KNEE_Methane_OTM,Methane,OTM,P_sys_bar,1.0107832042256382,1.0,2.0,SOFC/anode-loop pressure,
+FINAL050_KNEE_Methane_OTM,Methane,OTM,j_A_cm2,0.3129064414393326,0.2,0.8,mean current density,
+FINAL050_KNEE_Methane_OTM,Methane,OTM,U_f,0.8575495138028513,0.7,0.9,per-pass fuel utilisation of the anode inlet gas (fresh + recycled),
+FINAL050_KNEE_Methane_OTM,Methane,OTM,S_C,2.059440561190193,0.5,4.0,steam per hydrocarbon carbon at the pre-reformer inlet (fresh + recycled steam; biogas CO2 not counted),
+FINAL050_KNEE_Methane_OTM,Methane,OTM,T_pre_C,637.3871023005112,450.0,750.0,pre-reformer temperature (equilibrium),
+FINAL050_KNEE_Methane_OTM,Methane,OTM,T_OTM_C,826.0628419488411,800.0,950.0,OTM temperature,
+FINAL050_KNEE_Methane_OTM,Methane,OTM,P_OTM_feed_bar,1.00390328990262,1.0,2.5,OTM feed (cathode exhaust) pressure,lower
+FINAL050_KNEE_Methane_OTM,Methane,OTM,P_OTM_sweep_bar,0.9916996929078956,0.15,1.0,OTM sweep (anode purge) pressure,upper
+FINAL050_KNEE_Methane_OTM,Methane,OTM,lambda_excess,0.0723061899827894,0.0,0.15,excess O2 over stoichiometric oxy-combustion of the purge,
+FINAL050_KNEE_Methane_OTM,Methane,OTM,r_AOGR,0.5722321218315162,0.0,0.6,anode off-gas recirculation ratio,
+FINAL050_KNEE_Methane_OTM,Methane,OTM,r_CO2,0.0001205386458026,0.0,0.5,purified CO2 recycled to the anode loop (fraction of product),lower
+FINAL050_KNEE_Propane_OTM,Propane,OTM,T_SOFC_C,752.1698741480981,700.0,850.0,mean stack temperature (inlet/outlet ±50 K),
+FINAL050_KNEE_Propane_OTM,Propane,OTM,P_sys_bar,1.0003742289242852,1.0,2.0,SOFC/anode-loop pressure,lower
+FINAL050_KNEE_Propane_OTM,Propane,OTM,j_A_cm2,0.3196458393236638,0.2,0.8,mean current density,
+FINAL050_KNEE_Propane_OTM,Propane,OTM,U_f,0.8733954956014163,0.7,0.9,per-pass fuel utilisation of the anode inlet gas (fresh + recycled),
+FINAL050_KNEE_Propane_OTM,Propane,OTM,S_C,1.4712397626884488,0.5,4.0,steam per hydrocarbon carbon at the pre-reformer inlet (fresh + recycled steam; biogas CO2 not counted),
+FINAL050_KNEE_Propane_OTM,Propane,OTM,T_pre_C,674.6538483060438,450.0,750.0,pre-reformer temperature (equilibrium),
+FINAL050_KNEE_Propane_OTM,Propane,OTM,T_OTM_C,801.5431519555971,800.0,950.0,OTM temperature,
+FINAL050_KNEE_Propane_OTM,Propane,OTM,P_OTM_feed_bar,1.0000430665455806,1.0,2.5,OTM feed (cathode exhaust) pressure,lower
+FINAL050_KNEE_Propane_OTM,Propane,OTM,P_OTM_sweep_bar,0.9707001775985176,0.15,1.0,OTM sweep (anode purge) pressure,
+FINAL050_KNEE_Propane_OTM,Propane,OTM,lambda_excess,0.000371669017899,0.0,0.15,excess O2 over stoichiometric oxy-combustion of the purge,lower
+FINAL050_KNEE_Propane_OTM,Propane,OTM,r_AOGR,0.576724764802178,0.0,0.6,anode off-gas recirculation ratio,
+FINAL050_KNEE_Propane_OTM,Propane,OTM,r_CO2,0.0001025807946053,0.0,0.5,purified CO2 recycled to the anode loop (fraction of product),lower
+REF_Biogas_C0,Biogas,C0,T_SOFC_C,757.9141451332098,700.0,850.0,mean stack temperature (inlet/outlet ±50 K),
+REF_Biogas_C0,Biogas,C0,P_sys_bar,1.00039980409758,1.0,2.0,SOFC/anode-loop pressure,lower
+REF_Biogas_C0,Biogas,C0,j_A_cm2,0.4213180695348307,0.2,0.8,mean current density,
+REF_Biogas_C0,Biogas,C0,U_f,0.7744825403409004,0.7,0.9,per-pass fuel utilisation of the anode inlet gas (fresh + recycled),
+REF_Biogas_C0,Biogas,C0,S_C,3.57758970192364,0.5,4.0,steam per hydrocarbon carbon at the pre-reformer inlet (fresh + recycled steam; biogas CO2 not counted),
+REF_Biogas_C0,Biogas,C0,T_pre_C,450.5758136176499,450.0,750.0,pre-reformer temperature (equilibrium),lower
+REF_Biogas_C0,Biogas,C0,r_AOGR,0.4658127015364666,0.0,0.6,anode off-gas recirculation ratio,
+REF_Methane_C0,Methane,C0,T_SOFC_C,759.618021200084,700.0,850.0,mean stack temperature (inlet/outlet ±50 K),
+REF_Methane_C0,Methane,C0,P_sys_bar,1.00039980409758,1.0,2.0,SOFC/anode-loop pressure,lower
+REF_Methane_C0,Methane,C0,j_A_cm2,0.41045644768572,0.2,0.8,mean current density,
+REF_Methane_C0,Methane,C0,U_f,0.8010414055198357,0.7,0.9,per-pass fuel utilisation of the anode inlet gas (fresh + recycled),
+REF_Methane_C0,Methane,C0,S_C,2.758676545422288,0.5,4.0,steam per hydrocarbon carbon at the pre-reformer inlet (fresh + recycled steam; biogas CO2 not counted),
+REF_Methane_C0,Methane,C0,T_pre_C,450.119941229274,450.0,750.0,pre-reformer temperature (equilibrium),lower
+REF_Methane_C0,Methane,C0,r_AOGR,0.5321746647666572,0.0,0.6,anode off-gas recirculation ratio,
+REF_Propane_C0,Propane,C0,T_SOFC_C,758.2138259265347,700.0,850.0,mean stack temperature (inlet/outlet ±50 K),
+REF_Propane_C0,Propane,C0,P_sys_bar,1.00039980409758,1.0,2.0,SOFC/anode-loop pressure,lower
+REF_Propane_C0,Propane,C0,j_A_cm2,0.4180057334102565,0.2,0.8,mean current density,
+REF_Propane_C0,Propane,C0,U_f,0.8575622739805482,0.7,0.9,per-pass fuel utilisation of the anode inlet gas (fresh + recycled),
+REF_Propane_C0,Propane,C0,S_C,2.491209300069211,0.5,4.0,steam per hydrocarbon carbon at the pre-reformer inlet (fresh + recycled steam; biogas CO2 not counted),
+REF_Propane_C0,Propane,C0,T_pre_C,453.5908128620348,450.0,750.0,pre-reformer temperature (equilibrium),
+REF_Propane_C0,Propane,C0,r_AOGR,0.3889103887162462,0.0,0.6,anode off-gas recirculation ratio,

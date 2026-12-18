@@ -1,0 +1,454 @@
+case_id,group,Fuel,Arch,stream,kind,T_supply_C,T_target_C,duty_kW,physical_origin
+V8-BASE-01,baseline_18,Methane,C0,flue_gas_recuperation,hot,926.8679471696342,45.0,242.53107529427945,C0 afterburner flue gas (anode purge + cathode exhaust) -> 45 C [stack heat carrier]
+V8-BASE-01,baseline_18,Methane,C0,cathode_air_preheat,cold,76.97030506076777,750.0,171.17119993823565,"cathode air, compressor outlet -> stack inlet"
+V8-BASE-01,baseline_18,Methane,C0,fuel_preheat,cold,25.0,650.0,4.130913392356444,fresh fuel 25 C -> T_pre
+V8-BASE-01,baseline_18,Methane,C0,water_heating,cold,25.0,111.3393789007726,1.6972541416045743,make-up water 25 C -> saturation
+V8-BASE-01,baseline_18,Methane,C0,water_vaporisation,cold,111.3443789007726,111.3543789007726,9.998380504147612,make-up water vaporisation
+V8-BASE-01,baseline_18,Methane,C0,steam_superheat,cold,111.3593789007726,650.0,4.973033515986906,steam saturation -> T_pre
+V8-BASE-01,baseline_18,Methane,C0,prereformer_duty,cold,649.995,650.005,18.99951732259512,pre-reformer reaction duty at T_pre
+V8-BASE-01,baseline_18,Methane,C0,reformate_preheat,cold,650.0,750.0,2.0553479042937326,reformate T_pre -> stack inlet
+V8-BASE-02,baseline_18,Methane,C1,cathode_exhaust_recuperation,hot,850.0,45.0,200.77361630196543,stack cathode exhaust -> 45 C [stack heat carrier]
+V8-BASE-02,baseline_18,Methane,C1,products_cooling_condensation,hot,1546.7381432437128,25.0,63.7912230112676,combustion products of the anode off-gas -> 25 C incl. condensation
+V8-BASE-02,baseline_18,Methane,C1,cathode_air_preheat,cold,76.97030506076777,750.0,171.17119993823565,"cathode air, compressor outlet -> stack inlet"
+V8-BASE-02,baseline_18,Methane,C1,fuel_preheat,cold,25.0,650.0,4.130913392356444,fresh fuel 25 C -> T_pre
+V8-BASE-02,baseline_18,Methane,C1,water_heating,cold,25.0,111.3393789007726,1.6972541416045743,make-up water 25 C -> saturation
+V8-BASE-02,baseline_18,Methane,C1,water_vaporisation,cold,111.3443789007726,111.3543789007726,9.998380504147612,make-up water vaporisation
+V8-BASE-02,baseline_18,Methane,C1,steam_superheat,cold,111.3593789007726,650.0,4.973033515986906,steam saturation -> T_pre
+V8-BASE-02,baseline_18,Methane,C1,prereformer_duty,cold,649.995,650.005,18.99951732259512,pre-reformer reaction duty at T_pre
+V8-BASE-02,baseline_18,Methane,C1,reformate_preheat,cold,650.0,750.0,2.0553479042937326,reformate T_pre -> stack inlet
+V8-BASE-03,baseline_18,Methane,C2,OMR_reaction_heat,hot,900.005,899.995,22.85610254874705,"oxidation of the anode off-gas in the OMR, isothermal at T_OTM"
+V8-BASE-03,baseline_18,Methane,C2,retentate_recuperation,hot,900.0,45.0,212.90926104898975,O2-depleted cathode exhaust (retentate) T_OTM -> 45 C [stack heat carrier]
+V8-BASE-03,baseline_18,Methane,C2,products_cooling_condensation,hot,899.9999999999999,25.0,43.607174651344366,combustion products of the anode off-gas -> 25 C incl. condensation
+V8-BASE-03,baseline_18,Methane,C2,cathode_air_preheat,cold,76.97030506076777,750.0,171.17119993823565,"cathode air, compressor outlet -> stack inlet"
+V8-BASE-03,baseline_18,Methane,C2,fuel_preheat,cold,25.0,650.0,4.130913392356444,fresh fuel 25 C -> T_pre
+V8-BASE-03,baseline_18,Methane,C2,water_heating,cold,25.0,111.3393789007726,1.6972541416045743,make-up water 25 C -> saturation
+V8-BASE-03,baseline_18,Methane,C2,water_vaporisation,cold,111.3443789007726,111.3543789007726,9.998380504147612,make-up water vaporisation
+V8-BASE-03,baseline_18,Methane,C2,steam_superheat,cold,111.3593789007726,650.0,4.973033515986906,steam saturation -> T_pre
+V8-BASE-03,baseline_18,Methane,C2,prereformer_duty,cold,649.995,650.005,18.99951732259512,pre-reformer reaction duty at T_pre
+V8-BASE-03,baseline_18,Methane,C2,reformate_preheat,cold,650.0,750.0,2.0553479042937326,reformate T_pre -> stack inlet
+V8-BASE-03,baseline_18,Methane,C2,OTM_feed_heating,cold,850.0,900.0,13.465189521070926,stack cathode exhaust (OTM feed) stack outlet -> T_OTM
+V8-BASE-03,baseline_18,Methane,C2,OTM_sweep_heating,cold,850.0,900.0,1.36102839545795,anode purge (OTM sweep) stack outlet -> T_OTM
+V8-BASE-04,baseline_18,Methane,C3,AOGR_cooling,hot,850.0,650.0,1.8981994709677323,"recycled anode off-gas, stack outlet -> T_pre [stack heat carrier]"
+V8-BASE-04,baseline_18,Methane,C3,OMR_reaction_heat,hot,900.005,899.995,17.069576793000333,"oxidation of the anode off-gas in the OMR, isothermal at T_OTM"
+V8-BASE-04,baseline_18,Methane,C3,retentate_recuperation,hot,900.0,45.0,240.54555443410973,O2-depleted cathode exhaust (retentate) T_OTM -> 45 C [stack heat carrier]
+V8-BASE-04,baseline_18,Methane,C3,products_cooling_condensation,hot,899.9999999999999,25.0,33.974876500073805,combustion products of the anode off-gas -> 25 C incl. condensation
+V8-BASE-04,baseline_18,Methane,C3,cathode_air_preheat,cold,76.97030506076777,750.0,192.66003126543285,"cathode air, compressor outlet -> stack inlet"
+V8-BASE-04,baseline_18,Methane,C3,fuel_preheat,cold,25.0,650.0,4.130913392356444,fresh fuel 25 C -> T_pre
+V8-BASE-04,baseline_18,Methane,C3,water_heating,cold,25.0,111.3393789007726,0.7733122698682671,make-up water 25 C -> saturation
+V8-BASE-04,baseline_18,Methane,C3,water_vaporisation,cold,111.3443789007726,111.3543789007726,4.555517133903885,make-up water vaporisation
+V8-BASE-04,baseline_18,Methane,C3,steam_superheat,cold,111.3593789007726,650.0,2.265840890948173,steam saturation -> T_pre
+V8-BASE-04,baseline_18,Methane,C3,CO2_recycle_preheat,cold,30.0,650.0,0.6396410971135573,recycled CO2 30 C -> T_pre
+V8-BASE-04,baseline_18,Methane,C3,prereformer_duty,cold,649.995,650.005,20.340127788300336,pre-reformer reaction duty at T_pre
+V8-BASE-04,baseline_18,Methane,C3,reformate_preheat,cold,650.0,750.0,2.5271555159547177,reformate T_pre -> stack inlet
+V8-BASE-04,baseline_18,Methane,C3,OTM_feed_heating,cold,850.0,900.0,15.18042826843552,stack cathode exhaust (OTM feed) stack outlet -> T_OTM
+V8-BASE-04,baseline_18,Methane,C3,OTM_sweep_heating,cold,850.0,900.0,1.143075087474017,anode purge (OTM sweep) stack outlet -> T_OTM
+V8-BASE-05,baseline_18,Methane,C4,AOGR_cooling,hot,850.0,650.0,1.986092212086767,"recycled anode off-gas, stack outlet -> T_pre [stack heat carrier]"
+V8-BASE-05,baseline_18,Methane,C4,OMR_reaction_heat,hot,900.005,899.995,17.126684096047857,"oxidation of the anode off-gas in the OMR, isothermal at T_OTM"
+V8-BASE-05,baseline_18,Methane,C4,retentate_recuperation,hot,900.0,45.0,246.78252472543775,O2-depleted cathode exhaust (retentate) T_OTM -> 45 C [stack heat carrier]
+V8-BASE-05,baseline_18,Methane,C4,products_cooling_condensation,hot,899.9999999999999,25.0,34.71430773040046,combustion products of the anode off-gas -> 25 C incl. condensation
+V8-BASE-05,baseline_18,Methane,C4,cathode_air_preheat,cold,76.97030506076779,750.0,197.51253091579483,"cathode air, compressor outlet -> stack inlet"
+V8-BASE-05,baseline_18,Methane,C4,fuel_preheat,cold,25.0,650.0,4.130913392356444,fresh fuel 25 C -> T_pre
+V8-BASE-05,baseline_18,Methane,C4,water_heating,cold,25.0,111.3393789007726,0.7695762965663917,make-up water 25 C -> saturation
+V8-BASE-05,baseline_18,Methane,C4,water_vaporisation,cold,111.3443789007726,111.3543789007726,4.53350883136991,make-up water vaporisation
+V8-BASE-05,baseline_18,Methane,C4,steam_superheat,cold,111.3593789007726,650.0,2.254894315541684,steam saturation -> T_pre
+V8-BASE-05,baseline_18,Methane,C4,CO2_recycle_preheat,cold,30.0,650.0,1.2082109612144991,recycled CO2 30 C -> T_pre
+V8-BASE-05,baseline_18,Methane,C4,prereformer_duty,cold,649.995,650.005,21.085862408118587,pre-reformer reaction duty at T_pre
+V8-BASE-05,baseline_18,Methane,C4,reformate_preheat,cold,650.0,750.0,2.6664662467756983,reformate T_pre -> stack inlet
+V8-BASE-05,baseline_18,Methane,C4,OTM_feed_heating,cold,850.0,900.0,15.572428074368815,stack cathode exhaust (OTM feed) stack outlet -> T_OTM
+V8-BASE-05,baseline_18,Methane,C4,OTM_sweep_heating,cold,850.0,900.0,1.1956226349935548,anode purge (OTM sweep) stack outlet -> T_OTM
+V8-BASE-06,baseline_18,Methane,C2_AIR_SENS,cathode_exhaust_recuperation,hot,850.0,45.0,200.77361630196543,stack cathode exhaust -> 45 C [stack heat carrier]
+V8-BASE-06,baseline_18,Methane,C2_AIR_SENS,OMR_reaction_heat,hot,900.005,899.995,22.96479043390826,"oxidation of the anode off-gas in the OMR, isothermal at T_OTM"
+V8-BASE-06,baseline_18,Methane,C2_AIR_SENS,retentate_recuperation,hot,900.0,45.0,6.738381174416293,O2-depleted cathode exhaust (retentate) T_OTM -> 45 C [stack heat carrier]
+V8-BASE-06,baseline_18,Methane,C2_AIR_SENS,products_cooling_condensation,hot,899.9999999999999,25.0,43.60717465000363,combustion products of the anode off-gas -> 25 C incl. condensation
+V8-BASE-06,baseline_18,Methane,C2_AIR_SENS,cathode_air_preheat,cold,76.97030506076777,750.0,171.17119993823565,"cathode air, compressor outlet -> stack inlet"
+V8-BASE-06,baseline_18,Methane,C2_AIR_SENS,fuel_preheat,cold,25.0,650.0,4.130913392356444,fresh fuel 25 C -> T_pre
+V8-BASE-06,baseline_18,Methane,C2_AIR_SENS,water_heating,cold,25.0,111.3393789007726,1.6972541416045743,make-up water 25 C -> saturation
+V8-BASE-06,baseline_18,Methane,C2_AIR_SENS,water_vaporisation,cold,111.3443789007726,111.3543789007726,9.998380504147612,make-up water vaporisation
+V8-BASE-06,baseline_18,Methane,C2_AIR_SENS,steam_superheat,cold,111.3593789007726,650.0,4.973033515986906,steam saturation -> T_pre
+V8-BASE-06,baseline_18,Methane,C2_AIR_SENS,prereformer_duty,cold,649.995,650.005,18.99951732259512,pre-reformer reaction duty at T_pre
+V8-BASE-06,baseline_18,Methane,C2_AIR_SENS,reformate_preheat,cold,650.0,750.0,2.0553479042937326,reformate T_pre -> stack inlet
+V8-BASE-06,baseline_18,Methane,C2_AIR_SENS,OTM_feed_heating,cold,72.85301125365896,900.0,7.824411114456292,compressed ambient air (C2_AIR_SENS OTM feed) -> T_OTM
+V8-BASE-06,baseline_18,Methane,C2_AIR_SENS,OTM_sweep_heating,cold,850.0,900.0,1.36102839545795,anode purge (OTM sweep) stack outlet -> T_OTM
+V8-BASE-07,baseline_18,Biogas,C0,flue_gas_recuperation,hot,921.2909997113784,45.0,263.02792852536464,C0 afterburner flue gas (anode purge + cathode exhaust) -> 45 C [stack heat carrier]
+V8-BASE-07,baseline_18,Biogas,C0,cathode_air_preheat,cold,76.97030506076777,750.0,185.22782370527355,"cathode air, compressor outlet -> stack inlet"
+V8-BASE-07,baseline_18,Biogas,C0,fuel_preheat,cold,25.0,650.0,6.56279474372991,fresh fuel 25 C -> T_pre
+V8-BASE-07,baseline_18,Biogas,C0,water_heating,cold,25.0,111.3393789007726,1.6972493848347483,make-up water 25 C -> saturation
+V8-BASE-07,baseline_18,Biogas,C0,water_vaporisation,cold,111.3443789007726,111.3543789007726,9.998352482419136,make-up water vaporisation
+V8-BASE-07,baseline_18,Biogas,C0,steam_superheat,cold,111.3593789007726,650.0,4.97301957843024,steam saturation -> T_pre
+V8-BASE-07,baseline_18,Biogas,C0,prereformer_duty,cold,649.995,650.005,21.231260142168665,pre-reformer reaction duty at T_pre
+V8-BASE-07,baseline_18,Biogas,C0,reformate_preheat,cold,650.0,750.0,2.475574741235121,reformate T_pre -> stack inlet
+V8-BASE-08,baseline_18,Biogas,C1,cathode_exhaust_recuperation,hot,850.0,45.0,217.70520855940904,stack cathode exhaust -> 45 C [stack heat carrier]
+V8-BASE-08,baseline_18,Biogas,C1,products_cooling_condensation,hot,1467.5624210430228,25.0,67.46259352105022,combustion products of the anode off-gas -> 25 C incl. condensation
+V8-BASE-08,baseline_18,Biogas,C1,cathode_air_preheat,cold,76.97030506076777,750.0,185.22782370527355,"cathode air, compressor outlet -> stack inlet"
+V8-BASE-08,baseline_18,Biogas,C1,fuel_preheat,cold,25.0,650.0,6.56279474372991,fresh fuel 25 C -> T_pre
+V8-BASE-08,baseline_18,Biogas,C1,water_heating,cold,25.0,111.3393789007726,1.6972493848347483,make-up water 25 C -> saturation
+V8-BASE-08,baseline_18,Biogas,C1,water_vaporisation,cold,111.3443789007726,111.3543789007726,9.998352482419136,make-up water vaporisation
+V8-BASE-08,baseline_18,Biogas,C1,steam_superheat,cold,111.3593789007726,650.0,4.97301957843024,steam saturation -> T_pre
+V8-BASE-08,baseline_18,Biogas,C1,prereformer_duty,cold,649.995,650.005,21.231260142168665,pre-reformer reaction duty at T_pre
+V8-BASE-08,baseline_18,Biogas,C1,reformate_preheat,cold,650.0,750.0,2.475574741235121,reformate T_pre -> stack inlet
+V8-BASE-09,baseline_18,Biogas,C2,OMR_reaction_heat,hot,900.005,899.995,23.13731149365059,"oxidation of the anode off-gas in the OMR, isothermal at T_OTM"
+V8-BASE-09,baseline_18,Biogas,C2,retentate_recuperation,hot,900.0,45.0,230.97641153792983,O2-depleted cathode exhaust (retentate) T_OTM -> 45 C [stack heat carrier]
+V8-BASE-09,baseline_18,Biogas,C2,products_cooling_condensation,hot,899.9999999999999,25.0,46.93001331759436,combustion products of the anode off-gas -> 25 C incl. condensation
+V8-BASE-09,baseline_18,Biogas,C2,cathode_air_preheat,cold,76.97030506076777,750.0,185.22782370527355,"cathode air, compressor outlet -> stack inlet"
+V8-BASE-09,baseline_18,Biogas,C2,fuel_preheat,cold,25.0,650.0,6.56279474372991,fresh fuel 25 C -> T_pre
+V8-BASE-09,baseline_18,Biogas,C2,water_heating,cold,25.0,111.3393789007726,1.6972493848347483,make-up water 25 C -> saturation
+V8-BASE-09,baseline_18,Biogas,C2,water_vaporisation,cold,111.3443789007726,111.3543789007726,9.998352482419136,make-up water vaporisation
+V8-BASE-09,baseline_18,Biogas,C2,steam_superheat,cold,111.3593789007726,650.0,4.97301957843024,steam saturation -> T_pre
+V8-BASE-09,baseline_18,Biogas,C2,prereformer_duty,cold,649.995,650.005,21.231260142168665,pre-reformer reaction duty at T_pre
+V8-BASE-09,baseline_18,Biogas,C2,reformate_preheat,cold,650.0,750.0,2.475574741235121,reformate T_pre -> stack inlet
+V8-BASE-09,baseline_18,Biogas,C2,OTM_feed_heating,cold,850.0,900.0,14.60072772123604,stack cathode exhaust (OTM feed) stack outlet -> T_OTM
+V8-BASE-09,baseline_18,Biogas,C2,OTM_sweep_heating,cold,850.0,900.0,1.5889064772675567,anode purge (OTM sweep) stack outlet -> T_OTM
+V8-BASE-10,baseline_18,Biogas,C3,AOGR_cooling,hot,850.0,650.0,2.3400010749745306,"recycled anode off-gas, stack outlet -> T_pre [stack heat carrier]"
+V8-BASE-10,baseline_18,Biogas,C3,OMR_reaction_heat,hot,900.005,899.995,17.31570463438658,"oxidation of the anode off-gas in the OMR, isothermal at T_OTM"
+V8-BASE-10,baseline_18,Biogas,C3,retentate_recuperation,hot,900.0,45.0,269.928408955258,O2-depleted cathode exhaust (retentate) T_OTM -> 45 C [stack heat carrier]
+V8-BASE-10,baseline_18,Biogas,C3,products_cooling_condensation,hot,899.9999999999999,25.0,37.70022297759272,combustion products of the anode off-gas -> 25 C incl. condensation
+V8-BASE-10,baseline_18,Biogas,C3,cathode_air_preheat,cold,76.97030506076779,750.0,215.52052094699383,"cathode air, compressor outlet -> stack inlet"
+V8-BASE-10,baseline_18,Biogas,C3,fuel_preheat,cold,25.0,650.0,6.56279474372991,fresh fuel 25 C -> T_pre
+V8-BASE-10,baseline_18,Biogas,C3,water_heating,cold,25.0,111.3393789007726,0.7571209165641264,make-up water 25 C -> saturation
+V8-BASE-10,baseline_18,Biogas,C3,water_vaporisation,cold,111.3443789007726,111.3543789007726,4.460135241915199,make-up water vaporisation
+V8-BASE-10,baseline_18,Biogas,C3,steam_superheat,cold,111.3593789007726,650.0,2.218399473262455,steam saturation -> T_pre
+V8-BASE-10,baseline_18,Biogas,C3,CO2_recycle_preheat,cold,30.0,650.0,1.066065507397198,recycled CO2 30 C -> T_pre
+V8-BASE-10,baseline_18,Biogas,C3,prereformer_duty,cold,649.995,650.005,23.85863686140065,pre-reformer reaction duty at T_pre
+V8-BASE-10,baseline_18,Biogas,C3,reformate_preheat,cold,650.0,750.0,3.2304075206119336,reformate T_pre -> stack inlet
+V8-BASE-10,baseline_18,Biogas,C3,OTM_feed_heating,cold,850.0,900.0,17.02716981945946,stack cathode exhaust (OTM feed) stack outlet -> T_OTM
+V8-BASE-10,baseline_18,Biogas,C3,OTM_sweep_heating,cold,850.0,900.0,1.4071775033955305,anode purge (OTM sweep) stack outlet -> T_OTM
+V8-BASE-11,baseline_18,Biogas,C4,AOGR_cooling,hot,850.0,650.0,2.488344711493937,"recycled anode off-gas, stack outlet -> T_pre [stack heat carrier]"
+V8-BASE-11,baseline_18,Biogas,C4,OMR_reaction_heat,hot,900.005,899.995,17.37997046466914,"oxidation of the anode off-gas in the OMR, isothermal at T_OTM"
+V8-BASE-11,baseline_18,Biogas,C4,retentate_recuperation,hot,900.0,45.0,278.44058029229467,O2-depleted cathode exhaust (retentate) T_OTM -> 45 C [stack heat carrier]
+V8-BASE-11,baseline_18,Biogas,C4,products_cooling_condensation,hot,899.9999999999999,25.0,38.95500730823733,combustion products of the anode off-gas -> 25 C incl. condensation
+V8-BASE-11,baseline_18,Biogas,C4,cathode_air_preheat,cold,76.97030506076779,750.0,222.1431769034148,"cathode air, compressor outlet -> stack inlet"
+V8-BASE-11,baseline_18,Biogas,C4,fuel_preheat,cold,25.0,650.0,6.56279474372991,fresh fuel 25 C -> T_pre
+V8-BASE-11,baseline_18,Biogas,C4,water_heating,cold,25.0,111.3393789007726,0.752866188421244,make-up water 25 C -> saturation
+V8-BASE-11,baseline_18,Biogas,C4,water_vaporisation,cold,111.3443789007726,111.3543789007726,4.435070998516736,make-up water vaporisation
+V8-BASE-11,baseline_18,Biogas,C4,steam_superheat,cold,111.3593789007726,650.0,2.2059329220623205,steam saturation -> T_pre
+V8-BASE-11,baseline_18,Biogas,C4,CO2_recycle_preheat,cold,30.0,650.0,2.013679291750268,recycled CO2 30 C -> T_pre
+V8-BASE-11,baseline_18,Biogas,C4,prereformer_duty,cold,649.995,650.005,24.87698394829493,pre-reformer reaction duty at T_pre
+V8-BASE-11,baseline_18,Biogas,C4,reformate_preheat,cold,650.0,750.0,3.467654219398512,reformate T_pre -> stack inlet
+V8-BASE-11,baseline_18,Biogas,C4,OTM_feed_heating,cold,850.0,900.0,17.562168281439767,stack cathode exhaust (OTM feed) stack outlet -> T_OTM
+V8-BASE-11,baseline_18,Biogas,C4,OTM_sweep_heating,cold,850.0,900.0,1.4958400649064745,anode purge (OTM sweep) stack outlet -> T_OTM
+V8-BASE-12,baseline_18,Biogas,C2_AIR_SENS,cathode_exhaust_recuperation,hot,850.0,45.0,217.70520855940904,stack cathode exhaust -> 45 C [stack heat carrier]
+V8-BASE-12,baseline_18,Biogas,C2_AIR_SENS,OMR_reaction_heat,hot,900.005,899.995,23.25589131930165,"oxidation of the anode off-gas in the OMR, isothermal at T_OTM"
+V8-BASE-12,baseline_18,Biogas,C2_AIR_SENS,retentate_recuperation,hot,900.0,45.0,6.738362284919616,O2-depleted cathode exhaust (retentate) T_OTM -> 45 C [stack heat carrier]
+V8-BASE-12,baseline_18,Biogas,C2_AIR_SENS,products_cooling_condensation,hot,899.9999999999999,25.0,46.93001332153111,combustion products of the anode off-gas -> 25 C incl. condensation
+V8-BASE-12,baseline_18,Biogas,C2_AIR_SENS,cathode_air_preheat,cold,76.97030506076777,750.0,185.22782370527355,"cathode air, compressor outlet -> stack inlet"
+V8-BASE-12,baseline_18,Biogas,C2_AIR_SENS,fuel_preheat,cold,25.0,650.0,6.56279474372991,fresh fuel 25 C -> T_pre
+V8-BASE-12,baseline_18,Biogas,C2_AIR_SENS,water_heating,cold,25.0,111.3393789007726,1.6972493848347483,make-up water 25 C -> saturation
+V8-BASE-12,baseline_18,Biogas,C2_AIR_SENS,water_vaporisation,cold,111.3443789007726,111.3543789007726,9.998352482419136,make-up water vaporisation
+V8-BASE-12,baseline_18,Biogas,C2_AIR_SENS,steam_superheat,cold,111.3593789007726,650.0,4.97301957843024,steam saturation -> T_pre
+V8-BASE-12,baseline_18,Biogas,C2_AIR_SENS,prereformer_duty,cold,649.995,650.005,21.231260142168665,pre-reformer reaction duty at T_pre
+V8-BASE-12,baseline_18,Biogas,C2_AIR_SENS,reformate_preheat,cold,650.0,750.0,2.475574741235121,reformate T_pre -> stack inlet
+V8-BASE-12,baseline_18,Biogas,C2_AIR_SENS,OTM_feed_heating,cold,72.85301125365896,900.0,7.824389187101503,compressed ambient air (C2_AIR_SENS OTM feed) -> T_OTM
+V8-BASE-12,baseline_18,Biogas,C2_AIR_SENS,OTM_sweep_heating,cold,850.0,900.0,1.5889064772675567,anode purge (OTM sweep) stack outlet -> T_OTM
+V8-BASE-13,baseline_18,Propane,C0,flue_gas_recuperation,hot,925.1940107370956,45.0,243.77467045163485,C0 afterburner flue gas (anode purge + cathode exhaust) -> 45 C [stack heat carrier]
+V8-BASE-13,baseline_18,Propane,C0,cathode_air_preheat,cold,76.97030506076777,750.0,171.89425282014642,"cathode air, compressor outlet -> stack inlet"
+V8-BASE-13,baseline_18,Propane,C0,fuel_preheat,cold,25.0,650.0,3.880948378783619,fresh fuel 25 C -> T_pre
+V8-BASE-13,baseline_18,Propane,C0,water_heating,cold,25.0,111.3393789007726,1.9983195470710484,make-up water 25 C -> saturation
+V8-BASE-13,baseline_18,Propane,C0,water_vaporisation,cold,111.3443789007726,111.3543789007726,11.771931327622628,make-up water vaporisation
+V8-BASE-13,baseline_18,Propane,C0,steam_superheat,cold,111.3593789007726,650.0,5.8551691462311055,steam saturation -> T_pre
+V8-BASE-13,baseline_18,Propane,C0,prereformer_duty,cold,649.995,650.005,17.198927934710476,pre-reformer reaction duty at T_pre
+V8-BASE-13,baseline_18,Propane,C0,reformate_preheat,cold,650.0,750.0,2.1391923548449228,reformate T_pre -> stack inlet
+V8-BASE-14,baseline_18,Propane,C1,cathode_exhaust_recuperation,hot,850.0,45.0,201.7464508302826,stack cathode exhaust -> 45 C [stack heat carrier]
+V8-BASE-14,baseline_18,Propane,C1,products_cooling_condensation,hot,1521.0577157126295,25.0,63.6839545154568,combustion products of the anode off-gas -> 25 C incl. condensation
+V8-BASE-14,baseline_18,Propane,C1,cathode_air_preheat,cold,76.97030506076777,750.0,171.89425282014642,"cathode air, compressor outlet -> stack inlet"
+V8-BASE-14,baseline_18,Propane,C1,fuel_preheat,cold,25.0,650.0,3.880948378783619,fresh fuel 25 C -> T_pre
+V8-BASE-14,baseline_18,Propane,C1,water_heating,cold,25.0,111.3393789007726,1.9983195470710484,make-up water 25 C -> saturation
+V8-BASE-14,baseline_18,Propane,C1,water_vaporisation,cold,111.3443789007726,111.3543789007726,11.771931327622628,make-up water vaporisation
+V8-BASE-14,baseline_18,Propane,C1,steam_superheat,cold,111.3593789007726,650.0,5.8551691462311055,steam saturation -> T_pre
+V8-BASE-14,baseline_18,Propane,C1,prereformer_duty,cold,649.995,650.005,17.198927934710476,pre-reformer reaction duty at T_pre
+V8-BASE-14,baseline_18,Propane,C1,reformate_preheat,cold,650.0,750.0,2.1391923548449228,reformate T_pre -> stack inlet
+V8-BASE-15,baseline_18,Propane,C2,OMR_reaction_heat,hot,900.005,899.995,22.51636648761038,"oxidation of the anode off-gas in the OMR, isothermal at T_OTM"
+V8-BASE-15,baseline_18,Propane,C2,retentate_recuperation,hot,900.0,45.0,213.97240110974016,O2-depleted cathode exhaust (retentate) T_OTM -> 45 C [stack heat carrier]
+V8-BASE-15,baseline_18,Propane,C2,products_cooling_condensation,hot,899.9999999999999,25.0,43.76342066183327,combustion products of the anode off-gas -> 25 C incl. condensation
+V8-BASE-15,baseline_18,Propane,C2,cathode_air_preheat,cold,76.97030506076777,750.0,171.89425282014642,"cathode air, compressor outlet -> stack inlet"
+V8-BASE-15,baseline_18,Propane,C2,fuel_preheat,cold,25.0,650.0,3.880948378783619,fresh fuel 25 C -> T_pre
+V8-BASE-15,baseline_18,Propane,C2,water_heating,cold,25.0,111.3393789007726,1.9983195470710484,make-up water 25 C -> saturation
+V8-BASE-15,baseline_18,Propane,C2,water_vaporisation,cold,111.3443789007726,111.3543789007726,11.771931327622628,make-up water vaporisation
+V8-BASE-15,baseline_18,Propane,C2,steam_superheat,cold,111.3593789007726,650.0,5.8551691462311055,steam saturation -> T_pre
+V8-BASE-15,baseline_18,Propane,C2,prereformer_duty,cold,649.995,650.005,17.198927934710476,pre-reformer reaction duty at T_pre
+V8-BASE-15,baseline_18,Propane,C2,reformate_preheat,cold,650.0,750.0,2.1391923548449228,reformate T_pre -> stack inlet
+V8-BASE-15,baseline_18,Propane,C2,OTM_feed_heating,cold,850.0,900.0,13.530432773890285,stack cathode exhaust (OTM feed) stack outlet -> T_OTM
+V8-BASE-15,baseline_18,Propane,C2,OTM_sweep_heating,cold,850.0,900.0,1.4023375656688586,anode purge (OTM sweep) stack outlet -> T_OTM
+V8-BASE-16,baseline_18,Propane,C3,AOGR_cooling,hot,850.0,650.0,1.9918760870611223,"recycled anode off-gas, stack outlet -> T_pre [stack heat carrier]"
+V8-BASE-16,baseline_18,Propane,C3,OMR_reaction_heat,hot,900.005,899.995,16.830265826552452,"oxidation of the anode off-gas in the OMR, isothermal at T_OTM"
+V8-BASE-16,baseline_18,Propane,C3,retentate_recuperation,hot,900.0,45.0,245.14725954773277,O2-depleted cathode exhaust (retentate) T_OTM -> 45 C [stack heat carrier]
+V8-BASE-16,baseline_18,Propane,C3,products_cooling_condensation,hot,899.9999999999999,25.0,34.42397507424394,combustion products of the anode off-gas -> 25 C incl. condensation
+V8-BASE-16,baseline_18,Propane,C3,cathode_air_preheat,cold,76.97030506076777,750.0,196.13640680124573,"cathode air, compressor outlet -> stack inlet"
+V8-BASE-16,baseline_18,Propane,C3,fuel_preheat,cold,25.0,650.0,3.880948378783619,fresh fuel 25 C -> T_pre
+V8-BASE-16,baseline_18,Propane,C3,water_heating,cold,25.0,111.3393789007726,1.0863960563841673,make-up water 25 C -> saturation
+V8-BASE-16,baseline_18,Propane,C3,water_vaporisation,cold,111.3443789007726,111.3543789007726,6.3998672229871305,make-up water vaporisation
+V8-BASE-16,baseline_18,Propane,C3,steam_superheat,cold,111.3593789007726,650.0,3.1831909362299555,steam saturation -> T_pre
+V8-BASE-16,baseline_18,Propane,C3,CO2_recycle_preheat,cold,30.0,650.0,0.753103071684702,recycled CO2 30 C -> T_pre
+V8-BASE-16,baseline_18,Propane,C3,prereformer_duty,cold,649.995,650.005,18.9801337675642,pre-reformer reaction duty at T_pre
+V8-BASE-16,baseline_18,Propane,C3,reformate_preheat,cold,650.0,750.0,2.6848539863894416,reformate T_pre -> stack inlet
+V8-BASE-16,baseline_18,Propane,C3,OTM_feed_heating,cold,850.0,900.0,15.468483404867529,stack cathode exhaust (OTM feed) stack outlet -> T_OTM
+V8-BASE-16,baseline_18,Propane,C3,OTM_sweep_heating,cold,850.0,900.0,1.1989243337188211,anode purge (OTM sweep) stack outlet -> T_OTM
+V8-BASE-17,baseline_18,Propane,C4,AOGR_cooling,hot,850.0,650.0,2.0958327460141035,"recycled anode off-gas, stack outlet -> T_pre [stack heat carrier]"
+V8-BASE-17,baseline_18,Propane,C4,OMR_reaction_heat,hot,900.005,899.995,16.889516601489973,"oxidation of the anode off-gas in the OMR, isothermal at T_OTM"
+V8-BASE-17,baseline_18,Propane,C4,retentate_recuperation,hot,900.0,45.0,252.20505413059456,O2-depleted cathode exhaust (retentate) T_OTM -> 45 C [stack heat carrier]
+V8-BASE-17,baseline_18,Propane,C4,products_cooling_condensation,hot,899.9999999999999,25.0,35.30028025396621,combustion products of the anode off-gas -> 25 C incl. condensation
+V8-BASE-17,baseline_18,Propane,C4,cathode_air_preheat,cold,76.97030506076779,750.0,201.62752574958895,"cathode air, compressor outlet -> stack inlet"
+V8-BASE-17,baseline_18,Propane,C4,fuel_preheat,cold,25.0,650.0,3.880948378783619,fresh fuel 25 C -> T_pre
+V8-BASE-17,baseline_18,Propane,C4,water_heating,cold,25.0,111.3393789007726,1.0825000530302376,make-up water 25 C -> saturation
+V8-BASE-17,baseline_18,Propane,C4,water_vaporisation,cold,111.3443789007726,111.3543789007726,6.376916196960309,make-up water vaporisation
+V8-BASE-17,baseline_18,Propane,C4,steam_superheat,cold,111.3593789007726,650.0,3.1717754653334183,steam saturation -> T_pre
+V8-BASE-17,baseline_18,Propane,C4,CO2_recycle_preheat,cold,30.0,650.0,1.4225280242933245,recycled CO2 30 C -> T_pre
+V8-BASE-17,baseline_18,Propane,C4,prereformer_duty,cold,649.995,650.005,19.825571885834066,pre-reformer reaction duty at T_pre
+V8-BASE-17,baseline_18,Propane,C4,reformate_preheat,cold,650.0,750.0,2.850279353336319,reformate T_pre -> stack inlet
+V8-BASE-17,baseline_18,Propane,C4,OTM_feed_heating,cold,850.0,900.0,15.91207283654245,stack cathode exhaust (OTM feed) stack outlet -> T_OTM
+V8-BASE-17,baseline_18,Propane,C4,OTM_sweep_heating,cold,850.0,900.0,1.26106918671384,anode purge (OTM sweep) stack outlet -> T_OTM
+V8-BASE-18,baseline_18,Propane,C2_AIR_SENS,cathode_exhaust_recuperation,hot,850.0,45.0,201.7464508302826,stack cathode exhaust -> 45 C [stack heat carrier]
+V8-BASE-18,baseline_18,Propane,C2_AIR_SENS,OMR_reaction_heat,hot,900.005,899.995,22.62578549248149,"oxidation of the anode off-gas in the OMR, isothermal at T_OTM"
+V8-BASE-18,baseline_18,Propane,C2_AIR_SENS,retentate_recuperation,hot,900.0,45.0,6.611384084671399,O2-depleted cathode exhaust (retentate) T_OTM -> 45 C [stack heat carrier]
+V8-BASE-18,baseline_18,Propane,C2_AIR_SENS,products_cooling_condensation,hot,899.9999999999999,25.0,43.76342065777814,combustion products of the anode off-gas -> 25 C incl. condensation
+V8-BASE-18,baseline_18,Propane,C2_AIR_SENS,cathode_air_preheat,cold,76.97030506076777,750.0,171.89425282014642,"cathode air, compressor outlet -> stack inlet"
+V8-BASE-18,baseline_18,Propane,C2_AIR_SENS,fuel_preheat,cold,25.0,650.0,3.880948378783619,fresh fuel 25 C -> T_pre
+V8-BASE-18,baseline_18,Propane,C2_AIR_SENS,water_heating,cold,25.0,111.3393789007726,1.9983195470710484,make-up water 25 C -> saturation
+V8-BASE-18,baseline_18,Propane,C2_AIR_SENS,water_vaporisation,cold,111.3443789007726,111.3543789007726,11.771931327622628,make-up water vaporisation
+V8-BASE-18,baseline_18,Propane,C2_AIR_SENS,steam_superheat,cold,111.3593789007726,650.0,5.8551691462311055,steam saturation -> T_pre
+V8-BASE-18,baseline_18,Propane,C2_AIR_SENS,prereformer_duty,cold,649.995,650.005,17.198927934710476,pre-reformer reaction duty at T_pre
+V8-BASE-18,baseline_18,Propane,C2_AIR_SENS,reformate_preheat,cold,650.0,750.0,2.1391923548449228,reformate T_pre -> stack inlet
+V8-BASE-18,baseline_18,Propane,C2_AIR_SENS,OTM_feed_heating,cold,72.85301125365896,900.0,7.676945805139402,compressed ambient air (C2_AIR_SENS OTM feed) -> T_OTM
+V8-BASE-18,baseline_18,Propane,C2_AIR_SENS,OTM_sweep_heating,cold,850.0,900.0,1.4023375656688586,anode purge (OTM sweep) stack outlet -> T_OTM
+KNEE_Biogas_EXT,knee,Biogas,EXT,AOGR_cooling,hot,777.7891409303616,656.0948454932133,1.5096279559347463,"recycled anode off-gas, stack outlet -> T_pre [stack heat carrier]"
+KNEE_Biogas_EXT,knee,Biogas,EXT,cathode_exhaust_recuperation,hot,777.7891409303616,45.0,276.9523918961514,stack cathode exhaust -> 45 C [stack heat carrier]
+KNEE_Biogas_EXT,knee,Biogas,EXT,products_cooling_condensation,hot,1136.0731016366294,25.0,33.37840776031423,combustion products of the anode off-gas -> 25 C incl. condensation
+KNEE_Biogas_EXT,knee,Biogas,EXT,cathode_air_preheat,cold,30.46956650051669,677.7891409303616,246.6970747114236,"cathode air, compressor outlet -> stack inlet"
+KNEE_Biogas_EXT,knee,Biogas,EXT,fuel_preheat,cold,25.0,656.0948454932133,6.643064853189564,fresh fuel 25 C -> T_pre
+KNEE_Biogas_EXT,knee,Biogas,EXT,CO2_recycle_preheat,cold,30.0,656.0948454932133,0.0138368095596404,recycled CO2 30 C -> T_pre
+KNEE_Biogas_EXT,knee,Biogas,EXT,prereformer_duty,cold,656.0898454932133,656.0998454932133,25.87533016890913,pre-reformer reaction duty at T_pre
+KNEE_Biogas_EXT,knee,Biogas,EXT,reformate_preheat,cold,656.0948454932133,677.7891409303616,0.5662018561020972,reformate T_pre -> stack inlet
+KNEE_Biogas_OTM,knee,Biogas,OTM,AOGR_cooling,hot,806.7049137069073,453.7700003894721,5.503065245086404,"recycled anode off-gas, stack outlet -> T_pre [stack heat carrier]"
+KNEE_Biogas_OTM,knee,Biogas,OTM,OTM_feed_cooling,hot,806.7049137069073,805.3004805733425,0.2870764315913732,stack cathode exhaust (OTM feed) stack outlet -> T_OTM [stack heat carrier]
+KNEE_Biogas_OTM,knee,Biogas,OTM,OTM_sweep_cooling,hot,806.7049137069073,805.3004805733425,0.040294635642283,anode purge (OTM sweep) stack outlet -> T_OTM [stack heat carrier]
+KNEE_Biogas_OTM,knee,Biogas,OTM,OMR_reaction_heat,hot,805.3054805733425,805.2954805733425,9.798139070107077,"oxidation of the anode off-gas in the OMR, isothermal at T_OTM"
+KNEE_Biogas_OTM,knee,Biogas,OTM,retentate_recuperation,hot,805.3004805733425,45.0,144.16464935747723,O2-depleted cathode exhaust (retentate) T_OTM -> 45 C [stack heat carrier]
+KNEE_Biogas_OTM,knee,Biogas,OTM,products_cooling_condensation,hot,805.3004805733423,25.0,38.299328534328055,combustion products of the anode off-gas -> 25 C incl. condensation
+KNEE_Biogas_OTM,knee,Biogas,OTM,cathode_air_preheat,cold,30.47740026803336,706.7049137069073,132.24193832915148,"cathode air, compressor outlet -> stack inlet"
+KNEE_Biogas_OTM,knee,Biogas,OTM,fuel_preheat,cold,25.0,453.7700003894721,4.123570193388147,fresh fuel 25 C -> T_pre
+KNEE_Biogas_OTM,knee,Biogas,OTM,water_heating,cold,25.0,99.59798511934116,0.9956472522209978,make-up water 25 C -> saturation
+KNEE_Biogas_OTM,knee,Biogas,OTM,water_vaporisation,cold,99.60298511934116,99.61298511934116,6.933122746029,make-up water vaporisation
+KNEE_Biogas_OTM,knee,Biogas,OTM,steam_superheat,cold,99.61798511934116,453.7700003894721,2.162298967512804,steam saturation -> T_pre
+KNEE_Biogas_OTM,knee,Biogas,OTM,CO2_recycle_preheat,cold,30.0,453.7700003894721,0.0062790855059552,recycled CO2 30 C -> T_pre
+KNEE_Biogas_OTM,knee,Biogas,OTM,prereformer_duty,cold,453.7650003894721,453.7750003894721,5.552554481394452,pre-reformer reaction duty at T_pre
+KNEE_Biogas_OTM,knee,Biogas,OTM,reformate_preheat,cold,453.7700003894721,706.7049137069073,8.969064728749885,reformate T_pre -> stack inlet
+KNEE_Methane_EXT,knee,Methane,EXT,AOGR_cooling,hot,775.1447976639946,450.0920090046672,4.475559086219164,"recycled anode off-gas, stack outlet -> T_pre [stack heat carrier]"
+KNEE_Methane_EXT,knee,Methane,EXT,cathode_exhaust_recuperation,hot,775.1447976639946,45.0,131.2280462725277,stack cathode exhaust -> 45 C [stack heat carrier]
+KNEE_Methane_EXT,knee,Methane,EXT,products_cooling_condensation,hot,1122.5422097249257,25.0,35.03510487749091,combustion products of the anode off-gas -> 25 C incl. condensation
+KNEE_Methane_EXT,knee,Methane,EXT,cathode_air_preheat,cold,30.469822095314463,675.1447976639946,119.39708704384978,"cathode air, compressor outlet -> stack inlet"
+KNEE_Methane_EXT,knee,Methane,EXT,fuel_preheat,cold,25.0,450.0920090046672,2.508889448712887,fresh fuel 25 C -> T_pre
+KNEE_Methane_EXT,knee,Methane,EXT,water_heating,cold,25.0,99.59601473170048,0.434924322460116,make-up water 25 C -> saturation
+KNEE_Methane_EXT,knee,Methane,EXT,water_vaporisation,cold,99.6010147317005,99.6110147317005,3.028656624235098,make-up water vaporisation
+KNEE_Methane_EXT,knee,Methane,EXT,steam_superheat,cold,99.6160147317005,450.0920090046672,0.9342214034922484,steam saturation -> T_pre
+KNEE_Methane_EXT,knee,Methane,EXT,CO2_recycle_preheat,cold,30.0,450.0920090046672,0.0001108397522169,recycled CO2 30 C -> T_pre
+KNEE_Methane_EXT,knee,Methane,EXT,prereformer_duty,cold,450.0870090046672,450.0970090046672,4.247663579707478,pre-reformer reaction duty at T_pre
+KNEE_Methane_EXT,knee,Methane,EXT,reformate_preheat,cold,450.0920090046672,675.1447976639946,5.690477003581194,reformate T_pre -> stack inlet
+KNEE_Methane_OTM,knee,Methane,OTM,AOGR_cooling,hot,800.3924589366998,450.4442111271399,8.83448450015058,"recycled anode off-gas, stack outlet -> T_pre [stack heat carrier]"
+KNEE_Methane_OTM,knee,Methane,OTM,OTM_feed_cooling,hot,800.3924589366998,800.0919340011641,0.0530598075786201,stack cathode exhaust (OTM feed) stack outlet -> T_OTM [stack heat carrier]
+KNEE_Methane_OTM,knee,Methane,OTM,OTM_sweep_cooling,hot,800.3924589366998,800.0919340011641,0.0053236326333632,anode purge (OTM sweep) stack outlet -> T_OTM [stack heat carrier]
+KNEE_Methane_OTM,knee,Methane,OTM,OMR_reaction_heat,hot,800.0969340011641,800.0869340011641,8.036014001237225,"oxidation of the anode off-gas in the OMR, isothermal at T_OTM"
+KNEE_Methane_OTM,knee,Methane,OTM,retentate_recuperation,hot,800.0919340011641,45.0,123.72690395599088,O2-depleted cathode exhaust (retentate) T_OTM -> 45 C [stack heat carrier]
+KNEE_Methane_OTM,knee,Methane,OTM,products_cooling_condensation,hot,800.0919340011636,25.0,24.013817168148776,combustion products of the anode off-gas -> 25 C incl. condensation
+KNEE_Methane_OTM,knee,Methane,OTM,cathode_air_preheat,cold,30.570330865624086,700.3924589366998,113.90943036336442,"cathode air, compressor outlet -> stack inlet"
+KNEE_Methane_OTM,knee,Methane,OTM,fuel_preheat,cold,25.0,450.4442111271399,2.5115219963919166,fresh fuel 25 C -> T_pre
+KNEE_Methane_OTM,knee,Methane,OTM,water_heating,cold,25.0,99.62214617702584,0.1051109702984867,make-up water 25 C -> saturation
+KNEE_Methane_OTM,knee,Methane,OTM,water_vaporisation,cold,99.62714617702584,99.63714617702584,0.7316655938217742,make-up water vaporisation
+KNEE_Methane_OTM,knee,Methane,OTM,steam_superheat,cold,99.64214617702584,450.4442111271399,0.2259204128629859,steam saturation -> T_pre
+KNEE_Methane_OTM,knee,Methane,OTM,CO2_recycle_preheat,cold,30.0,450.4442111271399,0.0014155423405134,recycled CO2 30 C -> T_pre
+KNEE_Methane_OTM,knee,Methane,OTM,prereformer_duty,cold,450.4392111271399,450.4492111271399,3.946334569305918,pre-reformer reaction duty at T_pre
+KNEE_Methane_OTM,knee,Methane,OTM,reformate_preheat,cold,450.4442111271399,700.3924589366998,8.621104242656543,reformate T_pre -> stack inlet
+KNEE_Propane_EXT,knee,Propane,EXT,AOGR_cooling,hot,788.670864750793,657.5850389726307,2.138256212447629,"recycled anode off-gas, stack outlet -> T_pre [stack heat carrier]"
+KNEE_Propane_EXT,knee,Propane,EXT,cathode_exhaust_recuperation,hot,788.670864750793,45.0,271.5372493807469,stack cathode exhaust -> 45 C [stack heat carrier]
+KNEE_Propane_EXT,knee,Propane,EXT,products_cooling_condensation,hot,1173.234886165168,25.0,26.05659214849595,combustion products of the anode off-gas -> 25 C incl. condensation
+KNEE_Propane_EXT,knee,Propane,EXT,cathode_air_preheat,cold,30.470413311333928,688.670864750793,242.4969460840708,"cathode air, compressor outlet -> stack inlet"
+KNEE_Propane_EXT,knee,Propane,EXT,fuel_preheat,cold,25.0,657.5850389726307,3.943259682949,fresh fuel 25 C -> T_pre
+KNEE_Propane_EXT,knee,Propane,EXT,water_heating,cold,25.0,99.59616845349738,0.0070429551198928,make-up water 25 C -> saturation
+KNEE_Propane_EXT,knee,Propane,EXT,water_vaporisation,cold,99.6011684534974,99.61116845349738,0.0490444933622081,make-up water vaporisation
+KNEE_Propane_EXT,knee,Propane,EXT,steam_superheat,cold,99.6161684534974,657.5850389726307,0.0249057440505139,steam saturation -> T_pre
+KNEE_Propane_EXT,knee,Propane,EXT,CO2_recycle_preheat,cold,30.0,657.5850389726307,0.0019251444581364,recycled CO2 30 C -> T_pre
+KNEE_Propane_EXT,knee,Propane,EXT,prereformer_duty,cold,657.5800389726307,657.5900389726307,22.46757169692553,pre-reformer reaction duty at T_pre
+KNEE_Propane_EXT,knee,Propane,EXT,reformate_preheat,cold,657.5850389726307,688.670864750793,0.7704426565622668,reformate T_pre -> stack inlet
+KNEE_Propane_OTM,knee,Propane,OTM,AOGR_cooling,hot,800.6829466593701,450.7010071458167,8.033242392411012,"recycled anode off-gas, stack outlet -> T_pre [stack heat carrier]"
+KNEE_Propane_OTM,knee,Propane,OTM,OTM_feed_cooling,hot,800.6829466593701,800.410808620239,0.0506100634696906,stack cathode exhaust (OTM feed) stack outlet -> T_OTM [stack heat carrier]
+KNEE_Propane_OTM,knee,Propane,OTM,OTM_sweep_cooling,hot,800.6829466593701,800.410808620239,0.0055807522229258,anode purge (OTM sweep) stack outlet -> T_OTM [stack heat carrier]
+KNEE_Propane_OTM,knee,Propane,OTM,OMR_reaction_heat,hot,800.415808620239,800.405808620239,7.950846550712482,"oxidation of the anode off-gas in the OMR, isothermal at T_OTM"
+KNEE_Propane_OTM,knee,Propane,OTM,retentate_recuperation,hot,800.410808620239,45.0,130.40230169358765,O2-depleted cathode exhaust (retentate) T_OTM -> 45 C [stack heat carrier]
+KNEE_Propane_OTM,knee,Propane,OTM,products_cooling_condensation,hot,800.4108086202388,25.0,27.53134259756621,combustion products of the anode off-gas -> 25 C incl. condensation
+KNEE_Propane_OTM,knee,Propane,OTM,cathode_air_preheat,cold,30.512682412663985,700.6829466593701,119.6755866770666,"cathode air, compressor outlet -> stack inlet"
+KNEE_Propane_OTM,knee,Propane,OTM,fuel_preheat,cold,25.0,450.7010071458167,2.3481579600228657,fresh fuel 25 C -> T_pre
+KNEE_Propane_OTM,knee,Propane,OTM,water_heating,cold,25.0,99.60715849909472,0.6356024537824503,make-up water 25 C -> saturation
+KNEE_Propane_OTM,knee,Propane,OTM,water_vaporisation,cold,99.61215849909472,99.62215849909472,4.425360514240375,make-up water vaporisation
+KNEE_Propane_OTM,knee,Propane,OTM,steam_superheat,cold,99.62715849909472,450.7010071458167,1.3675307185517198,steam saturation -> T_pre
+KNEE_Propane_OTM,knee,Propane,OTM,CO2_recycle_preheat,cold,30.0,450.7010071458167,0.0002737488305542,recycled CO2 30 C -> T_pre
+KNEE_Propane_OTM,knee,Propane,OTM,prereformer_duty,cold,450.6960071458167,450.7060071458167,2.525638116796955,pre-reformer reaction duty at T_pre
+KNEE_Propane_OTM,knee,Propane,OTM,reformate_preheat,cold,450.7010071458167,700.6829466593701,8.756736192611413,reformate T_pre -> stack inlet
+REF_Biogas_C0,reference_C0,Biogas,C0,AOGR_cooling,hot,807.9141451332098,450.5758136176499,8.034515275445642,"recycled anode off-gas, stack outlet -> T_pre [stack heat carrier]"
+REF_Biogas_C0,reference_C0,Biogas,C0,flue_gas_recuperation,hot,901.2499984600096,45.0,147.61330968056447,C0 afterburner flue gas (anode purge + cathode exhaust) -> 45 C [stack heat carrier]
+REF_Biogas_C0,reference_C0,Biogas,C0,cathode_air_preheat,cold,30.512468715863857,707.9141451332098,103.14604096540864,"cathode air, compressor outlet -> stack inlet"
+REF_Biogas_C0,reference_C0,Biogas,C0,fuel_preheat,cold,25.0,450.5758136176499,4.086356122588164,fresh fuel 25 C -> T_pre
+REF_Biogas_C0,reference_C0,Biogas,C0,water_heating,cold,25.0,99.60710293912976,0.8344740177200336,make-up water 25 C -> saturation
+REF_Biogas_C0,reference_C0,Biogas,C0,water_vaporisation,cold,99.61210293912978,99.62210293912976,5.81000191460063,make-up water vaporisation
+REF_Biogas_C0,reference_C0,Biogas,C0,steam_superheat,cold,99.62710293912978,450.5758136176499,1.7947385369424893,steam saturation -> T_pre
+REF_Biogas_C0,reference_C0,Biogas,C0,prereformer_duty,cold,450.5708136176499,450.5808136176499,3.93808960186368,pre-reformer reaction duty at T_pre
+REF_Biogas_C0,reference_C0,Biogas,C0,reformate_preheat,cold,450.5758136176499,707.9141451332098,10.575034993558234,reformate T_pre -> stack inlet
+REF_Methane_C0,reference_C0,Methane,C0,AOGR_cooling,hot,809.618021200084,450.119941229274,7.287890827160282,"recycled anode off-gas, stack outlet -> T_pre [stack heat carrier]"
+REF_Methane_C0,reference_C0,Methane,C0,flue_gas_recuperation,hot,885.2729149014398,45.0,137.4560585408726,C0 afterburner flue gas (anode purge + cathode exhaust) -> 45 C [stack heat carrier]
+REF_Methane_C0,reference_C0,Methane,C0,cathode_air_preheat,cold,30.512468715863857,709.618021200084,102.88084057030024,"cathode air, compressor outlet -> stack inlet"
+REF_Methane_C0,reference_C0,Methane,C0,fuel_preheat,cold,25.0,450.119941229274,2.509098198057649,fresh fuel 25 C -> T_pre
+REF_Methane_C0,reference_C0,Methane,C0,water_heating,cold,25.0,99.60710293912976,0.279739622831487,make-up water 25 C -> saturation
+REF_Methane_C0,reference_C0,Methane,C0,water_vaporisation,cold,99.61210293912978,99.62210293912976,1.947679268290756,make-up water vaporisation
+REF_Methane_C0,reference_C0,Methane,C0,steam_superheat,cold,99.62710293912978,450.119941229274,0.6008226772697007,steam saturation -> T_pre
+REF_Methane_C0,reference_C0,Methane,C0,prereformer_duty,cold,450.114941229274,450.124941229274,2.896199953295593,pre-reformer reaction duty at T_pre
+REF_Methane_C0,reference_C0,Methane,C0,reformate_preheat,cold,450.119941229274,709.618021200084,7.970986757163658,reformate T_pre -> stack inlet
+REF_Propane_C0,reference_C0,Propane,C0,AOGR_cooling,hot,808.2138259265347,453.5908128620348,4.835979113285731,"recycled anode off-gas, stack outlet -> T_pre [stack heat carrier]"
+REF_Propane_C0,reference_C0,Propane,C0,flue_gas_recuperation,hot,862.5217430316981,45.0,161.51233340378215,C0 afterburner flue gas (anode purge + cathode exhaust) -> 45 C [stack heat carrier]
+REF_Propane_C0,reference_C0,Propane,C0,cathode_air_preheat,cold,30.512468715863857,708.2138259265347,123.24634880214984,"cathode air, compressor outlet -> stack inlet"
+REF_Propane_C0,reference_C0,Propane,C0,fuel_preheat,cold,25.0,453.5908128620348,2.3687995204473578,fresh fuel 25 C -> T_pre
+REF_Propane_C0,reference_C0,Propane,C0,water_heating,cold,25.0,99.60710293912976,0.9340400824538904,make-up water 25 C -> saturation
+REF_Propane_C0,reference_C0,Propane,C0,water_vaporisation,cold,99.61210293912978,99.62210293912976,6.503227844286838,make-up water vaporisation
+REF_Propane_C0,reference_C0,Propane,C0,steam_superheat,cold,99.62710293912978,453.5908128620348,2.0271113966729075,steam saturation -> T_pre
+REF_Propane_C0,reference_C0,Propane,C0,prereformer_duty,cold,453.5858128620348,453.5958128620348,2.3031696951472043,pre-reformer reaction duty at T_pre
+REF_Propane_C0,reference_C0,Propane,C0,reformate_preheat,cold,453.5908128620348,708.2138259265347,7.091971923413709,reformate T_pre -> stack inlet
+MAXETA_Biogas_EXT,front_max_eta,Biogas,EXT,AOGR_cooling,hot,751.3833379289621,655.8299960825746,1.2384103015764367,"recycled anode off-gas, stack outlet -> T_pre [stack heat carrier]"
+MAXETA_Biogas_EXT,front_max_eta,Biogas,EXT,reformate_cooling,hot,655.8299960825746,651.3833379289621,0.1182914608818919,reformate T_pre -> stack inlet
+MAXETA_Biogas_EXT,front_max_eta,Biogas,EXT,cathode_exhaust_recuperation,hot,751.3833379289621,45.0,250.27592614386344,stack cathode exhaust -> 45 C [stack heat carrier]
+MAXETA_Biogas_EXT,front_max_eta,Biogas,EXT,products_cooling_condensation,hot,1104.8775475207367,25.0,32.62325489914251,combustion products of the anode off-gas -> 25 C incl. condensation
+MAXETA_Biogas_EXT,front_max_eta,Biogas,EXT,cathode_air_preheat,cold,30.46961485805165,651.3833379289621,222.0879776873169,"cathode air, compressor outlet -> stack inlet"
+MAXETA_Biogas_EXT,front_max_eta,Biogas,EXT,fuel_preheat,cold,25.0,655.8299960825746,6.639571330319249,fresh fuel 25 C -> T_pre
+MAXETA_Biogas_EXT,front_max_eta,Biogas,EXT,CO2_recycle_preheat,cold,30.0,655.8299960825746,0.0003891743660393,recycled CO2 30 C -> T_pre
+MAXETA_Biogas_EXT,front_max_eta,Biogas,EXT,prereformer_duty,cold,655.8249960825746,655.8349960825745,26.05126444346375,pre-reformer reaction duty at T_pre
+MINCCA_Biogas_EXT,front_min_CCA,Biogas,EXT,AOGR_cooling,hot,806.857205959338,450.2214307681829,3.0595326337493063,"recycled anode off-gas, stack outlet -> T_pre [stack heat carrier]"
+MINCCA_Biogas_EXT,front_min_CCA,Biogas,EXT,cathode_exhaust_recuperation,hot,806.857205959338,45.0,154.38153583096445,stack cathode exhaust -> 45 C [stack heat carrier]
+MINCCA_Biogas_EXT,front_min_CCA,Biogas,EXT,products_cooling_condensation,hot,1158.5488323446848,25.0,53.44495938785454,combustion products of the anode off-gas -> 25 C incl. condensation
+MINCCA_Biogas_EXT,front_min_CCA,Biogas,EXT,cathode_air_preheat,cold,30.47408451921752,706.857205959338,140.45132543413987,"cathode air, compressor outlet -> stack inlet"
+MINCCA_Biogas_EXT,front_min_CCA,Biogas,EXT,fuel_preheat,cold,25.0,450.2214307681829,4.082232679982297,fresh fuel 25 C -> T_pre
+MINCCA_Biogas_EXT,front_min_CCA,Biogas,EXT,water_heating,cold,25.0,99.59712299972392,1.283857914434428,make-up water 25 C -> saturation
+MINCCA_Biogas_EXT,front_min_CCA,Biogas,EXT,water_vaporisation,cold,99.60212299972392,99.61212299972392,8.940174989437603,make-up water vaporisation
+MINCCA_Biogas_EXT,front_min_CCA,Biogas,EXT,steam_superheat,cold,99.61712299972392,450.2214307681829,2.7587627141940274,steam saturation -> T_pre
+MINCCA_Biogas_EXT,front_min_CCA,Biogas,EXT,CO2_recycle_preheat,cold,30.0,450.2214307681829,2.732116746843401e-06,recycled CO2 30 C -> T_pre
+MINCCA_Biogas_EXT,front_min_CCA,Biogas,EXT,prereformer_duty,cold,450.2164307681829,450.2264307681829,5.203060672555864,pre-reformer reaction duty at T_pre
+MINCCA_Biogas_EXT,front_min_CCA,Biogas,EXT,reformate_preheat,cold,450.2214307681829,706.857205959338,7.804627823939782,reformate T_pre -> stack inlet
+MAXETA_Methane_EXT,front_max_eta,Methane,EXT,AOGR_cooling,hot,750.5885331266064,471.6364726974452,6.336129790663136,"recycled anode off-gas, stack outlet -> T_pre [stack heat carrier]"
+MAXETA_Methane_EXT,front_max_eta,Methane,EXT,cathode_exhaust_recuperation,hot,750.5885331266064,45.0,128.8120285364784,stack cathode exhaust -> 45 C [stack heat carrier]
+MAXETA_Methane_EXT,front_max_eta,Methane,EXT,products_cooling_condensation,hot,1051.1124264955265,25.0,28.867045472388757,combustion products of the anode off-gas -> 25 C incl. condensation
+MAXETA_Methane_EXT,front_max_eta,Methane,EXT,cathode_air_preheat,cold,30.50310048515725,650.5885331266064,116.62515231235746,"cathode air, compressor outlet -> stack inlet"
+MAXETA_Methane_EXT,front_max_eta,Methane,EXT,fuel_preheat,cold,25.0,471.6364726974452,2.671479150700925,fresh fuel 25 C -> T_pre
+MAXETA_Methane_EXT,front_max_eta,Methane,EXT,water_heating,cold,25.0,99.60466723588064,0.1156984627366446,make-up water 25 C -> saturation
+MAXETA_Methane_EXT,front_max_eta,Methane,EXT,water_vaporisation,cold,99.60966723588064,99.61966723588064,0.8055769937974303,make-up water vaporisation
+MAXETA_Methane_EXT,front_max_eta,Methane,EXT,steam_superheat,cold,99.62466723588064,471.6364726974452,0.2646695059769763,steam saturation -> T_pre
+MAXETA_Methane_EXT,front_max_eta,Methane,EXT,CO2_recycle_preheat,cold,30.0,471.6364726974452,2.4200365511176876e-05,recycled CO2 30 C -> T_pre
+MAXETA_Methane_EXT,front_max_eta,Methane,EXT,prereformer_duty,cold,471.6314726974452,471.6414726974452,6.055519747178664,pre-reformer reaction duty at T_pre
+MAXETA_Methane_EXT,front_max_eta,Methane,EXT,reformate_preheat,cold,471.6364726974452,650.5885331266064,5.750375135256121,reformate T_pre -> stack inlet
+MINCCA_Methane_EXT,front_min_CCA,Methane,EXT,AOGR_cooling,hot,809.5212882956886,450.2277860357063,7.515689530807293,"recycled anode off-gas, stack outlet -> T_pre [stack heat carrier]"
+MINCCA_Methane_EXT,front_min_CCA,Methane,EXT,cathode_exhaust_recuperation,hot,809.5212882956886,45.0,122.22303253401476,stack cathode exhaust -> 45 C [stack heat carrier]
+MINCCA_Methane_EXT,front_min_CCA,Methane,EXT,products_cooling_condensation,hot,1352.821556758669,25.0,37.2073032884158,combustion products of the anode off-gas -> 25 C incl. condensation
+MINCCA_Methane_EXT,front_min_CCA,Methane,EXT,cathode_air_preheat,cold,30.49090147788393,709.5212882956886,112.30401235086944,"cathode air, compressor outlet -> stack inlet"
+MINCCA_Methane_EXT,front_min_CCA,Methane,EXT,fuel_preheat,cold,25.0,450.2277860357063,2.509904218241231,fresh fuel 25 C -> T_pre
+MINCCA_Methane_EXT,front_min_CCA,Methane,EXT,water_heating,cold,25.0,99.60149549486589,0.2535630719812474,make-up water 25 C -> saturation
+MINCCA_Methane_EXT,front_min_CCA,Methane,EXT,water_vaporisation,cold,99.6064954948659,99.61649549486587,1.7655756039524635,make-up water vaporisation
+MINCCA_Methane_EXT,front_min_CCA,Methane,EXT,steam_superheat,cold,99.6214954948659,450.2277860357063,0.5448287612027656,steam saturation -> T_pre
+MINCCA_Methane_EXT,front_min_CCA,Methane,EXT,CO2_recycle_preheat,cold,30.0,450.2277860357063,0.0013661968890796,recycled CO2 30 C -> T_pre
+MINCCA_Methane_EXT,front_min_CCA,Methane,EXT,prereformer_duty,cold,450.2227860357063,450.2327860357063,3.220571946763073,pre-reformer reaction duty at T_pre
+MINCCA_Methane_EXT,front_min_CCA,Methane,EXT,reformate_preheat,cold,450.2277860357063,709.5212882956886,8.090195859150782,reformate T_pre -> stack inlet
+MAXETA_Propane_EXT,front_max_eta,Propane,EXT,AOGR_cooling,hot,750.6786539286214,637.0196219140122,2.14533686538708,"recycled anode off-gas, stack outlet -> T_pre [stack heat carrier]"
+MAXETA_Propane_EXT,front_max_eta,Propane,EXT,cathode_exhaust_recuperation,hot,750.6786539286214,45.0,235.06674231827668,stack cathode exhaust -> 45 C [stack heat carrier]
+MAXETA_Propane_EXT,front_max_eta,Propane,EXT,products_cooling_condensation,hot,1104.299248046379,25.0,24.734112969460924,combustion products of the anode off-gas -> 25 C incl. condensation
+MAXETA_Propane_EXT,front_max_eta,Propane,EXT,cathode_air_preheat,cold,30.469686448466224,650.6786539286214,208.8273376166222,"cathode air, compressor outlet -> stack inlet"
+MAXETA_Propane_EXT,front_max_eta,Propane,EXT,fuel_preheat,cold,25.0,637.0196219140122,3.7749372582015415,fresh fuel 25 C -> T_pre
+MAXETA_Propane_EXT,front_max_eta,Propane,EXT,CO2_recycle_preheat,cold,30.0,637.0196219140122,0.0016259768044497,recycled CO2 30 C -> T_pre
+MAXETA_Propane_EXT,front_max_eta,Propane,EXT,prereformer_duty,cold,637.0146219140122,637.0246219140122,21.24196713386432,pre-reformer reaction duty at T_pre
+MAXETA_Propane_EXT,front_max_eta,Propane,EXT,reformate_preheat,cold,637.0196219140122,650.6786539286214,0.37244870781754,reformate T_pre -> stack inlet
+MINCCA_Propane_EXT,front_min_CCA,Propane,EXT,AOGR_cooling,hot,794.5662237270949,450.03148851893553,1.95442793607668,"recycled anode off-gas, stack outlet -> T_pre [stack heat carrier]"
+MINCCA_Propane_EXT,front_min_CCA,Propane,EXT,cathode_exhaust_recuperation,hot,794.5662237270949,45.0,143.36327508482304,stack cathode exhaust -> 45 C [stack heat carrier]
+MINCCA_Propane_EXT,front_min_CCA,Propane,EXT,products_cooling_condensation,hot,1164.7957557770242,25.0,44.73351854309897,combustion products of the anode off-gas -> 25 C incl. condensation
+MINCCA_Propane_EXT,front_min_CCA,Propane,EXT,cathode_air_preheat,cold,30.486782113383573,694.5662237270949,130.38074814085954,"cathode air, compressor outlet -> stack inlet"
+MINCCA_Propane_EXT,front_min_CCA,Propane,EXT,fuel_preheat,cold,25.0,450.03148851893553,2.3433829993756423,fresh fuel 25 C -> T_pre
+MINCCA_Propane_EXT,front_min_CCA,Propane,EXT,water_heating,cold,25.0,99.60042444839324,1.237200066374605,make-up water 25 C -> saturation
+MINCCA_Propane_EXT,front_min_CCA,Propane,EXT,water_vaporisation,cold,99.60542444839324,99.61542444839324,8.614841460351903,make-up water vaporisation
+MINCCA_Propane_EXT,front_min_CCA,Propane,EXT,steam_superheat,cold,99.62042444839324,450.03148851893553,2.656837032216835,steam saturation -> T_pre
+MINCCA_Propane_EXT,front_min_CCA,Propane,EXT,CO2_recycle_preheat,cold,30.0,450.03148851893553,0.0104788491392097,recycled CO2 30 C -> T_pre
+MINCCA_Propane_EXT,front_min_CCA,Propane,EXT,prereformer_duty,cold,450.02648851893554,450.0364885189355,2.405868463022188,pre-reformer reaction duty at T_pre
+MINCCA_Propane_EXT,front_min_CCA,Propane,EXT,reformate_preheat,cold,450.03148851893553,694.5662237270949,5.376005089578044,reformate T_pre -> stack inlet
+MAXETA_Biogas_OTM,front_max_eta,Biogas,OTM,AOGR_cooling,hot,801.4104970939243,513.6230111211555,6.459685204426293,"recycled anode off-gas, stack outlet -> T_pre [stack heat carrier]"
+MAXETA_Biogas_OTM,front_max_eta,Biogas,OTM,OMR_reaction_heat,hot,801.5272562599738,801.5172562599738,8.272808248064425,"oxidation of the anode off-gas in the OMR, isothermal at T_OTM"
+MAXETA_Biogas_OTM,front_max_eta,Biogas,OTM,retentate_recuperation,hot,801.5222562599738,45.0,171.4936977185153,O2-depleted cathode exhaust (retentate) T_OTM -> 45 C [stack heat carrier]
+MAXETA_Biogas_OTM,front_max_eta,Biogas,OTM,products_cooling_condensation,hot,801.5222562599739,25.0,32.83414369584983,combustion products of the anode off-gas -> 25 C incl. condensation
+MAXETA_Biogas_OTM,front_max_eta,Biogas,OTM,cathode_air_preheat,cold,30.481376503958263,701.4104970939243,155.76920011568524,"cathode air, compressor outlet -> stack inlet"
+MAXETA_Biogas_OTM,front_max_eta,Biogas,OTM,fuel_preheat,cold,25.0,513.6230111211555,4.836426130707331,fresh fuel 25 C -> T_pre
+MAXETA_Biogas_OTM,front_max_eta,Biogas,OTM,water_heating,cold,25.0,99.5990189653962,0.568497573797611,make-up water 25 C -> saturation
+MAXETA_Biogas_OTM,front_max_eta,Biogas,OTM,water_vaporisation,cold,99.60401896539622,99.6140189653962,3.9586327130259935,make-up water vaporisation
+MAXETA_Biogas_OTM,front_max_eta,Biogas,OTM,steam_superheat,cold,99.61901896539622,513.6230111211555,1.457183313161984,steam saturation -> T_pre
+MAXETA_Biogas_OTM,front_max_eta,Biogas,OTM,CO2_recycle_preheat,cold,30.0,513.6230111211555,0.0019596186776056,recycled CO2 30 C -> T_pre
+MAXETA_Biogas_OTM,front_max_eta,Biogas,OTM,prereformer_duty,cold,513.6180111211555,513.6280111211555,11.130999162022476,pre-reformer reaction duty at T_pre
+MAXETA_Biogas_OTM,front_max_eta,Biogas,OTM,reformate_preheat,cold,513.6230111211555,701.4104970939243,7.488969116771045,reformate T_pre -> stack inlet
+MAXETA_Biogas_OTM,front_max_eta,Biogas,OTM,OTM_feed_heating,cold,801.4104970939243,801.5222562599738,0.0272774288441155,stack cathode exhaust (OTM feed) stack outlet -> T_OTM
+MAXETA_Biogas_OTM,front_max_eta,Biogas,OTM,OTM_sweep_heating,cold,801.4104970939243,801.5222562599738,0.0028643311931944,anode purge (OTM sweep) stack outlet -> T_OTM
+MINCCA_Biogas_OTM,front_min_CCA,Biogas,OTM,AOGR_cooling,hot,806.5176721290587,451.1959400168229,4.12333600128197,"recycled anode off-gas, stack outlet -> T_pre [stack heat carrier]"
+MINCCA_Biogas_OTM,front_min_CCA,Biogas,OTM,OTM_feed_cooling,hot,806.5176721290587,804.8330964118506,0.3693997411704117,stack cathode exhaust (OTM feed) stack outlet -> T_OTM [stack heat carrier]
+MINCCA_Biogas_OTM,front_min_CCA,Biogas,OTM,OTM_sweep_cooling,hot,806.5176721290587,804.8330964118506,0.0501069065670094,anode purge (OTM sweep) stack outlet -> T_OTM [stack heat carrier]
+MINCCA_Biogas_OTM,front_min_CCA,Biogas,OTM,OMR_reaction_heat,hot,804.8380964118506,804.8280964118507,11.888501129402757,"oxidation of the anode off-gas in the OMR, isothermal at T_OTM"
+MINCCA_Biogas_OTM,front_min_CCA,Biogas,OTM,retentate_recuperation,hot,804.8330964118506,45.0,154.49350965830376,O2-depleted cathode exhaust (retentate) T_OTM -> 45 C [stack heat carrier]
+MINCCA_Biogas_OTM,front_min_CCA,Biogas,OTM,products_cooling_condensation,hot,804.8330964118501,25.0,40.330070880304135,combustion products of the anode off-gas -> 25 C incl. condensation
+MINCCA_Biogas_OTM,front_min_CCA,Biogas,OTM,cathode_air_preheat,cold,30.50465069860871,706.5176721290587,141.3683951646014,"cathode air, compressor outlet -> stack inlet"
+MINCCA_Biogas_OTM,front_min_CCA,Biogas,OTM,fuel_preheat,cold,25.0,451.1959400168229,4.093574197725111,fresh fuel 25 C -> T_pre
+MINCCA_Biogas_OTM,front_min_CCA,Biogas,OTM,water_heating,cold,25.0,99.60507028746228,1.159552519947475,make-up water 25 C -> saturation
+MINCCA_Biogas_OTM,front_min_CCA,Biogas,OTM,water_vaporisation,cold,99.61007028746228,99.62007028746228,8.073600226698536,make-up water vaporisation
+MINCCA_Biogas_OTM,front_min_CCA,Biogas,OTM,steam_superheat,cold,99.6250702874623,451.1959400168229,2.4986368137587647,steam saturation -> T_pre
+MINCCA_Biogas_OTM,front_min_CCA,Biogas,OTM,CO2_recycle_preheat,cold,30.0,451.1959400168229,0.0008477504793604,recycled CO2 30 C -> T_pre
+MINCCA_Biogas_OTM,front_min_CCA,Biogas,OTM,prereformer_duty,cold,451.1909400168229,451.20094001682287,5.226466831458737,pre-reformer reaction duty at T_pre
+MINCCA_Biogas_OTM,front_min_CCA,Biogas,OTM,reformate_preheat,cold,451.1959400168229,706.5176721290587,8.316460755506483,reformate T_pre -> stack inlet
+MAXETA_Methane_OTM,front_max_eta,Methane,OTM,AOGR_cooling,hot,800.3603695808224,450.319654403768,8.834892599171894,"recycled anode off-gas, stack outlet -> T_pre [stack heat carrier]"
+MAXETA_Methane_OTM,front_max_eta,Methane,OTM,OTM_feed_cooling,hot,800.3603695808224,800.017119408339,0.0596593589295508,stack cathode exhaust (OTM feed) stack outlet -> T_OTM [stack heat carrier]
+MAXETA_Methane_OTM,front_max_eta,Methane,OTM,OTM_sweep_cooling,hot,800.3603695808224,800.017119408339,0.0060715625649123,anode purge (OTM sweep) stack outlet -> T_OTM [stack heat carrier]
+MAXETA_Methane_OTM,front_max_eta,Methane,OTM,OMR_reaction_heat,hot,800.022119408339,800.012119408339,7.063864023702696,"oxidation of the anode off-gas in the OMR, isothermal at T_OTM"
+MAXETA_Methane_OTM,front_max_eta,Methane,OTM,retentate_recuperation,hot,800.017119408339,45.0,121.82853781594864,O2-depleted cathode exhaust (retentate) T_OTM -> 45 C [stack heat carrier]
+MAXETA_Methane_OTM,front_max_eta,Methane,OTM,products_cooling_condensation,hot,800.017119408339,25.0,23.876709693500743,combustion products of the anode off-gas -> 25 C incl. condensation
+MAXETA_Methane_OTM,front_max_eta,Methane,OTM,cathode_air_preheat,cold,30.61409467788586,700.3603695808224,112.24320662606172,"cathode air, compressor outlet -> stack inlet"
+MAXETA_Methane_OTM,front_max_eta,Methane,OTM,fuel_preheat,cold,25.0,450.319654403768,2.510590895268561,fresh fuel 25 C -> T_pre
+MAXETA_Methane_OTM,front_max_eta,Methane,OTM,water_heating,cold,25.0,99.63352327817675,0.0944815328403985,make-up water 25 C -> saturation
+MAXETA_Methane_OTM,front_max_eta,Methane,OTM,water_vaporisation,cold,99.63852327817676,99.64852327817675,0.6575620727320677,make-up water vaporisation
+MAXETA_Methane_OTM,front_max_eta,Methane,OTM,steam_superheat,cold,99.65352327817676,450.319654403768,0.2029593765729522,steam saturation -> T_pre
+MAXETA_Methane_OTM,front_max_eta,Methane,OTM,CO2_recycle_preheat,cold,30.0,450.319654403768,5.541702754754377e-05,recycled CO2 30 C -> T_pre
+MAXETA_Methane_OTM,front_max_eta,Methane,OTM,prereformer_duty,cold,450.314654403768,450.324654403768,4.216769410108583,pre-reformer reaction duty at T_pre
+MAXETA_Methane_OTM,front_max_eta,Methane,OTM,reformate_preheat,cold,450.319654403768,700.3603695808224,8.606874100719835,reformate T_pre -> stack inlet
+MINCCA_Methane_OTM,front_min_CCA,Methane,OTM,AOGR_cooling,hot,801.309147440313,450.1305858524868,3.8753311281587344,"recycled anode off-gas, stack outlet -> T_pre [stack heat carrier]"
+MINCCA_Methane_OTM,front_min_CCA,Methane,OTM,OTM_feed_cooling,hot,801.309147440313,801.2068268436805,0.0211741047224052,stack cathode exhaust (OTM feed) stack outlet -> T_OTM [stack heat carrier]
+MINCCA_Methane_OTM,front_min_CCA,Methane,OTM,OTM_sweep_cooling,hot,801.309147440313,801.2068268436805,0.0021246632550457,anode purge (OTM sweep) stack outlet -> T_OTM [stack heat carrier]
+MINCCA_Methane_OTM,front_min_CCA,Methane,OTM,OMR_reaction_heat,hot,801.2118268436805,801.2018268436805,9.156661728334829,"oxidation of the anode off-gas in the OMR, isothermal at T_OTM"
+MINCCA_Methane_OTM,front_min_CCA,Methane,OTM,retentate_recuperation,hot,801.2068268436805,45.0,145.23480477813715,O2-depleted cathode exhaust (retentate) T_OTM -> 45 C [stack heat carrier]
+MINCCA_Methane_OTM,front_min_CCA,Methane,OTM,products_cooling_condensation,hot,801.2068268436802,25.0,29.386002497934516,combustion products of the anode off-gas -> 25 C incl. condensation
+MINCCA_Methane_OTM,front_min_CCA,Methane,OTM,cathode_air_preheat,cold,30.508827297610665,701.309147440313,132.77642305530185,"cathode air, compressor outlet -> stack inlet"
+MINCCA_Methane_OTM,front_min_CCA,Methane,OTM,fuel_preheat,cold,25.0,450.1305858524868,2.5091777512450566,fresh fuel 25 C -> T_pre
+MINCCA_Methane_OTM,front_min_CCA,Methane,OTM,water_heating,cold,25.0,99.6061561883843,0.5328071616443992,make-up water 25 C -> saturation
+MINCCA_Methane_OTM,front_min_CCA,Methane,OTM,water_vaporisation,cold,99.61115618838431,99.6211561883843,3.709708055583475,make-up water vaporisation
+MINCCA_Methane_OTM,front_min_CCA,Methane,OTM,steam_superheat,cold,99.62615618838431,450.1305858524868,1.1444140187270158,steam saturation -> T_pre
+MINCCA_Methane_OTM,front_min_CCA,Methane,OTM,CO2_recycle_preheat,cold,30.0,450.1305858524868,0.0014959564718305,recycled CO2 30 C -> T_pre
+MINCCA_Methane_OTM,front_min_CCA,Methane,OTM,prereformer_duty,cold,450.1255858524868,450.1355858524868,4.077367581911076,pre-reformer reaction duty at T_pre
+MINCCA_Methane_OTM,front_min_CCA,Methane,OTM,reformate_preheat,cold,450.1305858524868,701.309147440313,5.856844337590346,reformate T_pre -> stack inlet
+MAXETA_Propane_OTM,front_max_eta,Propane,OTM,AOGR_cooling,hot,800.6743424759986,450.3352123537423,8.204719913290404,"recycled anode off-gas, stack outlet -> T_pre [stack heat carrier]"
+MAXETA_Propane_OTM,front_max_eta,Propane,OTM,OTM_feed_cooling,hot,800.6743424759986,800.2370623612582,0.0757253312740147,stack cathode exhaust (OTM feed) stack outlet -> T_OTM [stack heat carrier]
+MAXETA_Propane_OTM,front_max_eta,Propane,OTM,OTM_sweep_cooling,hot,800.6743424759986,800.2370623612582,0.0089058889607116,anode purge (OTM sweep) stack outlet -> T_OTM [stack heat carrier]
+MAXETA_Propane_OTM,front_max_eta,Propane,OTM,OMR_reaction_heat,hot,800.2420623612581,800.2320623612582,7.650835407567635,"oxidation of the anode off-gas in the OMR, isothermal at T_OTM"
+MAXETA_Propane_OTM,front_max_eta,Propane,OTM,retentate_recuperation,hot,800.2370623612582,45.0,121.38872619357824,O2-depleted cathode exhaust (retentate) T_OTM -> 45 C [stack heat carrier]
+MAXETA_Propane_OTM,front_max_eta,Propane,OTM,products_cooling_condensation,hot,800.2370623612586,25.0,27.24207194116694,combustion products of the anode off-gas -> 25 C incl. condensation
+MAXETA_Propane_OTM,front_max_eta,Propane,OTM,cathode_air_preheat,cold,30.62571579315575,700.6743424759986,111.77669548860726,"cathode air, compressor outlet -> stack inlet"
+MAXETA_Propane_OTM,front_max_eta,Propane,OTM,fuel_preheat,cold,25.0,450.3352123537423,2.345548794201976,fresh fuel 25 C -> T_pre
+MAXETA_Propane_OTM,front_max_eta,Propane,OTM,water_heating,cold,25.0,99.63654425769208,0.6128376937985287,make-up water 25 C -> saturation
+MAXETA_Propane_OTM,front_max_eta,Propane,OTM,water_vaporisation,cold,99.64154425769208,99.65154425769208,4.264964735182207,make-up water vaporisation
+MAXETA_Propane_OTM,front_max_eta,Propane,OTM,steam_superheat,cold,99.65654425769208,450.3352123537423,1.316455329996959,steam saturation -> T_pre
+MAXETA_Propane_OTM,front_max_eta,Propane,OTM,CO2_recycle_preheat,cold,30.0,450.3352123537423,0.0036460997080671,recycled CO2 30 C -> T_pre
+MAXETA_Propane_OTM,front_max_eta,Propane,OTM,prereformer_duty,cold,450.3302123537423,450.3402123537423,2.533602224782328,pre-reformer reaction duty at T_pre
+MAXETA_Propane_OTM,front_max_eta,Propane,OTM,reformate_preheat,cold,450.3352123537423,700.6743424759986,8.847152053361754,reformate T_pre -> stack inlet
+MINCCA_Propane_OTM,front_min_CCA,Propane,OTM,AOGR_cooling,hot,806.9938741186991,450.1740435586081,3.0586699585129367,"recycled anode off-gas, stack outlet -> T_pre [stack heat carrier]"
+MINCCA_Propane_OTM,front_min_CCA,Propane,OTM,OTM_feed_cooling,hot,806.9938741186991,801.740813555152,1.1087639216986815,stack cathode exhaust (OTM feed) stack outlet -> T_OTM [stack heat carrier]
+MINCCA_Propane_OTM,front_min_CCA,Propane,OTM,OTM_sweep_cooling,hot,806.9938741186991,801.740813555152,0.1259143905039508,anode purge (OTM sweep) stack outlet -> T_OTM [stack heat carrier]
+MINCCA_Propane_OTM,front_min_CCA,Propane,OTM,OMR_reaction_heat,hot,801.745813555152,801.735813555152,9.44975544607906,"oxidation of the anode off-gas in the OMR, isothermal at T_OTM"
+MINCCA_Propane_OTM,front_min_CCA,Propane,OTM,retentate_recuperation,hot,801.740813555152,45.0,148.17710531778636,O2-depleted cathode exhaust (retentate) T_OTM -> 45 C [stack heat carrier]
+MINCCA_Propane_OTM,front_min_CCA,Propane,OTM,products_cooling_condensation,hot,801.7408135551524,25.0,33.59315467167892,combustion products of the anode off-gas -> 25 C incl. condensation
+MINCCA_Propane_OTM,front_min_CCA,Propane,OTM,cathode_air_preheat,cold,30.87427330771959,706.9938741186991,136.31363135538197,"cathode air, compressor outlet -> stack inlet"
+MINCCA_Propane_OTM,front_min_CCA,Propane,OTM,fuel_preheat,cold,25.0,450.1740435586081,2.3443994604079106,fresh fuel 25 C -> T_pre
+MINCCA_Propane_OTM,front_min_CCA,Propane,OTM,water_heating,cold,25.0,99.7011467689067,1.118141271493826,make-up water 25 C -> saturation
+MINCCA_Propane_OTM,front_min_CCA,Propane,OTM,water_vaporisation,cold,99.7061467689067,99.7161467689067,7.773960375236045,make-up water vaporisation
+MINCCA_Propane_OTM,front_min_CCA,Propane,OTM,steam_superheat,cold,99.7211467689067,450.1740435586081,2.398163836041377,steam saturation -> T_pre
+MINCCA_Propane_OTM,front_min_CCA,Propane,OTM,CO2_recycle_preheat,cold,30.0,450.1740435586081,0.0106010649634065,recycled CO2 30 C -> T_pre
+MINCCA_Propane_OTM,front_min_CCA,Propane,OTM,prereformer_duty,cold,450.1690435586081,450.1790435586081,2.4309803669036825,pre-reformer reaction duty at T_pre
+MINCCA_Propane_OTM,front_min_CCA,Propane,OTM,reformate_preheat,cold,450.1740435586081,706.9938741186991,6.185410206885536,reformate T_pre -> stack inlet

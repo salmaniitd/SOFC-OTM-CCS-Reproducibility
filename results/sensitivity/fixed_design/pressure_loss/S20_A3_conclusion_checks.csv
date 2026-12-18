@@ -1,0 +1,17 @@
+scenario,fuel_eta_ranking_OTM_knees,fuel_eta_ranking_EXT_knees,fuel_eta_ranking_preserved,methane_OTM_minus_EXT_eta_pts,methane_OTM_eta_advantage,Biogas_lower_CCA_knee,Methane_lower_CCA_knee,Propane_lower_CCA_knee,Biogas_CCA_OTM_minus_EXT,Methane_CCA_OTM_minus_EXT,Propane_CCA_OTM_minus_EXT,architecture_CCA_ordering_changed_any_fuel,architecture_eta_ordering_changed_any_fuel
+ORIGINAL,Methane > Propane > Biogas,Methane > Propane > Biogas,True,0.7532828663660451,True,OTM,EXT,EXT,-0.7913206580053327,13.584371416160991,4.920480728367096,False,False
+PA_0.02,Methane > Propane > Biogas,Methane > Propane > Biogas,True,0.42502259862551295,True,EXT,EXT,EXT,1.1003537530881573,16.22914538161851,8.43390798519988,True,False
+PA_0.05,Methane > Propane > Biogas,Methane > Propane > Biogas,True,-0.08324098424258297,False,EXT,EXT,EXT,3.9445707280492996,20.374546291792043,13.795835965710069,True,True
+PA_0.10,Methane > Propane > Biogas,Methane > Propane > Biogas,True,-0.9087628062762754,False,EXT,EXT,EXT,8.677316675778322,27.24112429675573,22.693493574057683,True,True
+PALL_0.02,Methane > Propane > Biogas,Methane > Propane > Biogas,True,0.37415556630255864,True,OTM,EXT,EXT,-2.4690088382802955,16.619412181961266,1.0644684351944562,False,True
+PALL_0.05,Methane > Propane > Biogas,Methane > Propane > Biogas,True,-0.17326690806674927,False,OTM,EXT,OTM,-5.246807437675628,21.22541484887941,-5.166580277643348,True,True
+PALL_0.10,Methane > Propane > Biogas,Methane > Propane > Biogas,True,-0.9845492943514667,False,OTM,EXT,OTM,-10.616802528903833,28.619653149081202,-17.035889307043405,True,True
+I1,Methane > Propane > Biogas,Methane > Propane > Biogas,True,0.7532828663660451,True,OTM,EXT,EXT,-1.5452282336103522,12.495796152945758,4.018273653063233,False,False
+W1,Methane > Propane > Biogas,Methane > Propane > Biogas,True,0.7532828663660451,True,OTM,EXT,EXT,-0.5283894467117634,13.437656632797399,5.156934975449644,False,False
+I1+W1,Methane > Propane > Biogas,Methane > Propane > Biogas,True,0.7532828663660451,True,OTM,EXT,EXT,-1.2822970223167331,12.349081369582166,4.254727900145767,False,False
+I1+W1+PA_0.02,Methane > Propane > Biogas,Methane > Propane > Biogas,True,0.42502259862551295,True,EXT,EXT,EXT,0.6063560602499152,14.988862627799605,7.764593662108567,True,False
+I1+W1+PA_0.05,Methane > Propane > Biogas,Methane > Propane > Biogas,True,-0.08324098424258297,False,EXT,EXT,EXT,3.4460303328135993,19.126438002253366,13.121086357468343,True,True
+I1+W1+PA_0.10,Methane > Propane > Biogas,Methane > Propane > Biogas,True,-0.9087628062762754,False,EXT,EXT,EXT,8.171217273422833,25.980053533233146,22.009724578303363,True,True
+I1+W1+PALL_0.02,Methane > Propane > Biogas,Methane > Propane > Biogas,True,0.37415556630255864,True,OTM,EXT,EXT,-2.9639034181747945,15.376961814849182,0.3941200047685669,False,True
+I1+W1+PALL_0.05,Methane > Propane > Biogas,Methane > Propane > Biogas,True,-0.17326690806674927,False,OTM,EXT,OTM,-5.747499489342545,19.972184016662055,-5.843698170419017,True,True
+I1+W1+PALL_0.10,Methane > Propane > Biogas,Methane > Propane > Biogas,True,-0.9845492943514667,False,OTM,EXT,OTM,-11.12719438002,27.348696951814873,-17.724101763574154,True,True

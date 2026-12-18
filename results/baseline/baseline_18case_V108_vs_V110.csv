@@ -1,0 +1,262 @@
+Section,Case_ID,Fuel,Indicator,Unit,V108,V110,Change_V110_minus_V108,Change_pct,Same_direction,Comparability_note,V108_C2_value,V110_C2_value,V108_rel_change_pct,V110_rel_change_pct,V108_direction,V110_direction
+A_case_values,V8-BASE-06,Methane,Status,-,PASS,PASS,,,,,,,,,,
+A_case_values,V8-BASE-06,Methane,Feasibility failures,-,,,,,,,,,,,,
+A_case_values,V8-BASE-06,Methane,Cathode air flow,mol/s,3.894295984448314,8.158729762302757,4.2644337778544426,109.50461379628709,,V1.0.8: fixed cathode O2 utilisation 0.25 (value derived from stack current); V1.1.0: stack energy balance (dT 100 K),,,,,,
+A_case_values,V8-BASE-06,Methane,Cathode air flow,kg/s,0.11279828318954542,0.23631760756509937,0.12351932437555395,109.5046137962871,,dry air 28.965 g/mol,,,,,,
+A_case_values,V8-BASE-06,Methane,Cathode air-excess ratio (1/U_O2),-,4.0,8.380184552161392,4.380184552161392,109.5046138040348,,,,,,,,
+A_case_values,V8-BASE-06,Methane,Cathode O2 utilisation,-,0.25,0.1193291142665925,-0.13067088573340752,-52.268354293363004,,,,,,,,
+A_case_values,V8-BASE-06,Methane,Cell voltage,V,0.81745646165769,0.8464033562625912,0.028946894604901185,3.541093130048888,,V1.1.0 calibrated 1-D electrochemistry vs V1.0.8 lumped model,,,,,,
+A_case_values,V8-BASE-06,Methane,Gross stack DC power,kW,64.5021482003862,66.78622933886538,2.2840811384791806,3.5410931297719244,,,,,,,,
+A_case_values,V8-BASE-06,Methane,Stack AC power,kW,62.567083754374615,64.78264245869941,2.215558704324799,3.5410931297719146,,,,,,,,
+A_case_values,V8-BASE-06,Methane,Net electrical power,kW,47.96913952322129,49.35045007103484,1.3813105478135554,2.879581667594599,,,,,,,,
+A_case_values,V8-BASE-06,Methane,Net electrical efficiency (on total primary fuel),-,0.2963231579687408,0.4894293841817828,0.19310622621304196,65.16744338740233,,,,,,,,
+A_case_values,V8-BASE-06,Methane,"Auxiliary electricity, total",kW,14.597944231153328,15.43219238766457,0.8342481565112418,5.7148331525399385,,,,,,,,
+A_case_values,V8-BASE-06,Methane,Cathode air compressor,kW,5.437806066642049,12.423542067398524,6.985736000756474,128.46607464745983,,V1.1.0 compresses to P_sys + 0.05 bar cathode pressure drop,,,,,,
+A_case_values,V8-BASE-06,Methane,OTM feed-air compressor,kW,0.4177826613367369,0.4195005617021344,0.0017179003653974845,0.41119474893976987,,,,,,,,
+A_case_values,V8-BASE-06,Methane,Fuel compressor,kW,0.1648744295763075,0.1729121805814133,0.008037751005105814,4.875074337337293,,,,,,,,
+A_case_values,V8-BASE-06,Methane,Water pump,kW,,0.0003003462797543,,,,not modelled in V1.0.8,,,,,,
+A_case_values,V8-BASE-06,Methane,Vacuum pump (OTM sweep),kW,6.506916820678139,0.3877848904272312,-6.119131930250908,-94.04042035400082,,"V1.1.0 pumps the cooled, partly dried gas; V1.0.8 the hot sweep outlet",,,,,,
+A_case_values,V8-BASE-06,Methane,CO2 recycle compressor,kW,,0.0,,,,not reported by V1.0.8,,,,,,
+A_case_values,V8-BASE-06,Methane,CO2 compression to 110 bar,kW,2.070564252920094,2.0281523412755127,-0.042411911644581135,-2.048326275543881,,,,,,,,
+A_case_values,V8-BASE-06,Methane,"External O2 production (ASU, C1)",kW,0.0,0.0,0.0,,,,,,,,,
+A_case_values,V8-BASE-06,Methane,OTM feed mode,-,COMPRESSED_AIR,COMPRESSED_AIR,,,,,,,,,,
+A_case_values,V8-BASE-06,Methane,OTM feed flow,mol/s,,0.2991959113747784,,,,not reported by V1.0.8,,,,,,
+A_case_values,V8-BASE-06,Methane,OTM feed O2 mole fraction,-,,0.21,,,,not reported by V1.0.8,,,,,,
+A_case_values,V8-BASE-06,Methane,OTM O2 transfer,mol/s,0.0471234137598644,0.0471233559876139,-5.7772250504350975e-08,-0.0001225977616960262,,,,,,,,
+A_case_values,V8-BASE-06,Methane,OTM O2 recovery,-,0.7500009193768802,0.749999999141927,-9.202349531278742e-07,-0.00012269784334296933,,,,,,,,
+A_case_values,V8-BASE-06,Methane,OTM membrane area,m2,30.8831268941001,30.882861609257933,-0.0002652848421682563,-0.0008589960565778598,,V1.1.0 sigma(T) of LSF (Bahteeva) vs V1.0.8 constant 11.2 S/m,,,,,,
+A_case_values,V8-BASE-06,Methane,OTM mean O2 flux,mol/(m2 s),0.0015258627768312812,0.0015258740133552,1.12365239187881e-08,0.0007364046157625452,,transfer / area,,,,,,
+A_case_values,V8-BASE-06,Methane,External heat demand,kW,55.69305303992944,0.7493634412327939,-54.94368959869664,-98.65447591695946,,V1.1.0 pinch minimum hot utility (dTmin 20 K); V1.0.8 heat deficit of the energy ledger - definitions differ,,,,,,
+A_case_values,V8-BASE-06,Methane,Internal heat recovery,kW,69.49440249133549,221.46172278790144,151.96732029656596,218.67562688306174,,V1.1.0 pinch-feasible recovery; V1.0.8 ledger - definitions differ,,,,,,
+A_case_values,V8-BASE-06,Methane,Cold utility,kW,,52.62223977239216,,,,not reported by V1.0.8,,,,,,
+A_case_values,V8-BASE-06,Methane,Supplementary fuel (LHV),kW,61.88117004436605,0.8326260458142154,-61.048543998551835,-98.65447591695946,,"same fuel, burner efficiency 0.90 in both",,,,,,
+A_case_values,V8-BASE-06,Methane,Total primary fuel,kW,161.88117004436606,100.8326260458142,-61.048543998551864,-37.711948821361105,,,,,,,,
+A_case_values,V8-BASE-06,Methane,"Carbon activity, pre-reformer outlet",-,,0.555465091728285,,,,V1.1.0 equilibrium pre-reformer at 650 C,,,,,,
+A_case_values,V8-BASE-06,Methane,"Carbon activity, anode inlet",-,0.1174251891042565,0.2244647126659513,0.1070395235616948,91.15550452012408,,V1.0.8: 50 % equilibrated bypass mixture; V1.1.0: equilibrium reformate at the stack inlet,,,,,,
+A_case_values,V8-BASE-06,Methane,CO2 capture (process),-,0.9999998463869988,0.9999997827605904,-6.362640836421463e-08,-6.362641813805967e-06,,,,,,,,
+A_case_values,V8-BASE-06,Methane,"CO2 capture (plant, incl. supplementary burner)",-,,0.9917422782445748,,,,not reported by V1.0.8,,,,,,
+A_case_values,V8-BASE-06,Methane,Dry CO2 purity,-,0.9823092306101916,0.9823078454479552,-1.3851622363558747e-06,-0.00014101081341722082,,,,,,,,
+A_case_values,V8-BASE-06,Methane,Captured CO2,kg/s,0.0054863795100224,0.0054863791609438,-3.490785993598422e-10,-6.362640402876851e-06,,,,,,,,
+A_case_values,V8-BASE-06,Methane,Specific CO2 emission (gross),kg/kWh,0.2547916021616747,0.0033324114551273,-0.2514591907065474,-98.69210310431944,,,,,,,,
+A_case_values,V8-BASE-06,Methane,CAPEX,USD,241306.51118101712,287349.81489257765,46043.303711560526,19.08083768076235,,V1.1.0 adds HEX/condenser/replacement costing,,,,,,
+A_case_values,V8-BASE-06,Methane,LCOE,USD/kWh,0.2195994039003997,0.2088429046817415,-0.010756499218658205,-4.898236984075268,,,,,,,,
+A_case_values,V8-BASE-06,Methane,CO2 avoidance cost vs C0 of the same fuel,USD/t,174.77129707724376,82.58072866998353,-92.19056840726023,-52.74926143422436,,V1.0.8 value derived from its archived LCOE and emission intensities with the same definition,,,,,,
+A_case_values,V8-BASE-06,Methane,Energy balance error,% of fuel LHV,1.4661877609891912e-14,0.035957563991559,0.03595756399154434,245245288142938.03,,V1.0.8 ledger closes by construction,,,,,,
+A_case_values,V8-BASE-06,Methane,Max element balance error,%,1.3202632043185498e-11,2.1728682533805887e-10,2.0408419329487336e-10,1545.7841483979769,,,,,,,,
+A_case_values,V8-BASE-06,Methane,Mass balance error,%,1.0886537146875723e-13,1.3960428705484504e-12,1.2871774990796933e-12,1182.3571459994462,,,,,,,,
+A_case_values,V8-BASE-12,Biogas,Status,-,PASS,PASS,,,,,,,,,,
+A_case_values,V8-BASE-12,Biogas,Feasibility failures,-,,,,,,,,,,,,
+A_case_values,V8-BASE-12,Biogas,Cathode air flow,mol/s,3.894285070197012,8.828726787076823,4.93444171687981,126.70982293112343,,V1.0.8: fixed cathode O2 utilisation 0.25 (value derived from stack current); V1.1.0: stack energy balance (dT 100 K),,,,,,
+A_case_values,V8-BASE-12,Biogas,Cathode air flow,kg/s,0.11279796705825647,0.25572407138768016,0.1429261043294237,126.70982293112343,,dry air 28.965 g/mol,,,,,,
+A_case_values,V8-BASE-12,Biogas,Cathode air-excess ratio (1/U_O2),-,4.0,9.068392917584656,5.0683929175846565,126.70982293961642,,,,,,,,
+A_case_values,V8-BASE-12,Biogas,Cathode O2 utilisation,-,0.25,0.1102731221604751,-0.1397268778395249,-55.89075113580996,,,,,,,,
+A_case_values,V8-BASE-12,Biogas,Cell voltage,V,0.79500320825692,0.8362862270068838,0.04128301874996387,5.1928115913492645,,V1.1.0 calibrated 1-D electrochemistry vs V1.0.8 lumped model,,,,,,
+A_case_values,V8-BASE-12,Biogas,Gross stack DC power,kW,62.73027793775458,65.9877430815837,3.2574651438291227,5.192811591017355,,,,,,,,
+A_case_values,V8-BASE-12,Biogas,Stack AC power,kW,60.84836959962194,64.00811078913618,3.159741189514243,5.192811591017345,,,,,,,,
+A_case_values,V8-BASE-12,Biogas,Net electrical power,kW,43.89570466792121,45.834672490111096,1.9389678221898876,4.417215390112821,,,,,,,,
+A_case_values,V8-BASE-12,Biogas,Net electrical efficiency (on total primary fuel),-,0.2716055834909755,0.4541047251435258,0.18249914165255027,67.19270616858068,,,,,,,,
+A_case_values,V8-BASE-12,Biogas,"Auxiliary electricity, total",kW,16.95266493170073,18.173438299025086,1.2207733673243553,7.201070582369402,,,,,,,,
+A_case_values,V8-BASE-12,Biogas,Cathode air compressor,kW,5.437790826510796,13.443766595580854,8.005975769070059,147.22846141927013,,V1.1.0 compresses to P_sys + 0.05 bar cathode pressure drop,,,,,,
+A_case_values,V8-BASE-12,Biogas,OTM feed-air compressor,kW,0.4177814904634168,0.4194993860816927,0.0017178956182758998,0.41119476508410036,,,,,,,,
+A_case_values,V8-BASE-12,Biogas,Fuel compressor,kW,0.2747899458247063,0.2879660743880926,0.013176128563386291,4.794982044864041,,,,,,,,
+A_case_values,V8-BASE-12,Biogas,Water pump,kW,,0.0003003454379957,,,,not modelled in V1.0.8,,,,,,
+A_case_values,V8-BASE-12,Biogas,Vacuum pump (OTM sweep),kW,7.371371953187071,0.6416615162575342,-6.729710436929537,-91.29522264874849,,"V1.1.0 pumps the cooled, partly dried gas; V1.0.8 the hot sweep outlet",,,,,,
+A_case_values,V8-BASE-12,Biogas,CO2 recycle compressor,kW,,0.0,,,,not reported by V1.0.8,,,,,,
+A_case_values,V8-BASE-12,Biogas,CO2 compression to 110 bar,kW,3.4509307157147404,3.3802443812789167,-0.07068633443582373,-2.0483266764509214,,,,,,,,
+A_case_values,V8-BASE-12,Biogas,"External O2 production (ASU, C1)",kW,0.0,0.0,0.0,,,,,,,,,
+A_case_values,V8-BASE-12,Biogas,OTM feed mode,-,COMPRESSED_AIR,COMPRESSED_AIR,,,,,,,,,,
+A_case_values,V8-BASE-12,Biogas,OTM feed flow,mol/s,,0.2991950728995495,,,,not reported by V1.0.8,,,,,,
+A_case_values,V8-BASE-12,Biogas,OTM feed O2 mole fraction,-,,0.21,,,,not reported by V1.0.8,,,,,,
+A_case_values,V8-BASE-12,Biogas,OTM O2 transfer,mol/s,0.0471232270167873,0.0471232241285251,-2.8882621988524093e-09,-6.1291689506397495e-06,,,,,,,,
+A_case_values,V8-BASE-12,Biogas,OTM O2 recovery,-,0.7500000491771306,0.7500000023371616,-4.6839969014556004e-08,-6.245328792437668e-06,,,,,,,,
+A_case_values,V8-BASE-12,Biogas,OTM membrane area,m2,29.938027702178356,29.938015152705397,-1.2549472959477725e-05,-4.191816870609883e-05,,V1.1.0 sigma(T) of LSF (Bahteeva) vs V1.0.8 constant 11.2 S/m,,,,,,
+A_case_values,V8-BASE-12,Biogas,OTM mean O2 flux,mol/(m2 s),0.0015740257670133196,0.0015740263303416,5.633282805072443e-10,3.5789012626911926e-05,,transfer / area,,,,,,
+A_case_values,V8-BASE-12,Biogas,External heat demand,kW,55.45405765725627,0.8407311288425684,-54.6133265284137,-98.48391413656533,,V1.1.0 pinch minimum hot utility (dTmin 20 K); V1.0.8 heat deficit of the energy ledger - definitions differ,,,,,,
+A_case_values,V8-BASE-12,Biogas,Internal heat recovery,kW,74.06342937156495,240.73863931361785,166.6752099420529,225.0438730103473,,V1.1.0 pinch-feasible recovery; V1.0.8 ledger - definitions differ,,,,,,
+A_case_values,V8-BASE-12,Biogas,Cold utility,kW,,53.89083617154353,,,,not reported by V1.0.8,,,,,,
+A_case_values,V8-BASE-12,Biogas,Supplementary fuel (LHV),kW,61.61561961917364,0.9341456987139648,-60.68147392045968,-98.48391413656535,,"same fuel, burner efficiency 0.90 in both",,,,,,
+A_case_values,V8-BASE-12,Biogas,Total primary fuel,kW,161.61561961917363,100.93414569871396,-60.681473920459666,-37.54678790543126,,,,,,,,
+A_case_values,V8-BASE-12,Biogas,"Carbon activity, pre-reformer outlet",-,,0.627459614114431,,,,V1.1.0 equilibrium pre-reformer at 650 C,,,,,,
+A_case_values,V8-BASE-12,Biogas,"Carbon activity, anode inlet",-,0.09433831367518,0.191759631161828,0.09742131748664801,103.26802938420461,,V1.0.8: 50 % equilibrated bypass mixture; V1.1.0: equilibrium reformate at the stack inlet,,,,,,
+A_case_values,V8-BASE-12,Biogas,CO2 capture (process),-,0.999999836499559,0.9999997687802455,-6.771931349014437e-08,-6.77193245622838e-06,,,,,,,,
+A_case_values,V8-BASE-12,Biogas,"CO2 capture (plant, incl. supplementary burner)",-,,0.9907447691341452,,,,not reported by V1.0.8,,,,,,
+A_case_values,V8-BASE-12,Biogas,Dry CO2 purity,-,0.9893098695377414,0.9893086852181512,-1.1843195901750647e-06,-0.00011971169262957443,,,,,,,,
+A_case_values,V8-BASE-12,Biogas,Captured CO2,kg/s,0.0091439401325041,0.0091439395132827,-6.192213998501561e-10,-6.771931912032108e-06,,,,,,,,
+A_case_values,V8-BASE-12,Biogas,Specific CO2 emission (gross),kg/kWh,0.4620668966295148,0.0067091450487816,-0.45535775158073316,-98.54801434646788,,,,,,,,
+A_case_values,V8-BASE-12,Biogas,CAPEX,USD,238332.47992230696,289714.9075915368,51382.42766922986,21.559137758302942,,V1.1.0 adds HEX/condenser/replacement costing,,,,,,
+A_case_values,V8-BASE-12,Biogas,LCOE,USD/kWh,0.2161156160190296,0.2135266298220888,-0.0025889861969407846,-1.1979634996449386,,,,,,,,
+A_case_values,V8-BASE-12,Biogas,CO2 avoidance cost vs C0 of the same fuel,USD/t,133.99844562560915,65.93977987227322,-68.05866575333593,-50.79063823135041,,V1.0.8 value derived from its archived LCOE and emission intensities with the same definition,,,,,,
+A_case_values,V8-BASE-12,Biogas,Energy balance error,% of fuel LHV,1.0895478472642671e-14,0.0388294965042916,0.038829496504280706,356381746811553.4,,V1.0.8 ledger closes by construction,,,,,,
+A_case_values,V8-BASE-12,Biogas,Max element balance error,%,8.950207346081207e-12,1.9246285423681344e-10,1.8351264689073224e-10,2050.3731343283584,,,,,,,,
+A_case_values,V8-BASE-12,Biogas,Mass balance error,%,2.116584034382423e-14,2.800973098228199e-12,2.7798072578843747e-12,13133.460390555516,,,,,,,,
+A_case_values,V8-BASE-18,Propane,Status,-,PASS,PASS,,,,,,,,,,
+A_case_values,V8-BASE-18,Propane,Feasibility failures,-,,,,,,,,,,,,
+A_case_values,V8-BASE-18,Propane,Cathode air flow,mol/s,3.8209008681763543,8.193193463378014,4.37229259520166,114.43093516551961,,V1.0.8: fixed cathode O2 utilisation 0.25 (value derived from stack current); V1.1.0: stack energy balance (dT 100 K),,,,,,
+A_case_values,V8-BASE-18,Propane,Cathode air flow,kg/s,0.11067239364672811,0.23731584866674418,0.12664345502001606,114.43093516551959,,dry air 28.965 g/mol,,,,,,
+A_case_values,V8-BASE-18,Propane,Cathode air-excess ratio (1/U_O2),-,4.0,8.577237406942473,4.577237406942473,114.43093517356182,,,,,,,,
+A_case_values,V8-BASE-18,Propane,Cathode O2 utilisation,-,0.25,0.1165876555067245,-0.1334123444932755,-53.3649377973102,,,,,,,,
+A_case_values,V8-BASE-18,Propane,Cell voltage,V,0.8094857302051572,0.8432483238501485,0.033762593644991234,4.170869526808631,,V1.1.0 calibrated 1-D electrochemistry vs V1.0.8 lumped model,,,,,,
+A_case_values,V8-BASE-18,Propane,Gross stack DC power,kW,62.66940312016048,65.28326215732329,2.613859037162811,4.170869526475423,,,,,,,,
+A_case_values,V8-BASE-18,Propane,Stack AC power,kW,60.78932102655566,63.32476429260359,2.5354432660479276,4.170869526475425,,,,,,,,
+A_case_values,V8-BASE-18,Propane,Net electrical power,kW,45.90279900685067,47.52746478584292,1.6246657789922523,3.539361028397816,,,,,,,,
+A_case_values,V8-BASE-18,Propane,Net electrical efficiency (on total primary fuel),-,0.2887729536074275,0.4712839796355664,0.1825110260281389,63.202257603478195,,,,,,,,
+A_case_values,V8-BASE-18,Propane,"Auxiliary electricity, total",kW,14.886522019704994,15.797299506760668,0.9107774870556735,6.118134819201526,,,,,,,,
+A_case_values,V8-BASE-18,Propane,Cathode air compressor,kW,5.335320685428248,12.476020976809767,7.14070029138152,133.8382585115099,,V1.1.0 compresses to P_sys + 0.05 bar cathode pressure drop,,,,,,
+A_case_values,V8-BASE-18,Propane,OTM feed-air compressor,kW,0.409908784489526,0.4115943079042327,0.00168552341470668,0.4111947531950852,,,,,,,,
+A_case_values,V8-BASE-18,Propane,Fuel compressor,kW,0.0647068279990647,0.0662124340153507,0.001505606016285993,2.3268116562718166,,,,,,,,
+A_case_values,V8-BASE-18,Propane,Water pump,kW,,0.0003536228470508,,,,not modelled in V1.0.8,,,,,,
+A_case_values,V8-BASE-18,Propane,Vacuum pump (OTM sweep),kW,6.638736901093108,0.4552044454489617,-6.183532455644147,-93.14320702520973,,"V1.1.0 pumps the cooled, partly dried gas; V1.0.8 the hot sweep outlet",,,,,,
+A_case_values,V8-BASE-18,Propane,CO2 recycle compressor,kW,,0.0,,,,not reported by V1.0.8,,,,,,
+A_case_values,V8-BASE-18,Propane,CO2 compression to 110 bar,kW,2.437848820695046,2.3879137197353053,-0.04993510095974063,-2.048326398907042,,,,,,,,
+A_case_values,V8-BASE-18,Propane,"External O2 production (ASU, C1)",kW,0.0,0.0,0.0,,,,,,,,,
+A_case_values,V8-BASE-18,Propane,OTM feed mode,-,COMPRESSED_AIR,COMPRESSED_AIR,,,,,,,,,,
+A_case_values,V8-BASE-18,Propane,OTM feed flow,mol/s,,0.293557018303872,,,,not reported by V1.0.8,,,,,,
+A_case_values,V8-BASE-18,Propane,OTM feed O2 mole fraction,-,,0.21,,,,not reported by V1.0.8,,,,,,
+A_case_values,V8-BASE-18,Propane,OTM O2 transfer,mol/s,0.0462352569550205,0.046235230222782,-2.673223849919415e-08,-5.781786510930465e-05,,,,,,,,
+A_case_values,V8-BASE-18,Propane,OTM O2 recovery,-,0.7500004318199488,0.7499999974033152,-4.344166335545907e-07,-5.7922184458005794e-05,,,,,,,,
+A_case_values,V8-BASE-18,Propane,OTM membrane area,m2,30.004279092041998,30.00415853666855,-0.00012055537344579648,-0.0004017939343784176,,V1.1.0 sigma(T) of LSF (Bahteeva) vs V1.0.8 constant 11.2 S/m,,,,,,
+A_case_values,V8-BASE-18,Propane,OTM mean O2 flux,mol/(m2 s),0.0015409554354959799,0.0015409607360352,5.300539220216838e-09,0.0003439774504906937,,transfer / area,,,,,,
+A_case_values,V8-BASE-18,Propane,External heat demand,kW,53.062286789946114,0.7620885826320472,-52.30019820731407,-98.56378488614924,,V1.1.0 pinch minimum hot utility (dTmin 20 K); V1.0.8 heat deficit of the energy ledger - definitions differ,,,,,,
+A_case_values,V8-BASE-18,Propane,Internal heat recovery,kW,70.4108261415332,223.0559362975864,152.6451101560532,216.79210218215644,,V1.1.0 pinch-feasible recovery; V1.0.8 ledger - definitions differ,,,,,,
+A_case_values,V8-BASE-18,Propane,Cold utility,kW,,51.69110476762718,,,,not reported by V1.0.8,,,,,,
+A_case_values,V8-BASE-18,Propane,Supplementary fuel (LHV),kW,58.95809643327346,0.8467650918133857,-58.11133134146007,-98.56378488614922,,"same fuel, burner efficiency 0.90 in both",,,,,,
+A_case_values,V8-BASE-18,Propane,Total primary fuel,kW,158.95809643327345,100.84676509181338,-58.11133134146007,-36.557641696378596,,,,,,,,
+A_case_values,V8-BASE-18,Propane,"Carbon activity, pre-reformer outlet",-,,0.5892471528669269,,,,V1.1.0 equilibrium pre-reformer at 650 C,,,,,,
+A_case_values,V8-BASE-18,Propane,"Carbon activity, anode inlet",-,0.1099920037670924,0.2153899673458631,0.10539796357877071,95.82329621155957,,V1.0.8: 50 % equilibrated bypass mixture; V1.1.0: equilibrium reformate at the stack inlet,,,,,,
+A_case_values,V8-BASE-18,Propane,CO2 capture (process),-,0.9999998433547778,0.9999997784689412,-6.488583659258751e-08,-6.48858467566454e-06,,,,,,,,
+A_case_values,V8-BASE-18,Propane,"CO2 capture (plant, incl. supplementary burner)",-,,0.9916032284808708,,,,not reported by V1.0.8,,,,,,
+A_case_values,V8-BASE-18,Propane,Dry CO2 purity,-,0.9852141789309344,0.985212785667144,-1.3932637904501277e-06,-0.00014141735068835205,,,,,,,,
+A_case_values,V8-BASE-18,Propane,Captured CO2,kg/s,0.0064595743887354,0.0064595739696005,-4.1913489953054883e-10,-6.488583833966861e-06,,,,,,,,
+A_case_values,V8-BASE-18,Propane,Specific CO2 emission (gross),kg/kWh,0.2986832532492452,0.0041432022291281,-0.2945400510201171,-98.61284414708356,,,,,,,,
+A_case_values,V8-BASE-18,Propane,CAPEX,USD,236950.5972716512,283672.28343478084,46721.686163129634,19.717901833168085,,V1.1.0 adds HEX/condenser/replacement costing,,,,,,
+A_case_values,V8-BASE-18,Propane,LCOE,USD/kWh,0.3760706885394809,0.3075311091924326,-0.0685395793470483,-18.225185167509494,,,,,,,,
+A_case_values,V8-BASE-18,Propane,CO2 avoidance cost vs C0 of the same fuel,USD/t,248.40928431348215,90.845241947435,-157.56404236604715,-63.429208292878414,,V1.0.8 value derived from its archived LCOE and emission intensities with the same definition,,,,,,
+A_case_values,V8-BASE-18,Propane,Energy balance error,% of fuel LHV,4.061817702266242e-14,0.0360293119179289,0.03602931191788828,88702434621293.22,,V1.0.8 ledger closes by construction,,,,,,
+A_case_values,V8-BASE-18,Propane,Max element balance error,%,1.1837557459259962e-11,6.90946504798562e-10,6.79108947339302e-10,5736.9009584664545,,,,,,,,
+A_case_values,V8-BASE-18,Propane,Mass balance error,%,8.800769924240326e-14,3.300383305844163e-12,3.21237560660176e-12,3650.107472703928,,,,,,,,
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Methane C2->C2_AIR_SENS,Methane,Cathode air flow,mol/s,0.0,0.0,,,yes,V1.0.8: fixed cathode O2 utilisation 0.25 (value derived from stack current); V1.1.0: stack energy balance (dT 100 K),3.894295984448314,8.158729762302757,0.0,0.0,unchanged,unchanged
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Methane C2->C2_AIR_SENS,Methane,Cathode air flow,kg/s,0.0,0.0,,,yes,dry air 28.965 g/mol,0.11279828318954542,0.23631760756509937,0.0,0.0,unchanged,unchanged
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Methane C2->C2_AIR_SENS,Methane,Cathode air-excess ratio (1/U_O2),-,0.0,0.0,,,yes,,4.0,8.380184552161392,0.0,0.0,unchanged,unchanged
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Methane C2->C2_AIR_SENS,Methane,Cathode O2 utilisation,-,0.0,0.0,,,yes,,0.25,0.1193291142665925,0.0,0.0,unchanged,unchanged
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Methane C2->C2_AIR_SENS,Methane,Cell voltage,V,0.0,0.0,,,yes,V1.1.0 calibrated 1-D electrochemistry vs V1.0.8 lumped model,0.81745646165769,0.8464033562625912,0.0,0.0,unchanged,unchanged
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Methane C2->C2_AIR_SENS,Methane,Gross stack DC power,kW,0.0,0.0,,,yes,,64.5021482003862,66.78622933886538,0.0,0.0,unchanged,unchanged
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Methane C2->C2_AIR_SENS,Methane,Stack AC power,kW,0.0,0.0,,,yes,,62.567083754374615,64.78264245869941,0.0,0.0,unchanged,unchanged
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Methane C2->C2_AIR_SENS,Methane,Net electrical power,kW,-0.4177828852519525,-0.4195005615409144,,,yes,,48.38692240847324,49.76995063257576,-0.8634210742421443,-0.8428791996155611,down,down
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Methane C2->C2_AIR_SENS,Methane,Net electrical efficiency (on total primary fuel),-,0.0066512238164145865,0.02255087760197,,,yes,,0.2896719341523262,0.4668785065798128,2.2961229695511296,4.830138308822518,up,up
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Methane C2->C2_AIR_SENS,Methane,"Auxiliary electricity, total",kW,0.4177828852519525,0.41950056154091975,,,yes,,14.180161345901375,15.01269182612365,2.9462491650189033,2.7943060871398493,up,up
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Methane C2->C2_AIR_SENS,Methane,Cathode air compressor,kW,0.0,0.0,,,yes,V1.1.0 compresses to P_sys + 0.05 bar cathode pressure drop,5.437806066642049,12.423542067398524,0.0,0.0,unchanged,unchanged
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Methane C2->C2_AIR_SENS,Methane,OTM feed-air compressor,kW,0.4177826613367369,0.4195005617021344,,,yes,,0.0,0.0,,,up,up
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Methane C2->C2_AIR_SENS,Methane,Fuel compressor,kW,0.0,0.0,,,yes,,0.1648744295763075,0.1729121805814133,0.0,0.0,unchanged,unchanged
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Methane C2->C2_AIR_SENS,Methane,Water pump,kW,,0.0,,,n/a,not modelled in V1.0.8,,0.0003003462797543,,0.0,n/a,unchanged
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Methane C2->C2_AIR_SENS,Methane,Vacuum pump (OTM sweep),kW,2.2391367693330722e-07,-1.6116619150352562e-10,,,yes,"V1.1.0 pumps the cooled, partly dried gas; V1.0.8 the hot sweep outlet",6.506916596764462,0.3877848905883974,3.441164084455107e-06,-4.156071972246867e-08,unchanged,unchanged
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Methane C2->C2_AIR_SENS,Methane,CO2 recycle compressor,kW,,0.0,,,n/a,,,0.0,,,n/a,unchanged
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Methane C2->C2_AIR_SENS,Methane,CO2 compression to 110 bar,kW,1.538325022920617e-12,-4.8405723873656825e-14,,,yes,,2.0705642529185555,2.028152341275561,7.429496673441923e-11,-2.3866907277395703e-12,unchanged,unchanged
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Methane C2->C2_AIR_SENS,Methane,"External O2 production (ASU, C1)",kW,0.0,0.0,,,yes,,0.0,0.0,,,unchanged,unchanged
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Methane C2->C2_AIR_SENS,Methane,OTM feed flow,mol/s,,-7.655083311752004,,,n/a,,,7.9542792231267825,,-96.23855407910654,n/a,down
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Methane C2->C2_AIR_SENS,Methane,OTM feed O2 mole fraction,-,,0.020305538870124096,,,n/a,,,0.1896944611298759,,10.704339361928833,n/a,up
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Methane C2->C2_AIR_SENS,Methane,OTM O2 transfer,mol/s,2.1526188401232993e-08,-5.198570046660578e-11,,,yes,,0.047123392233676,0.0471233560395996,4.568047286258317e-05,-1.1031833221496397e-07,unchanged,unchanged
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Methane C2->C2_AIR_SENS,Methane,OTM O2 recovery,-,0.6731715919782216,0.718769370214345,,,yes,,0.0768293273986586,0.0312306289275821,876.190921840577,2301.4886183721587,up,up
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Methane C2->C2_AIR_SENS,Methane,OTM membrane area,m2,5.8019532535886,6.6646301719888115,,,yes,V1.1.0 sigma(T) of LSF (Bahteeva) vs V1.0.8 constant 11.2 S/m,25.0811736405115,24.21823143726912,23.132702387647424,27.51906219598141,up,up
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Methane C2->C2_AIR_SENS,Methane,OTM mean O2 flux,mol/(m2 s),-0.0003529724367474633,-0.0004199062209141,,,yes,transfer / area,0.0018788352135787445,0.0019457802342693,-18.786769281119277,-21.5803518567341,down,down
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Methane C2->C2_AIR_SENS,Methane,External heat demand,kW,-4.643327649011368,-5.191989476158023,,,yes,V1.1.0 pinch minimum hot utility (dTmin 20 K); V1.0.8 heat deficit of the energy ledger - definitions differ,60.33638068894081,5.941352917390817,-7.695734473948078,-87.38732656261932,down,down
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Methane C2->C2_AIR_SENS,Methane,Internal heat recovery,kW,0.034089345449970665,-0.4487889304566295,,,no,V1.1.0 pinch-feasible recovery; V1.0.8 ledger - definitions differ,69.46031314588552,221.91051171835807,0.04907744279582182,-0.2022386983750542,up,down
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Methane C2->C2_AIR_SENS,Methane,Cold utility,kW,,-4.8397867583309235,,,n/a,,,57.46202653072309,,-8.422582791686342,n/a,down
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Methane C2->C2_AIR_SENS,Methane,Supplementary fuel (LHV),kW,-5.159252943345955,-5.768877195731136,,,yes,"same fuel, burner efficiency 0.90 in both",67.040422987712,6.601503241545352,-7.695734473948063,-87.38732656261931,down,down
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Methane C2->C2_AIR_SENS,Methane,Total primary fuel,kW,-5.159252943345962,-5.76887719573115,,,yes,,167.04042298771202,106.60150324154534,-3.0886254063936915,-5.411628373250623,down,down
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Methane C2->C2_AIR_SENS,Methane,"Carbon activity, pre-reformer outlet",-,,0.0,,,n/a,V1.1.0 equilibrium pre-reformer at 650 C,,0.555465091728285,,0.0,n/a,unchanged
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Methane C2->C2_AIR_SENS,Methane,"Carbon activity, anode inlet",-,0.0,0.0,,,yes,V1.0.8: 50 % equilibrated bypass mixture; V1.1.0: equilibrium reformate at the stack inlet,0.1174251891042565,0.2244647126659513,0.0,0.0,unchanged,unchanged
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Methane C2->C2_AIR_SENS,Methane,CO2 capture (process),-,7.431832926840798e-13,-2.398081733190338e-14,,,yes,,0.9999998463862556,0.9999997827606144,7.431834068472657e-11,-2.3980822541482537e-12,unchanged,unchanged
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Methane C2->C2_AIR_SENS,Methane,"CO2 capture (plant, incl. supplementary burner)",-,,0.05366940651898322,,,n/a,,,0.9380728717255916,,5.721240655884011,n/a,up
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Methane C2->C2_AIR_SENS,Methane,Dry CO2 purity,-,-1.6663106616743306e-07,4.019707899871605e-10,,,yes,,0.9823093972412578,0.9823078450459845,-1.696319577471252e-05,4.0921060746322674e-08,unchanged,unchanged
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Methane C2->C2_AIR_SENS,Methane,Captured CO2,kg/s,3.999404973864529e-15,-9.974659986866641e-17,,,yes,,0.0054863795100184,0.0054863791609439,7.289697999493869e-11,-1.8180770402952896e-12,unchanged,unchanged
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Methane C2->C2_AIR_SENS,Methane,Specific CO2 emission (gross),kg/kWh,-0.018859535744561118,-0.0228654278177212,,,yes,,0.2736511379062358,0.0261978392728485,-6.8918170371442695,-87.27982326931435,down,down
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Methane C2->C2_AIR_SENS,Methane,CAPEX,USD,4317.997845768317,4608.456091269618,,,yes,V1.1.0 adds HEX/condenser/replacement costing,236988.5133352488,282741.35880130803,1.8220283274489297,1.6299193407032244,up,up
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Methane C2->C2_AIR_SENS,Methane,LCOE,USD/kWh,-0.0004434099881235054,1.776017288401821e-06,,,no,,0.2200428138885232,0.2088411286644531,-0.20151077887421634,0.00085041548078174,down,unchanged
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Methane C2->C2_AIR_SENS,Methane,CO2 avoidance cost vs C0 of the same fuel,USD/t,-14.00994039388496,-5.355091299951752,,,yes,V1.0.8 value derived from its archived LCOE and emission intensities with the same definition,188.78123747112872,87.93581996993528,-7.421256784603698,-6.089772406492173,down,down
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Methane C2->C2_AIR_SENS,Methane,Energy balance error,% of fuel LHV,1.4661877609891912e-14,0.001277825104182298,,,n/a (residual),V1.0.8 ledger closes by construction,0.0,0.0346797388873767,,3.684644536488773,unchanged,up
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Methane C2->C2_AIR_SENS,Methane,Max element balance error,%,-9.016974666931096e-13,1.1688670864540802e-12,,,n/a (residual),,1.4104329509878608e-11,2.161179582516048e-10,-6.3930544593528165,0.5408468115792968,unchanged,unchanged
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Methane C2->C2_AIR_SENS,Methane,Mass balance error,%,2.7124588639593032e-14,-2.6871252542359586e-14,,,n/a (residual),,8.17407828291642e-14,1.42291412309081e-12,,-1.8884662191693398,unchanged,unchanged
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Biogas C2->C2_AIR_SENS,Biogas,Cathode air flow,mol/s,0.0,0.0,,,yes,V1.0.8: fixed cathode O2 utilisation 0.25 (value derived from stack current); V1.1.0: stack energy balance (dT 100 K),3.894285070197012,8.828726787076823,0.0,0.0,unchanged,unchanged
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Biogas C2->C2_AIR_SENS,Biogas,Cathode air flow,kg/s,0.0,0.0,,,yes,dry air 28.965 g/mol,0.11279796705825647,0.25572407138768016,0.0,0.0,unchanged,unchanged
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Biogas C2->C2_AIR_SENS,Biogas,Cathode air-excess ratio (1/U_O2),-,0.0,0.0,,,yes,,4.0,9.068392917584656,0.0,0.0,unchanged,unchanged
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Biogas C2->C2_AIR_SENS,Biogas,Cathode O2 utilisation,-,0.0,0.0,,,yes,,0.25,0.1102731221604751,0.0,0.0,unchanged,unchanged
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Biogas C2->C2_AIR_SENS,Biogas,Cell voltage,V,0.0,0.0,,,yes,V1.1.0 calibrated 1-D electrochemistry vs V1.0.8 lumped model,0.79500320825692,0.8362862270068838,0.0,0.0,unchanged,unchanged
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Biogas C2->C2_AIR_SENS,Biogas,Gross stack DC power,kW,0.0,0.0,,,yes,,62.73027793775458,65.9877430815837,0.0,0.0,unchanged,unchanged
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Biogas C2->C2_AIR_SENS,Biogas,Stack AC power,kW,0.0,0.0,,,yes,,60.84836959962194,64.00811078913618,0.0,0.0,unchanged,unchanged
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Biogas C2->C2_AIR_SENS,Biogas,Net electrical power,kW,-0.41778093483544865,-0.41949938655494634,,,yes,,44.31348560275666,46.25417187666604,-0.9427850893531591,-0.9069438918364296,down,down
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Biogas C2->C2_AIR_SENS,Biogas,Net electrical efficiency (on total primary fuel),-,0.005897151406762335,0.022663625018937983,,,yes,,0.2657084320842132,0.4314411001245878,2.219406949378747,5.253005569565204,up,up
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Biogas C2->C2_AIR_SENS,Biogas,"Auxiliary electricity, total",kW,0.41778093483545575,0.41949938655493924,,,yes,,16.534883996865275,17.753938912470147,2.5266638393995366,2.3628524837397524,up,up
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Biogas C2->C2_AIR_SENS,Biogas,Cathode air compressor,kW,0.0,0.0,,,yes,V1.1.0 compresses to P_sys + 0.05 bar cathode pressure drop,5.437790826510796,13.443766595580854,0.0,0.0,unchanged,unchanged
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Biogas C2->C2_AIR_SENS,Biogas,OTM feed-air compressor,kW,0.4177814904634168,0.4194993860816927,,,yes,,0.0,0.0,,,up,up
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Biogas C2->C2_AIR_SENS,Biogas,Fuel compressor,kW,0.0,0.0,,,yes,,0.2747899458247063,0.2879660743880926,0.0,0.0,unchanged,unchanged
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Biogas C2->C2_AIR_SENS,Biogas,Water pump,kW,,0.0,,,n/a,not modelled in V1.0.8,,0.0003003454379957,,0.0,n/a,unchanged
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Biogas C2->C2_AIR_SENS,Biogas,Vacuum pump (OTM sweep),kW,-5.556212352431089e-07,4.731475211627867e-10,,,yes,"V1.1.0 pumps the cooled, partly dried gas; V1.0.8 the hot sweep outlet",7.371372508808307,0.6416615157843867,-7.537554703403986e-06,7.373786794497043e-08,unchanged,unchanged
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Biogas C2->C2_AIR_SENS,Biogas,CO2 recycle compressor,kW,,0.0,,,n/a,,,0.0,,,n/a,unchanged
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Biogas C2->C2_AIR_SENS,Biogas,CO2 compression to 110 bar,kW,-6.726175172389048e-12,1.0036416142611415e-13,,,yes,,3.4509307157214666,3.3802443812788163,-1.949090180729069e-10,2.96913921318743e-12,unchanged,unchanged
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Biogas C2->C2_AIR_SENS,Biogas,"External O2 production (ASU, C1)",kW,0.0,0.0,,,yes,,0.0,0.0,,,unchanged,unchanged
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Biogas C2->C2_AIR_SENS,Biogas,OTM feed flow,mol/s,,-8.32508174799959,,,n/a,,,8.624276820899139,,-96.53078073544079,n/a,down
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Biogas C2->C2_AIR_SENS,Biogas,OTM feed O2 mole fraction,-,,0.01872800196869509,,,n/a,,,0.1912719980313049,,9.791293112141766,n/a,up
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Biogas C2->C2_AIR_SENS,Biogas,OTM O2 transfer,mol/s,-5.341534480007848e-08,1.5245640166972052e-10,,,yes,,0.0471232804321321,0.0471232239760687,-0.00011335234794828926,3.2352710363608565e-07,unchanged,unchanged
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Biogas C2->C2_AIR_SENS,Biogas,OTM O2 recovery,-,0.6731706887342772,0.7214332471546493,,,yes,,0.0768293604428534,0.0285667551825123,876.1893693427131,2525.429446030639,up,up
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Biogas C2->C2_AIR_SENS,Biogas,OTM membrane area,m2,5.483606468357777,6.3529583332217925,,,yes,V1.1.0 sigma(T) of LSF (Bahteeva) vs V1.0.8 constant 11.2 S/m,24.45442123382058,23.585056819483604,22.423783478359013,26.93637069372509,up,up
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Biogas C2->C2_AIR_SENS,Biogas,OTM mean O2 flux,mol/(m2 s),-0.0003529583141703471,-0.00042398556069349986,,,yes,transfer / area,0.0019269840811836666,0.0019980118910351,-18.31661805703861,-21.22037224082024,down,down
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Biogas C2->C2_AIR_SENS,Biogas,External heat demand,kW,-4.643313094759662,-5.6469578673570044,,,yes,V1.1.0 pinch minimum hot utility (dTmin 20 K); V1.0.8 heat deficit of the energy ledger - definitions differ,60.097370752015934,6.487688996199573,-7.72631653707397,-87.04113083510845,down,down
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Biogas C2->C2_AIR_SENS,Biogas,Internal heat recovery,kW,0.034087709442246705,-1.1293806667775073,,,no,V1.1.0 pinch-feasible recovery; V1.0.8 ledger - definitions differ,74.0293416621227,241.86801998039536,0.046046214483206414,-0.46694088241556253,up,down
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Biogas C2->C2_AIR_SENS,Biogas,Cold utility,kW,,-5.284880197235857,,,n/a,,,59.17571636877939,,-8.930825888614194,n/a,down
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Biogas C2->C2_AIR_SENS,Biogas,Supplementary fuel (LHV),kW,-5.159236771955165,-6.274397630396671,,,yes,"same fuel, burner efficiency 0.90 in both",66.77485639112881,7.208543329110636,-7.726316537073948,-87.04113083510845,down,down
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Biogas C2->C2_AIR_SENS,Biogas,Total primary fuel,kW,-5.159236771955193,-6.2743976303966775,,,yes,,166.77485639112882,107.20854332911064,-3.093533931671025,-5.852516446506901,down,down
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Biogas C2->C2_AIR_SENS,Biogas,"Carbon activity, pre-reformer outlet",-,,0.0,,,n/a,V1.1.0 equilibrium pre-reformer at 650 C,,0.627459614114431,,0.0,n/a,unchanged
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Biogas C2->C2_AIR_SENS,Biogas,"Carbon activity, anode inlet",-,0.0,0.0,,,yes,V1.0.8: 50 % equilibrated bypass mixture; V1.1.0: equilibrium reformate at the stack inlet,0.09433831367518,0.191759631161828,0.0,0.0,unchanged,unchanged
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Biogas C2->C2_AIR_SENS,Biogas,CO2 capture (process),-,-1.94932958663685e-12,2.930988785010413e-14,,,yes,,0.9999998365015084,0.9999997687802162,-1.949329905349349e-10,2.9309894627131633e-12,unchanged,unchanged
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Biogas C2->C2_AIR_SENS,Biogas,"CO2 capture (plant, incl. supplementary burner)",-,,0.057983500556509804,,,n/a,,,0.9327612685776354,,6.216328069124123,n/a,up
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Biogas C2->C2_AIR_SENS,Biogas,Dry CO2 purity,-,2.5163681416362493e-07,-7.182212602430127e-10,,,yes,,0.9893096179009272,0.9893086859363724,2.5435597674420334e-05,-7.259829722036882e-08,unchanged,unchanged
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Biogas C2->C2_AIR_SENS,Biogas,Captured CO2,kg/s,-1.7900611548604672e-14,3.0010716134398763e-16,,,yes,,0.009143940132522,0.0091439395132824,-1.9576475008774455e-10,3.2820335360711302e-12,unchanged,unchanged
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Biogas C2->C2_AIR_SENS,Biogas,Specific CO2 emission (gross),kg/kWh,-0.033968996013423014,-0.044592813114473495,,,yes,,0.4960358926429378,0.0513019581632551,-6.848092349211303,-86.92224373301404,down,down
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Biogas C2->C2_AIR_SENS,Biogas,CAPEX,USD,4087.641254071321,4156.4612550074235,,,yes,V1.1.0 adds HEX/condenser/replacement costing,234244.83866823564,285558.4463365294,1.745029379221758,1.455555354195005,up,up
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Biogas C2->C2_AIR_SENS,Biogas,LCOE,USD/kWh,0.00023142015023050466,0.0004153747454919976,,,yes,,0.2158841958687991,0.2131112550765968,0.10719642968730668,0.19490981147039976,up,up
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Biogas C2->C2_AIR_SENS,Biogas,CO2 avoidance cost vs C0 of the same fuel,USD/t,-9.99189643152718,-4.184405877252615,,,yes,V1.0.8 value derived from its archived LCOE and emission intensities with the same definition,143.99034205713633,70.12418574952584,-6.939282377398846,-5.967136491536245,down,down
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Biogas C2->C2_AIR_SENS,Biogas,Energy balance error,% of fuel LHV,-5.996417136370021e-15,0.0012778215224499984,,,n/a (residual),V1.0.8 ledger closes by construction,1.6891895609012692e-14,0.0375516749818416,,3.40283495494648,unchanged,up
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Biogas C2->C2_AIR_SENS,Biogas,Max element balance error,%,9.217377714620944e-13,-2.0483061588046413e-12,,,n/a (residual),,8.028469574619112e-12,1.9451116039561808e-10,11.480865224625623,-1.0530532822068266,unchanged,unchanged
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Biogas C2->C2_AIR_SENS,Biogas,Mass balance error,%,-4.6805969340915446e-14,-1.1224276503334151e-13,,,n/a (residual),,6.797180968473968e-14,2.9132158632615405e-12,,-3.8528818426684737,unchanged,unchanged
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Propane C2->C2_AIR_SENS,Propane,Cathode air flow,mol/s,0.0,0.0,,,yes,V1.0.8: fixed cathode O2 utilisation 0.25 (value derived from stack current); V1.1.0: stack energy balance (dT 100 K),3.8209008681763543,8.193193463378014,0.0,0.0,unchanged,unchanged
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Propane C2->C2_AIR_SENS,Propane,Cathode air flow,kg/s,0.0,0.0,,,yes,dry air 28.965 g/mol,0.11067239364672811,0.23731584866674418,0.0,0.0,unchanged,unchanged
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Propane C2->C2_AIR_SENS,Propane,Cathode air-excess ratio (1/U_O2),-,0.0,0.0,,,yes,,4.0,8.577237406942473,0.0,0.0,unchanged,unchanged
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Propane C2->C2_AIR_SENS,Propane,Cathode O2 utilisation,-,0.0,0.0,,,yes,,0.25,0.1165876555067245,0.0,0.0,unchanged,unchanged
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Propane C2->C2_AIR_SENS,Propane,Cell voltage,V,0.0,0.0,,,yes,V1.1.0 calibrated 1-D electrochemistry vs V1.0.8 lumped model,0.8094857302051572,0.8432483238501485,0.0,0.0,unchanged,unchanged
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Propane C2->C2_AIR_SENS,Propane,Gross stack DC power,kW,0.0,0.0,,,yes,,62.66940312016048,65.28326215732329,0.0,0.0,unchanged,unchanged
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Propane C2->C2_AIR_SENS,Propane,Stack AC power,kW,0.0,0.0,,,yes,,60.78932102655566,63.32476429260359,0.0,0.0,unchanged,unchanged
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Propane C2->C2_AIR_SENS,Propane,Net electrical power,kW,-0.40990842670266403,-0.41159430741676317,,,yes,,46.312707433553335,47.93905909325969,-0.8850884550223626,-0.85857819323499,down,down
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Propane C2->C2_AIR_SENS,Propane,Net electrical efficiency (on total primary fuel),-,0.006413024035469672,0.021780592663603104,,,yes,,0.2823599295719578,0.4495033869719633,2.271223131834416,4.845479098683992,up,up
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Propane C2->C2_AIR_SENS,Propane,"Auxiliary electricity, total",kW,0.40990842670267114,0.4115943074167685,,,yes,,14.476613593002323,15.3857051993439,2.8315215023823797,2.675173494383087,up,up
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Propane C2->C2_AIR_SENS,Propane,Cathode air compressor,kW,0.0,0.0,,,yes,V1.1.0 compresses to P_sys + 0.05 bar cathode pressure drop,5.335320685428248,12.476020976809767,0.0,0.0,unchanged,unchanged
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Propane C2->C2_AIR_SENS,Propane,OTM feed-air compressor,kW,0.409908784489526,0.4115943079042327,,,yes,,0.0,0.0,,,up,up
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Propane C2->C2_AIR_SENS,Propane,Fuel compressor,kW,0.0,0.0,,,yes,,0.0647068279990647,0.0662124340153507,0.0,0.0,unchanged,unchanged
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Propane C2->C2_AIR_SENS,Propane,Water pump,kW,,0.0,,,n/a,not modelled in V1.0.8,,0.0003536228470508,,0.0,n/a,unchanged
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Propane C2->C2_AIR_SENS,Propane,Vacuum pump (OTM sweep),kW,-3.5778386209273094e-07,-4.873755843348704e-10,,,yes,"V1.1.0 pumps the cooled, partly dried gas; V1.0.8 the hot sweep outlet",6.63873725887697,0.4552044459363373,-5.389336076138895e-06,-1.0706740425883987e-07,unchanged,unchanged
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Propane C2->C2_AIR_SENS,Propane,CO2 recycle compressor,kW,,0.0,,,n/a,,,0.0,,,n/a,unchanged
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Propane C2->C2_AIR_SENS,Propane,CO2 compression to 110 bar,kW,-2.9953817204386723e-12,-9.103828801926284e-14,,,yes,,2.4378488206980413,2.3879137197353963,-1.228698717905317e-10,-3.812461366039253e-12,unchanged,unchanged
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Propane C2->C2_AIR_SENS,Propane,"External O2 production (ASU, C1)",kW,0.0,0.0,,,yes,,0.0,0.0,,,unchanged,unchanged
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Propane C2->C2_AIR_SENS,Propane,OTM feed flow,mol/s,,-7.699039149502407,,,n/a,,,7.992596167806279,,-96.32713811456779,n/a,down
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Propane C2->C2_AIR_SENS,Propane,OTM feed O2 mole fraction,-,,0.0198273327182458,,,n/a,,,0.1901726672817542,,10.425963416115005,n/a,up
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Propane C2->C2_AIR_SENS,Propane,OTM O2 transfer,mol/s,-3.439596209936502e-08,-1.5703779943088136e-10,,,yes,,0.0462352913509826,0.0462352303798198,-7.439330670214113e-05,-3.3964965274494087e-07,unchanged,unchanged
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Propane C2->C2_AIR_SENS,Propane,OTM O2 recovery,-,0.6731710621134155,0.7195815489908268,,,yes,,0.0768293697065333,0.0304184484124884,876.189749681327,2365.6089858133596,up,up
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Propane C2->C2_AIR_SENS,Propane,OTM membrane area,m2,5.591762415653495,6.440104334160164,,,yes,V1.1.0 sigma(T) of LSF (Bahteeva) vs V1.0.8 constant 11.2 S/m,24.412516676388503,23.564054202508387,22.905309148490133,27.330205060700536,up,up
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Propane C2->C2_AIR_SENS,Propane,OTM mean O2 flux,mol/(m2 s),-0.0003529620152886346,-0.0004211477357275999,,,yes,transfer / area,0.0018939174507846145,0.0019621084717628,-18.63661033074113,-21.464039414152868,down,down
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Propane C2->C2_AIR_SENS,Propane,External heat demand,kW,-4.555814522746438,-5.221956108503482,,,yes,V1.1.0 pinch minimum hot utility (dTmin 20 K); V1.0.8 heat deficit of the energy ledger - definitions differ,57.61810131269255,5.984044691135529,-7.906915394559953,-87.26465756913602,down,down
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Propane C2->C2_AIR_SENS,Propane,Internal heat recovery,kW,0.03344572856130412,-0.6315308602474374,,,no,V1.1.0 pinch-feasible recovery; V1.0.8 ledger - definitions differ,70.3773804129719,223.68746715783385,0.047523406476691524,-0.28232733298456514,up,down
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Propane C2->C2_AIR_SENS,Propane,Cold utility,kW,,-4.873616333722808,,,n/a,,,56.56472110134999,,-8.615999935702844,n/a,down
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Propane C2->C2_AIR_SENS,Propane,Supplementary fuel (LHV),kW,-5.062016136384919,-5.802173453892758,,,yes,"same fuel, burner efficiency 0.90 in both",64.02011256965838,6.648938545706144,-7.906915394559936,-87.264657569136,down,down
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Propane C2->C2_AIR_SENS,Propane,Total primary fuel,kW,-5.062016136384926,-5.802173453892763,,,yes,,164.02011256965838,106.64893854570614,-3.086216718839964,-5.4404418206245415,down,down
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Propane C2->C2_AIR_SENS,Propane,"Carbon activity, pre-reformer outlet",-,,0.0,,,n/a,V1.1.0 equilibrium pre-reformer at 650 C,,0.5892471528669269,,0.0,n/a,unchanged
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Propane C2->C2_AIR_SENS,Propane,"Carbon activity, anode inlet",-,0.0,0.0,,,yes,V1.0.8: 50 % equilibrated bypass mixture; V1.1.0: equilibrium reformate at the stack inlet,0.1099920037670924,0.2153899673458631,0.0,0.0,unchanged,unchanged
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Propane C2->C2_AIR_SENS,Propane,CO2 capture (process),-,-1.2286838213526607e-12,-3.808064974464287e-14,,,yes,,0.9999998433560064,0.9999997784689793,-1.2286840138186316e-10,-3.808065818068995e-12,unchanged,unchanged
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Propane C2->C2_AIR_SENS,Propane,"CO2 capture (plant, incl. supplementary burner)",-,,0.05394759673690075,,,n/a,,,0.93765563174397,,5.753455203651069,n/a,up
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Propane C2->C2_AIR_SENS,Propane,Dry CO2 purity,-,2.2747967265424052e-07,1.0385852178274035e-09,,,yes,,0.9852139514512618,0.9852127846285588,2.308936777835447e-05,1.054173508537008e-07,unchanged,unchanged
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Propane C2->C2_AIR_SENS,Propane,Captured CO2,kg/s,-7.89993070959838e-15,-1.9949319973733282e-16,,,yes,,0.0064595743887433,0.0064595739696007,-1.222980065585296e-10,-3.0883336993455706e-12,unchanged,unchanged
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Propane C2->C2_AIR_SENS,Propane,Specific CO2 emission (gross),kg/kWh,-0.022773713151956476,-0.0281098435366678,,,yes,,0.3214569664012017,0.0322530457657959,-7.084529356110834,-87.15407450442422,down,down
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Propane C2->C2_AIR_SENS,Propane,CAPEX,USD,4163.647319210315,4385.578884023242,,,yes,V1.1.0 adds HEX/condenser/replacement costing,232786.9499524409,279286.7045507576,1.788608562490707,1.5702784316487954,up,up
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Propane C2->C2_AIR_SENS,Propane,LCOE,USD/kWh,-0.0038186538056418917,-0.004548427553416501,,,yes,,0.3798893423451228,0.3120795367458491,-1.0052016153095213,-1.457457800932537,down,down
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Propane C2->C2_AIR_SENS,Propane,CO2 avoidance cost vs C0 of the same fuel,USD/t,-29.50822743370952,-16.684347931390874,,,yes,V1.0.8 value derived from its archived LCOE and emission intensities with the same definition,277.91751174719167,107.52958987882587,-10.617620763873186,-15.51605279085721,down,down
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Propane C2->C2_AIR_SENS,Propane,Energy balance error,% of fuel LHV,-1.6749418763678706e-15,0.001253742157700799,,,n/a (residual),V1.0.8 ledger closes by construction,4.2293118899030293e-14,0.0347755697602281,,3.6052382932764213,unchanged,up
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Propane C2->C2_AIR_SENS,Propane,Max element balance error,%,9.076721374512407e-13,3.025573791504195e-12,,,n/a (residual),,1.0929885321808722e-11,6.879209310070578e-10,8.30449826989617,0.43981417850958715,unchanged,unchanged
+B_feed_mode_effect_(C2_AIR_SENS_minus_C2),Propane C2->C2_AIR_SENS,Propane,Mass balance error,%,4.0836974754723285e-14,-9.187271739549603e-14,,,n/a (residual),,4.7170724487679976e-14,3.392256023239659e-12,,-2.7083072965629555,unchanged,unchanged

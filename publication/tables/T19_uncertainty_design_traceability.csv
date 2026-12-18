@@ -1,0 +1,13 @@
+front,Fuel,Arch,final_knee_source,uncertainty_results_at_this_design
+aC095,Biogas,EXT,production nsga_Biogas_EXT_seed53_revA row 5746,KNEE_Biogas_EXT (original production knees; Morris + Sobol + MC)
+aC095,Methane,EXT,production nsga_Methane_EXT_seed11_revA row 5752,KNEE_Methane_EXT (original production knees; Morris + Sobol + MC)
+aC095,Propane,EXT,production nsga_Propane_EXT_seed37_revA row 5680,KNEE_Propane_EXT (original production knees; Morris + Sobol + MC)
+aC095,Biogas,OTM,conservative nsga_Biogas_OTM_seed23_aC050fixref row 5714,KNEE_Biogas_OTM_final095 (new final knees; MC)
+aC095,Methane,OTM,production nsga_Methane_OTM_seed11_revA row 4639,KNEE_Methane_OTM (original production knees; Morris + Sobol + MC)
+aC095,Propane,OTM,production nsga_Propane_OTM_seed41_revA row 5737,KNEE_Propane_OTM_final095 (new final knees; MC)
+aC050,Biogas,EXT,conservative nsga_Biogas_EXT_seed11_aC050fixref row 4438,KNEE_Biogas_EXT_aC050 (conservative knees; MC)
+aC050,Methane,EXT,conservative nsga_Methane_EXT_seed11_aC050fixref row 5361,KNEE_Methane_EXT_aC050 (conservative knees; MC)
+aC050,Propane,EXT,conservative nsga_Propane_EXT_seed53_aC050fixref row 5697,KNEE_Propane_EXT_aC050 (conservative knees; MC)
+aC050,Biogas,OTM,conservative nsga_Biogas_OTM_seed41_aC050fixref row 5741,KNEE_Biogas_OTM_aC050 (conservative knees; MC)
+aC050,Methane,OTM,conservative nsga_Methane_OTM_seed53_aC050fixref row 5639,KNEE_Methane_OTM_aC050 (conservative knees; MC)
+aC050,Propane,OTM,conservative nsga_Propane_OTM_seed53_aC050fixref row 5719,KNEE_Propane_OTM_aC050 (conservative knees; MC)

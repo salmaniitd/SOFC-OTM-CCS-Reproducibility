@@ -1,0 +1,19 @@
+U_f_max,Fuel,Arch,n_eligible,n_front,max_eta,min_CCA,knee_eta,knee_CCA,knee_aC_max,knee_U_f,knee_T_pre_C,knee_campaign,knee_source
+0.9,Biogas,EXT,50471,299,0.6827,36.2623,0.6535,59.4719,0.9452,0.8997,656.0948,production,nsga_Biogas_EXT_seed53_revA row 5746
+0.85,Biogas,EXT,7574,78,0.67,36.6626,0.6386,59.6129,0.9468,0.8261,528.5273,production,nsga_Biogas_EXT_seed41_revA row 3537
+0.8,Biogas,EXT,2070,13,0.6526,40.5977,0.6317,62.1169,0.9158,0.7999,509.0418,production,nsga_Biogas_EXT_seed41_revA row 1338
+0.9,Methane,EXT,51499,331,0.709,38.77,0.6812,78.0561,0.9462,0.8997,450.092,production,nsga_Methane_EXT_seed11_revA row 5752
+0.85,Methane,EXT,7483,83,0.7019,38.77,0.6772,77.2339,0.9482,0.8488,450.0016,production,nsga_Methane_EXT_seed41_revA row 2442
+0.8,Methane,EXT,1436,4,0.6681,39.8962,0.6604,70.3588,0.9265,0.7991,472.5494,production,nsga_Methane_EXT_seed41_revA row 3754
+0.9,Propane,EXT,50547,227,0.6926,45.3152,0.6646,72.6274,0.9481,0.8958,657.585,production,nsga_Propane_EXT_seed37_revA row 5680
+0.85,Propane,EXT,6840,69,0.6822,50.2775,0.658,77.5321,0.9451,0.847,490.6834,production,nsga_Propane_EXT_seed41_revA row 3980
+0.8,Propane,EXT,1625,12,0.653,61.8444,0.6422,82.8998,0.9359,0.7904,490.8105,production,nsga_Propane_EXT_seed41_revA row 1168
+0.9,Biogas,OTM,53229,88,0.6748,37.4722,0.6515,59.4782,0.8205,0.8741,671.7143,conservative,nsga_Biogas_OTM_seed23_aC050fixref row 5714
+0.85,Biogas,OTM,14555,39,0.6678,37.7364,0.6344,52.6866,0.5059,0.8465,677.81,conservative,nsga_Biogas_OTM_seed37_aC050fixref row 5086
+0.8,Biogas,OTM,1871,10,0.6465,53.3515,0.6327,65.7996,0.4314,0.7977,626.5688,conservative,nsga_Biogas_OTM_seed11_aC050fixref row 5570
+0.9,Methane,OTM,53432,315,0.7035,39.7589,0.6887,90.5519,0.9486,0.8572,450.4442,production,nsga_Methane_OTM_seed11_revA row 4639
+0.85,Methane,OTM,12658,110,0.7024,40.0647,0.685,81.3741,0.9493,0.846,450.7989,production,nsga_Methane_OTM_seed11_revA row 5590
+0.8,Methane,OTM,2073,5,0.6884,40.6795,0.6645,109.46,0.9249,0.7855,458.1232,production,nsga_Methane_OTM_seed11_revA row 1286
+0.9,Propane,OTM,53205,193,0.6826,45.0674,0.6662,82.1589,0.949,0.871,450.0678,production,nsga_Propane_OTM_seed41_revA row 5737
+0.85,Propane,OTM,13504,89,0.6784,48.6024,0.6606,75.551,0.9467,0.8371,451.4631,production,nsga_Propane_OTM_seed11_revA row 5235
+0.8,Propane,OTM,1661,4,0.6556,60.8498,0.6391,86.4562,0.9313,0.7884,451.2676,production,nsga_Propane_OTM_seed11_revA row 2078
