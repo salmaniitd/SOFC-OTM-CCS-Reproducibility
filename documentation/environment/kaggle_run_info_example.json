@@ -1,0 +1,30 @@
+{
+  "job": {
+    "slug": "sofc-v110-otm-methane-s11",
+    "args": [
+      "nsga",
+      "--fuel",
+      "Methane",
+      "--arch",
+      "OTM",
+      "--seed",
+      "11",
+      "--pop",
+      "48",
+      "--gen",
+      "120",
+      "--cca-ref",
+      "fixed",
+      "--tag",
+      "revA"
+    ]
+  },
+  "returncode": 0,
+  "runtime_s": 12366.762434244156,
+  "python": "3.13.18",
+  "cpu_count": 4,
+  "cpu_model": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+  "mem_total": "32869296 kB",
+  "workers": 4,
+  "manifest_verified": true
+}

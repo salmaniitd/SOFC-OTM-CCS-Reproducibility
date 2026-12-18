@@ -1,0 +1,35 @@
+sheet,Data_Status,Parameter_ID,Subsystem,Parameter,Low,Base,High,Unit,Reference_Year,Lifetime_y,Replacement_Interval_y,Escalation_Required,Notes,Source_ID,Data_Class,Use_In_V2,read_by_econ_py,value_used_by_model
+09_Economic_Data,MODEL_DEVELOPMENT_REFERENCE,EC-SOFC-01,SOFC,Stack_CAPEX,700.0,1200.0,2000.0,USD/kW,2026,10,5,YES,Core current-script stack cost.,REF-ECON-V4,,,True,1200.0
+09_Economic_Data,MODEL_DEVELOPMENT_REFERENCE,EC-SOFC-AREA,SOFC,Active_Area_CAPEX_reference,2500.0,4000.0,6500.0,USD/m2_active,2026,10,5,YES,Reference only until area-dependent CAPEX is explicitly coupled.,REF-ECON-V4,,,True,4000.0
+09_Economic_Data,MODEL_DEVELOPMENT_REFERENCE,EC-SOFC-REP,SOFC,Stack_replacement_fraction,0.45,0.6,0.8,fraction_initial_CAPEX,2026,10,5,NO,Future replacement-cost module.,REF-ECON-V4,,,True,0.6
+09_Economic_Data,MODEL_DEVELOPMENT_REFERENCE,EC-SOFC-LIFE,SOFC,Stack_lifetime_h,25000.0,40000.0,60000.0,h,2026,10,5,NO,Future replacement schedule and uncertainty.,REF-ECON-V4,,,True,40000.0
+09_Economic_Data,MODEL_DEVELOPMENT_REFERENCE,EC-REF-01,Reformer,Reformer_CAPEX,250.0,450.0,800.0,USD/kWth_fuel,2026,20,0,YES,Core current-script reformer cost.,REF-ECON-V4,,,True,450.0
+09_Economic_Data,MODEL_DEVELOPMENT_REFERENCE,EC-BOP-01,Balance_of_Plant,BOP_CAPEX,200.0,300.0,450.0,USD/kW_gross,2026,20,0,YES,Core current-script BOP cost.,REF-ECON-V4,,,True,300.0
+09_Economic_Data,MODEL_DEVELOPMENT_REFERENCE,EC-HEX-01,Heat_Integration,Heat_exchanger_CAPEX,80.0,150.0,280.0,USD/kWth_recovered,2026,20,0,YES,Future explicit heat network.,REF-ECON-V4,,,True,150.0
+09_Economic_Data,MODEL_DEVELOPMENT_REFERENCE,EC-STEAM-01,Steam_System,Steam_generator_CAPEX,90.0,170.0,320.0,USD/kWth_steam,2026,20,0,YES,Future steam-raising model.,REF-ECON-V4,,,False,
+09_Economic_Data,MODEL_DEVELOPMENT_REFERENCE,EC-COND-01,Condenser,Condenser_CAPEX,60.0,110.0,200.0,USD/kWth_duty,2026,20,0,YES,Future detailed condenser TEA.,REF-ECON-V4,,,True,110.0
+09_Economic_Data,MODEL_DEVELOPMENT_REFERENCE,EC-INV-01,Power_Electronics,DC_AC_inverter_CAPEX,60.0,110.0,180.0,USD/kW,2026,15,10,YES,Future AC-net-power layer.,REF-ECON-V4,,,True,110.0
+09_Economic_Data,MODEL_DEVELOPMENT_REFERENCE,EC-INS-01,Plant,Installation_EPC_fraction,0.15,0.25,0.4,fraction_direct_CAPEX,2026,25,0,NO,Future total-installed-cost uplift.,REF-ECON-V4,,,True,0.25
+09_Economic_Data,MODEL_DEVELOPMENT_REFERENCE,EC-CONT-01,Plant,Contingency_fraction,0.05,0.1,0.2,fraction_direct_CAPEX,2026,25,0,NO,Future project contingency.,REF-ECON-V4,,,True,0.1
+09_Economic_Data,MODEL_DEVELOPMENT_REFERENCE,EC-OM-01,Plant,Fixed_OM_pct_CAPEX_y,2.0,3.5,5.0,%CAPEX/y,2026,25,0,NO,Core current-script fixed O&M.,REF-ECON-V4,,,True,3.5
+09_Economic_Data,MODEL_DEVELOPMENT_REFERENCE,EC-VOM-01,Plant,Variable_OM_USD_MWh,2.0,5.0,10.0,USD/MWh_net,2026,25,0,YES,Future variable O&M.,REF-ECON-V4,,,True,5.0
+09_Economic_Data,MODEL_DEVELOPMENT_REFERENCE,EC-WATER-01,Utilities,Process_water_USD_m3,0.3,0.8,1.8,USD/m3,2026,25,0,YES,Future steam/water operating cost.,REF-ECON-V4,,,True,0.8
+09_Economic_Data,MODEL_DEVELOPMENT_REFERENCE,EC-CH4-01,Fuel,Methane_Price,6.0,10.0,16.0,USD/GJ_LHV,2026,0,0,YES,Core current-script methane price.,REF-ECON-V4,,,True,10.0
+09_Economic_Data,MODEL_DEVELOPMENT_REFERENCE,EC-BIO-01,Fuel,Biogas_Price,4.0,8.0,14.0,USD/GJ_LHV,2026,0,0,YES,Core current-script biogas price.,REF-ECON-V4,,,True,8.0
+09_Economic_Data,MODEL_DEVELOPMENT_REFERENCE,EC-PRO-01,Fuel,Propane_Price,14.0,22.0,32.0,USD/GJ_LHV,2026,0,0,YES,Core current-script propane price.,REF-ECON-V4,,,True,22.0
+09_Economic_Data,MODEL_DEVELOPMENT_REFERENCE,EC-FIN-01,Finance,Discount_Rate,0.05,0.08,0.12,fraction,2026,25,0,NO,Core current-script discount rate.,REF-ECON-V4,,,True,0.08
+09_Economic_Data,MODEL_DEVELOPMENT_REFERENCE,EC-FIN-02,Finance,Project_Life,20.0,25.0,30.0,years,2026,25,0,NO,Core current-script project life.,REF-ECON-V4,,,True,25.0
+09_Economic_Data,MODEL_DEVELOPMENT_REFERENCE,EC-OPS-01,Operations,Capacity_Factor,0.7,0.85,0.95,fraction,2026,25,0,NO,Core current-script capacity factor.,REF-ECON-V4,,,True,0.85
+09_Economic_Data,MODEL_DEVELOPMENT_REFERENCE,EC-HEAT-01,Heat_Integration,External_heat_fuel_efficiency,0.8,0.9,0.95,fraction,2026,20,0,NO,Required for V1.1 heat-deficit penalty.,REF-ECON-V4,,,False,
+09_Economic_Data,MODEL_DEVELOPMENT_REFERENCE,EC-HEAT-02,Heat_Integration,Heat_recovery_effectiveness,0.55,0.75,0.88,fraction,2026,20,0,NO,Future explicit heat recovery.,REF-ECON-V4,,,False,
+09_Economic_Data,MODEL_DEVELOPMENT_REFERENCE,EC-CO2ST-01,CO2_Logistics,CO2_transport_storage_cost,8.0,15.0,30.0,USD/tCO2,2026,25,0,YES,Future extended CCS cost.,REF-ECON-V4,,,True,15.0
+09_Economic_Data,MODEL_DEVELOPMENT_REFERENCE,EC-CARBON-01,Policy,CO2_value_or_credit,0.0,50.0,120.0,USD/tCO2,2026,25,0,NO,Optional policy scenario; not used in current LCOE.,REF-ECON-V4,,,False,
+09_Economic_Data,MODEL_DEVELOPMENT_REFERENCE,EC-DECOM-01,Plant,Decommissioning_fraction,0.01,0.03,0.06,fraction_initial_CAPEX,2026,25,0,NO,Future lifecycle TEA.,REF-ECON-V4,,,True,0.03
+30_OTM_Economic_Data,,OTM-EC-01,OTM,OTM_membrane_cost,200.0,400.0,1900.0,USD_or_EUR_per_m2_screening,2026,6,6,,Use currency-normalized value in final TEA; wide range captures mass-production to integrated-module assumptions.,OTM-SRC-009;OTM-SRC-010,LITERATURE_REPORTED,YES,True,400.0
+30_OTM_Economic_Data,,OTM-EC-02,OTM,OTM_membrane_lifetime,3.0,6.0,15.0,years,2026,6,6,,Recent sensitivity range.,OTM-SRC-010,LITERATURE_REPORTED,YES,True,6.0
+30_OTM_Economic_Data,,OTM-EC-03,OTM,Housing_fraction_of_membrane_cost,0.05,0.1,0.25,fraction,2020,20,0,,Glass-melting study used +10% containing-vessel cost.,OTM-SRC-009,LITERATURE_REPORTED,YES,True,0.1
+30_OTM_Economic_Data,,OTM-EC-04,OTM,Installed_cost_multiplier,1.2,1.34,1.6,multiplier_direct_cost,2026,20,0,,Base reflects 16% EPC + 10% construction + 8% other as a screening uplift.,OTM-SRC-009,DEVELOPMENT_ASSUMPTION,YES,True,1.34
+30_OTM_Economic_Data,,OTM-EC-05,Air_Compression,Compressor_CAPEX,150.0,200.0,300.0,USD/kW,2026,20,0,,Screening compressor cost; replace with project-specific estimate.,OTM-SRC-009,DEVELOPMENT_ASSUMPTION,YES,True,200.0
+30_OTM_Economic_Data,,OTM-EC-06,Vacuum_System,Vacuum_CAPEX,180.0,260.0,400.0,USD/kW,2026,15,0,,Development screening value.,OTM-SRC-009,DEVELOPMENT_ASSUMPTION,YES,True,260.0
+30_OTM_Economic_Data,,OTM-EC-07,OTM,Fixed_OM_pct_CAPEX_y,2.0,3.5,5.0,%CAPEX/y,2026,20,0,,General OTM/module maintenance screening.,OTM-SRC-009,DEVELOPMENT_ASSUMPTION,YES,False,
+30_OTM_Economic_Data,,OTM-EC-08,OTM,Replacement_fraction_of_module_CAPEX,0.6,0.8,1.0,fraction,2026,6,6,,Membrane replacement scenario; housing may be retained.,OTM-SRC-010,DEVELOPMENT_ASSUMPTION,YES,True,0.8

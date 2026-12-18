@@ -1,0 +1,13 @@
+front,Fuel,Arch,n_eligible,n_front,n_front_from_production,n_front_from_conservative,max_eta,CCA_at_max_eta,min_CCA,eta_at_min_CCA,knee_eta,knee_CCA,knee_LCOE_USD_MWh,min_CCA_eta_ge_0.65,knee_campaign,knee_run,knee_row_in_run
+aC095,Biogas,EXT,50471,299,299,0,0.6827,111.1488,36.2623,0.6021,0.6535,59.4719,161.0681,57.0028,production,nsga_Biogas_EXT_seed53_revA,5746
+aC095,Methane,EXT,51499,331,331,0,0.709,165.5368,38.77,0.6448,0.6812,78.0561,158.8287,39.1116,production,nsga_Methane_EXT_seed11_revA,5752
+aC095,Propane,EXT,50547,227,223,4,0.6926,138.828,45.3152,0.6253,0.6646,72.6274,231.3599,60.5519,production,nsga_Propane_EXT_seed37_revA,5680
+aC095,Biogas,OTM,53229,88,39,49,0.6748,117.4173,37.4722,0.6093,0.6515,59.4782,161.0748,59.4782,conservative,nsga_Biogas_OTM_seed23_aC050fixref,5714
+aC095,Methane,OTM,53432,315,315,0,0.7035,170.4266,39.7589,0.6597,0.6887,90.5519,162.5073,39.7589,production,nsga_Methane_OTM_seed11_revA,4639
+aC095,Propane,OTM,53205,193,166,27,0.6826,156.9218,45.0674,0.6327,0.6662,82.1589,234.7539,57.1835,production,nsga_Propane_OTM_seed41_revA,5737
+aC050,Biogas,EXT,23916,306,1,305,0.6804,116.5829,47.4405,0.6211,0.6555,68.9918,166.0339,63.6891,conservative,nsga_Biogas_EXT_seed11_aC050fixref,4438
+aC050,Methane,EXT,22589,322,0,322,0.7037,187.6454,57.8983,0.6264,0.6727,84.2733,160.6513,65.6472,conservative,nsga_Methane_EXT_seed11_aC050fixref,5361
+aC050,Propane,EXT,23386,265,0,265,0.6881,147.8491,60.2499,0.6409,0.6673,88.7621,237.1024,66.6478,conservative,nsga_Propane_EXT_seed53_aC050fixref,5697
+aC050,Biogas,OTM,26401,130,0,130,0.6742,122.1806,48.6708,0.6277,0.6562,68.0992,165.5714,61.7551,conservative,nsga_Biogas_OTM_seed41_aC050fixref,5741
+aC050,Methane,OTM,24548,129,0,129,0.6858,211.7966,57.3679,0.638,0.6713,116.8605,170.249,71.5921,conservative,nsga_Methane_OTM_seed53_aC050fixref,5639
+aC050,Propane,OTM,25136,77,0,77,0.6826,156.9218,67.9651,0.6393,0.663,80.7702,234.2597,71.0408,conservative,nsga_Propane_OTM_seed53_aC050fixref,5719

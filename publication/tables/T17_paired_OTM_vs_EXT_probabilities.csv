@@ -1,0 +1,16 @@
+design_set,convention,Fuel,n_pairs,P_OTM_lower_CCA,median_CCA_OTM_minus_EXT
+original production knees,ORIGINAL (V53),Biogas,512,0.75781,-3.32069
+original production knees,ORIGINAL (V53),Methane,512,0.0332,11.04534
+original production knees,ORIGINAL (V53),Propane,512,0.57812,-1.40434
+original production knees,FINAL (I1 + USD bound),Biogas,512,0.80078,-3.77066
+original production knees,FINAL (I1 + USD bound),Methane,512,0.04297,10.26355
+original production knees,FINAL (I1 + USD bound),Propane,512,0.62891,-2.07892
+conservative knees,ORIGINAL (V53),Biogas,512,0.46484,0.28084
+conservative knees,ORIGINAL (V53),Methane,512,0.00391,30.59302
+conservative knees,ORIGINAL (V53),Propane,512,0.56836,-1.53774
+conservative knees,FINAL (I1 + USD bound),Biogas,512,0.50977,-0.11906
+conservative knees,FINAL (I1 + USD bound),Methane,512,0.00391,28.40518
+conservative knees,FINAL (I1 + USD bound),Propane,512,0.62109,-2.3023
+final a_C<=0.95 knees (KNEE_Biogas_OTM_final095 vs KNEE_Biogas_EXT),FINAL (I1 + USD bound),Biogas,512,0.41211,0.97657
+final a_C<=0.95 knees (KNEE_Methane_OTM vs KNEE_Methane_EXT),FINAL (I1 + USD bound),Methane,512,0.04297,10.26355
+final a_C<=0.95 knees (KNEE_Propane_OTM_final095 vs KNEE_Propane_EXT),FINAL (I1 + USD bound),Propane,512,0.42773,1.59361

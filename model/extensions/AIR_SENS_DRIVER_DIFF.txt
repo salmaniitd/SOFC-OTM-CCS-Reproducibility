@@ -1,0 +1,100 @@
+--- 07_IMPROVED_MASTER_MODEL/sofc_v110/plant.py::simulate (FROZEN V1.1.0)
++++ src/s18_air_sens_plant.py::simulate (S18 driver)
+@@ -1,3 +1,3 @@
+-def simulate(data, inp: Inputs, return_streams=False) -> Dict:
++def simulate(data, inp: Inputs, return_streams=False, O2_recovery_target: float = 0.75) -> Dict:
+     """Run one plant case. `data` = V1.0.8 workbook contract object (fuel properties, economics)."""
+     t0 = time.time()
+@@ -6,4 +6,7 @@
+     try:
+         cfg = inp.config.upper()
++        air_feed = cfg == "C2_AIR_SENS"     # S18: V1.0.8 OTM feed-mode sensitivity (C2 plant, compressed-air OTM feed)
++        if air_feed:
++            cfg = "C2"
+         otm = cfg in ("C2", "C3", "C4")
+         cap = cfg != "C0"
+@@ -159,14 +162,35 @@
+         else:  # OTM C2-C4
+             target = TH.o2_demand(purge) * (1 + inp.lambda_excess)
+-            feed = Stream(dict(ca_out), inp.T_OTM_C, inp.P_OTM_feed_bar, "OTM_feed")
+-            sweep = Stream(dict(purge), inp.T_OTM_C, inp.P_OTM_sweep_bar, "OTM_sweep")
+-            # feed pressure change on hot gas (compression at actual temperature; expansion not recovered)
+-            aux["OTM_feed_compressor"] = _compressor_kW(ca_out, T_ca_out, P, inp.P_OTM_feed_bar, inp.eta_is)
+-            if inp.T_OTM_C > T_ca_out:
+-                cold.append(_sens("OTM_feed_heating", "cold", ca_out, T_ca_out, inp.T_OTM_C, inp.P_OTM_feed_bar))
+-                cold.append(_sens("OTM_sweep_heating", "cold", purge, purge_T, inp.T_OTM_C, inp.P_OTM_sweep_bar))
++            if not air_feed:
++                feed_m = dict(ca_out)
++                feed = Stream(dict(ca_out), inp.T_OTM_C, inp.P_OTM_feed_bar, "OTM_feed")
++                sweep = Stream(dict(purge), inp.T_OTM_C, inp.P_OTM_sweep_bar, "OTM_sweep")
++                # feed pressure change on hot gas (compression at actual temperature; expansion not recovered)
++                aux["OTM_feed_compressor"] = _compressor_kW(ca_out, T_ca_out, P, inp.P_OTM_feed_bar, inp.eta_is)
++                if inp.T_OTM_C > T_ca_out:
++                    cold.append(_sens("OTM_feed_heating", "cold", ca_out, T_ca_out, inp.T_OTM_C, inp.P_OTM_feed_bar))
++                    cold.append(_sens("OTM_sweep_heating", "cold", purge, purge_T, inp.T_OTM_C, inp.P_OTM_sweep_bar))
++                else:
++                    hot.append(_sens("OTM_feed_cooling", "hot", ca_out, T_ca_out, inp.T_OTM_C, inp.P_OTM_feed_bar))
++                    hot.append(_sens("OTM_sweep_cooling", "hot", purge, purge_T, inp.T_OTM_C, inp.P_OTM_sweep_bar))
+             else:
+-                hot.append(_sens("OTM_feed_cooling", "hot", ca_out, T_ca_out, inp.T_OTM_C, inp.P_OTM_feed_bar))
+-                hot.append(_sens("OTM_sweep_cooling", "hot", purge, purge_T, inp.T_OTM_C, inp.P_OTM_sweep_bar))
++                # S18 C2_AIR_SENS (V1.0.8 definition): dry ambient air supplied for the O2 target at the nominal
++                # recovery (OTM-010); compressed 1 bar -> P_OTM_feed with the frozen compressor function and heated
++                # to T_OTM in the pinch cascade from the compressor outlet temperature (same treatment and cp
++                # constant as the frozen cathode-air line). The depleted cathode exhaust bypasses the OTM and is
++                # recuperated and vented exactly as in the frozen C1 branch.
++                n_air_otm = target / max(O2_recovery_target, 0.05) / 0.21
++                feed_m = {"O2": 0.21 * n_air_otm, "N2": 0.79 * n_air_otm}
++                feed = Stream(dict(feed_m), inp.T_OTM_C, inp.P_OTM_feed_bar, "OTM_feed")
++                sweep = Stream(dict(purge), inp.T_OTM_C, inp.P_OTM_sweep_bar, "OTM_sweep")
++                aux["OTM_feed_compressor"] = _compressor_kW(feed_m, inp.T_amb_C, 1.0, inp.P_OTM_feed_bar, inp.eta_is)
++                T_otm_air_c = inp.T_amb_C + aux["OTM_feed_compressor"] * 1000.0 / max(n_air_otm * 29.3, EPS)
++                cold.append(_sens("OTM_feed_heating", "cold", feed_m, T_otm_air_c, inp.T_OTM_C, inp.P_OTM_feed_bar))
++                if inp.T_OTM_C > purge_T:
++                    cold.append(_sens("OTM_sweep_heating", "cold", purge, purge_T, inp.T_OTM_C, inp.P_OTM_sweep_bar))
++                else:
++                    hot.append(_sens("OTM_sweep_cooling", "hot", purge, purge_T, inp.T_OTM_C, inp.P_OTM_sweep_bar))
++                hot.append(_sens("cathode_exhaust_recuperation", "hot", ca_out, T_ca_out, T_exh_min, P))
++                vent_streams.append(Stream(ca_out, T_exh_min, 1.0, "cathode_vent"))
+             sigma = OM.sigma_LSF(inp.T_OTM_C, inp.sigma_mode)
+             omr = OM.size_area(EC.SIMULATE_OMR(), target, inp.T_OTM_C, feed, sweep, sigma, inp.L_um, inp.Lc_um,
+@@ -231,4 +255,6 @@
+         if ext_O2 > 0:
+             ins.append({"O2": ext_O2})
++        if air_feed:
++            ins.append(feed_m)
+         outs = [s.moles for s in vent_streams]
+         if products is not None:
+@@ -242,5 +268,6 @@
+         H_in_b = (TH.H_moles_T(fuel_m, inp.T_amb_C, 1.0) + fresh_steam * TH.h_liquid_water_kJ_mol_rel(inp.T_amb_C)
+                   + TH.H_moles_T(ca_in, inp.T_amb_C, 1.0) + (TH.H_moles_T({"O2": ext_O2}, inp.T_amb_C, 1.0) if ext_O2 > 0 else 0.0)
+-                  + TH.H_moles_T({"CO2": n_co2_rec}, 30.0, 1.0) * 0.0)
++                  + TH.H_moles_T({"CO2": n_co2_rec}, 30.0, 1.0) * 0.0
++                  + (TH.H_moles_T(feed_m, inp.T_amb_C, 1.0) if air_feed else 0.0))
+         H_out_b = sum(TH.H_kW(s) for s in vent_streams)
+         if products is not None:
+@@ -248,5 +275,5 @@
+             H_out_b += TH.H_moles_T(g_after, inp.T_cond_C, 1.0) + liquid_w * TH.h_liquid_water_kJ_mol_rel(inp.T_cond_C)
+             H_out_b -= TH.H_moles_T({"CO2": n_co2_rec}, 30.0, 1.0) if n_co2_rec > EPS else 0.0
+-        W_in = aux.get("cathode_air_compressor", 0.0)
++        W_in = aux.get("cathode_air_compressor", 0.0) + (aux.get("OTM_feed_compressor", 0.0) if air_feed else 0.0)
+         energy_residual = H_in_b + W_in + QH - QC - P_DC - H_out_b
+         energy_err_pct = abs(energy_residual) / inp.Q_LHV_kW * 100
+@@ -289,4 +316,17 @@
+             Energy_residual_kW=energy_residual, Energy_balance_error_pct=energy_err_pct,
+             Runtime_s=time.time() - t0))
++        # ---- S18 diagnostics (read-only) ----
++        m_in = add(*ins); m_out = add(*[o for o in outs if o])
++        res.update({f"Element_err_pct_{e}": abs(e_in[e] - e_out[e]) / max(e_in[e], EPS) * 100 for e in e_in if e_in[e] > EPS})
++        res.update(Mass_in_kg_s=TH.mass_kg_s(m_in), Mass_out_kg_s=TH.mass_kg_s(m_out),
++                   Mass_balance_error_pct=abs(TH.mass_kg_s(m_in) - TH.mass_kg_s(m_out)) / max(TH.mass_kg_s(m_in), EPS) * 100,
++                   Cascade_closure_kW=casc["total_hot"] + QH - casc["total_cold"] - QC)
++        if otm:
++            o2f = feed_m.get("O2", 0.0); nf = sum(feed_m.values())
++            res.update(OTM_feed_mode="COMPRESSED_AIR" if air_feed else "SOFC_CATHODE_EXHAUST", OTM_feed_mol_s=nf,
++                       OTM_feed_O2_mol_s=o2f, OTM_feed_O2_molfrac=o2f / max(nf, EPS), OTM_O2_target_mol_s=target,
++                       OTM_O2_recovery=omr["N_O2"] / max(o2f, EPS), OTM_target_met_ratio=omr["N_O2"] / max(target, EPS),
++                       OTM_mean_flux_mol_m2_s=omr["N_O2"] / max(omr["area_m2"], EPS), OMR_conv=omr["conv"],
++                       OMR_solver=omr.get("solver"), O2_recovery_target_input=(O2_recovery_target if air_feed else float("nan")))
+         if return_streams:
+             res["_streams"] = dict(pre_in=pre_in, pre_out=pre_out.moles, anode_in=an_in.moles, anode_out=an_out.moles,

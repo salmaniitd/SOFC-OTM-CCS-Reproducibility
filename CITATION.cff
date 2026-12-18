@@ -1,0 +1,57 @@
+cff-version: 1.2.0
+message: "If you use these computational results or code, please cite the associated article and this repository release."
+title: "SOFC-OTM-CCS computational archive (frozen model V1.1.0) for: Fuel-Dependent Performance and Multi-Objective Optimization of Carbon-Capturing Solid Oxide Fuel Cell Systems Integrated with Oxygen Transport Membranes"
+type: software
+version: "v1.1.0-repro.1"
+date-released: 2026-12-18
+repository-code: "https://github.com/salmaniitd/SOFC-OTM-CCS-Reproducibility"
+abstract: >-
+  Steady-state zero-dimensional SOFC-OTM-CCS system model (frozen version V1.1.0), inputs, 900-case design screen, 60 NSGA-II
+  optimisation runs (345,600 evaluations), archive-derived Pareto fronts and knees under corrected economics, Morris, Sobol and
+  Monte Carlo analyses, independent experimental assessments and a single-command verification workflow, for methane,
+  60/40 mol% CH4/CO2 biogas and propane at a common 100 kW fresh-fuel LHV input.
+keywords:
+  - solid oxide fuel cell
+  - oxygen transport membrane
+  - carbon capture
+  - multi-objective optimization
+  - techno-economic analysis
+  - reproducibility
+authors:
+  - given-names: Mohd
+    family-names: Salman
+    affiliation: "Fuel Cell Institute, Universiti Kebangsaan Malaysia"
+  - given-names: Mustafa
+    family-names: Anwar
+    affiliation: "U.S.-Pakistan Centre for Advanced Studies in Energy, National University of Sciences & Technology"
+  - given-names: Manish Kumar
+    family-names: Singla
+    affiliation: "Saveetha School of Engineering, Saveetha Institute of Medical and Technical Sciences"
+  - given-names: Mohd Shahbudin
+    family-names: Masdar
+    affiliation: "Fuel Cell Institute, Universiti Kebangsaan Malaysia"
+  - given-names: Amin
+    family-names: Etminan
+    affiliation: "Memorial University of Newfoundland"
+  - given-names: Muhammed Ali
+    family-names: "S.A."
+    affiliation: "Fuel Cell Institute, Universiti Kebangsaan Malaysia"
+preferred-citation:
+  type: article
+  title: "Fuel-Dependent Performance and Multi-Objective Optimization of Carbon-Capturing Solid Oxide Fuel Cell Systems Integrated with Oxygen Transport Membranes"
+  journal: "Fuel"
+  status: submitted
+  year: 2026
+  authors:
+    - given-names: Mohd
+      family-names: Salman
+    - given-names: Mustafa
+      family-names: Anwar
+    - given-names: Manish Kumar
+      family-names: Singla
+    - given-names: Mohd Shahbudin
+      family-names: Masdar
+    - given-names: Amin
+      family-names: Etminan
+    - given-names: Muhammed Ali
+      family-names: "S.A."

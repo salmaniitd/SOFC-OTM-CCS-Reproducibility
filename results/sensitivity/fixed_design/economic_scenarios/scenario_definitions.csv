@@ -1,0 +1,6 @@
+parameter,base,values,applies_to,kind
+hex_cost_factor,1.0,0.5 1 1.5 2 3,all,"scenario range (engineering judgement), not a distribution"
+CO2_transport_storage_cost,15.0,0 15 30 45 60,capture,"scenario range (engineering judgement), not a distribution"
+Stack_replacement_fraction,0.6,0.3 0.6 0.8 1,all,"scenario range (engineering judgement), not a distribution"
+Replacement_fraction_of_module_CAPEX,0.8,0.5 0.8 1,OTM,"scenario range (engineering judgement), not a distribution"
+O2_supply_cost_USD_t,0.0,0 25 50 100 150 200 300,EXT,"scenario range (engineering judgement), not a distribution"

@@ -1,0 +1,8 @@
+constraint,C0,C1_C1R,C2_C4_OTM
+cell voltage 0.60 V <= V <= OCV,yes,yes,yes
+positive net power; element and energy balance,yes,yes,yes
+carbon activity aC <= aC_max at pre-reformer outlet and anode inlet; C2+ to anode < 100 ppm,yes,yes,yes
+cathode O2 utilisation <= U_O2_max; stack thermal (air flow from energy balance),yes,yes,yes
+process CO2 capture >= 0.95; dry CO2 purity >= 0.95; residual combustibles <= 1 %,no (no capture train),yes,yes
+OMR convergence,no,no,yes
+CCA objective requires a feasible fixed no-capture reference plant,n/a (is the reference),yes,yes
