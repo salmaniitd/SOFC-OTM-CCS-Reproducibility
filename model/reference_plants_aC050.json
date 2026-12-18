@@ -1,0 +1,353 @@
+{
+  "Biogas": {
+    "primary": {
+      "id": "C0_Biogas_primary_A-2026-12-15",
+      "rule": "primary",
+      "x": {
+        "T_SOFC_C": 750.3986606432937,
+        "P_sys_bar": 1.00002708052961,
+        "j_A_cm2": 0.4105819537987709,
+        "U_f": 0.8410965580259234,
+        "S_C": 1.200823782766664,
+        "T_pre_C": 693.2921131631796,
+        "r_AOGR": 0.40653943085608274
+      },
+      "extra": {
+        "aC_max_allowed": 0.5
+      },
+      "LCOE_USD_kWh": 0.13685778511026728,
+      "I_gross_t_kWh": 0.0004981074078237646,
+      "I_fossil_t_kWh": 0.0,
+      "eta_el_net": 0.6608652941535944,
+      "P_net_kW": 66.08652941535944,
+      "V_cell_V": 0.811853423311661,
+      "Supplementary_fuel_LHV_kW": 0.0,
+      "Specific_CO2_kg_kWh": 0.49810740782376456,
+      "Status": "PASS",
+      "seed": 11,
+      "LCOE_source_run": 0.13685778511026914,
+      "LCOE_rel_diff_local_vs_source": 1.3587999869710008e-14,
+      "T_SOFC_C": 750.3986606432937
+    },
+    "max_eta": {
+      "id": "C0_Biogas_max_eta_A-2026-12-15",
+      "rule": "max_eta",
+      "x": {
+        "T_SOFC_C": 707.3015245814519,
+        "P_sys_bar": 1.0000281012888637,
+        "j_A_cm2": 0.2000445801202885,
+        "U_f": 0.8993563997537394,
+        "S_C": 1.172175612426145,
+        "T_pre_C": 657.7836388393159,
+        "r_AOGR": 0.4891185367591616
+      },
+      "extra": {
+        "aC_max_allowed": 0.5
+      },
+      "LCOE_USD_kWh": 0.17336605468676428,
+      "I_gross_t_kWh": 0.0004575719617694486,
+      "I_fossil_t_kWh": 0.0,
+      "eta_el_net": 0.7194101170853594,
+      "P_net_kW": 71.94101170853594,
+      "V_cell_V": 0.8373667115193293,
+      "Supplementary_fuel_LHV_kW": 0.0,
+      "Specific_CO2_kg_kWh": 0.45757196176944853,
+      "Status": "PASS",
+      "seed": 11,
+      "LCOE_source_run": 0.1733660546867701,
+      "LCOE_rel_diff_local_vs_source": 3.3620600583044065e-14,
+      "T_SOFC_C": 707.3015245814519
+    },
+    "knee": {
+      "id": "C0_Biogas_knee_A-2026-12-15",
+      "rule": "knee",
+      "x": {
+        "T_SOFC_C": 742.8716668931742,
+        "P_sys_bar": 1.000067193025772,
+        "j_A_cm2": 0.3147630652470585,
+        "U_f": 0.8926297757351908,
+        "S_C": 1.0210091559456234,
+        "T_pre_C": 692.8172043789972,
+        "r_AOGR": 0.3937393716579241
+      },
+      "extra": {
+        "aC_max_allowed": 0.5
+      },
+      "LCOE_USD_kWh": 0.14668622651365362,
+      "I_gross_t_kWh": 0.0004759271100251561,
+      "I_fossil_t_kWh": 0.0,
+      "eta_el_net": 0.6916645252129827,
+      "P_net_kW": 69.16645252129827,
+      "V_cell_V": 0.8193458453654563,
+      "Supplementary_fuel_LHV_kW": 0.0,
+      "Specific_CO2_kg_kWh": 0.4759271100251561,
+      "Status": "PASS",
+      "seed": 11,
+      "LCOE_source_run": 0.1466862265136578,
+      "LCOE_rel_diff_local_vs_source": 2.85718163018512e-14,
+      "T_SOFC_C": 742.8716668931742
+    },
+    "seed_robustness": {
+      "LCOE_by_seed": {
+        "11": 0.13685778511026914
+      },
+      "rel_spread": 0.0,
+      "x_by_seed": {
+        "11": {
+          "T_SOFC_C": 750.3986606432937,
+          "P_sys_bar": 1.00002708052961,
+          "j_A_cm2": 0.4105819537987709,
+          "U_f": 0.8410965580259234,
+          "S_C": 1.200823782766664,
+          "T_pre_C": 693.2921131631796,
+          "r_AOGR": 0.40653943085608274
+        }
+      },
+      "polish": {
+        "11": {
+          "method": "Powell (bounded, normalised x, penalty 10*sum(max(g,0)); feasible-only accept)",
+          "n_evals": 112,
+          "wall_s": 102.05224370956421,
+          "scipy_message": "Optimization terminated successfully.",
+          "LCOE_nsga": 0.1368830303126602,
+          "LCOE_polished": 0.13685778511026914
+        }
+      }
+    },
+    "selection_rule": "Fixed no-capture reference: C0 at minimum LCOE over T_SOFC, P_sys, j, U_f, S/C, T_pre, r_AOGR with the V1.1.0 constraints; best of NSGA-II (pop 48 x 100 gen) + bounded Powell polish over two seeds; values re-simulated locally. Alternatives max_eta and knee for sensitivity."
+  },
+  "Methane": {
+    "primary": {
+      "id": "C0_Methane_primary_A-2026-12-15",
+      "rule": "primary",
+      "x": {
+        "T_SOFC_C": 749.7681761029913,
+        "P_sys_bar": 1.00039980409758,
+        "j_A_cm2": 0.4072492362400524,
+        "U_f": 0.8146790631903881,
+        "S_C": 1.2967926826627871,
+        "T_pre_C": 657.9386808832334,
+        "r_AOGR": 0.542748082700457
+      },
+      "extra": {
+        "aC_max_allowed": 0.5
+      },
+      "LCOE_USD_kWh": 0.14411652504195757,
+      "I_gross_t_kWh": 0.000293267554455926,
+      "I_fossil_t_kWh": 0.000293267554455926,
+      "eta_el_net": 0.6734795230494868,
+      "P_net_kW": 67.34795230494868,
+      "V_cell_V": 0.8184915177193284,
+      "Supplementary_fuel_LHV_kW": 0.0,
+      "Specific_CO2_kg_kWh": 0.29326755445592606,
+      "Status": "PASS",
+      "seed": 11,
+      "LCOE_source_run": 0.14411652504195752,
+      "LCOE_rel_diff_local_vs_source": 3.851824155147824e-16,
+      "T_SOFC_C": 749.7681761029913
+    },
+    "max_eta": {
+      "id": "C0_Methane_max_eta_A-2026-12-15",
+      "rule": "max_eta",
+      "x": {
+        "T_SOFC_C": 702.6179031890703,
+        "P_sys_bar": 1.0000159048860893,
+        "j_A_cm2": 0.2000944514463478,
+        "U_f": 0.8953880147520712,
+        "S_C": 1.775614166487107,
+        "T_pre_C": 649.4761658836567,
+        "r_AOGR": 0.5358608142356523
+      },
+      "extra": {
+        "aC_max_allowed": 0.5
+      },
+      "LCOE_USD_kWh": 0.1797464710150572,
+      "I_gross_t_kWh": 0.00027044527879983165,
+      "I_fossil_t_kWh": 0.00027044527879983165,
+      "eta_el_net": 0.7303129623018932,
+      "P_net_kW": 73.03129623018933,
+      "V_cell_V": 0.8455359237636002,
+      "Supplementary_fuel_LHV_kW": 0.0,
+      "Specific_CO2_kg_kWh": 0.27044527879983166,
+      "Status": "PASS",
+      "seed": 11,
+      "LCOE_source_run": 0.1797464710150571,
+      "LCOE_rel_diff_local_vs_source": 4.632454054684145e-16,
+      "T_SOFC_C": 702.6179031890703
+    },
+    "knee": {
+      "id": "C0_Methane_knee_A-2026-12-15",
+      "rule": "knee",
+      "x": {
+        "T_SOFC_C": 734.4723176574801,
+        "P_sys_bar": 1.0001273677987048,
+        "j_A_cm2": 0.3105289068320363,
+        "U_f": 0.8795973700319736,
+        "S_C": 1.7414851711839194,
+        "T_pre_C": 667.9688998179274,
+        "r_AOGR": 0.5087293548394289
+      },
+      "extra": {
+        "aC_max_allowed": 0.5
+      },
+      "LCOE_USD_kWh": 0.15405627810487374,
+      "I_gross_t_kWh": 0.000280657419367982,
+      "I_fossil_t_kWh": 0.000280657419367982,
+      "eta_el_net": 0.7037394313168076,
+      "P_net_kW": 70.37394313168076,
+      "V_cell_V": 0.8267488752851575,
+      "Supplementary_fuel_LHV_kW": 0.0,
+      "Specific_CO2_kg_kWh": 0.28065741936798205,
+      "Status": "PASS",
+      "seed": 11,
+      "LCOE_source_run": 0.1540562781048788,
+      "LCOE_rel_diff_local_vs_source": 3.279006103604217e-14,
+      "T_SOFC_C": 734.4723176574801
+    },
+    "seed_robustness": {
+      "LCOE_by_seed": {
+        "11": 0.14411652504195752
+      },
+      "rel_spread": 0.0,
+      "x_by_seed": {
+        "11": {
+          "T_SOFC_C": 749.7681761029913,
+          "P_sys_bar": 1.00039980409758,
+          "j_A_cm2": 0.4072492362400524,
+          "U_f": 0.8146790631903881,
+          "S_C": 1.2967926826627871,
+          "T_pre_C": 657.9386808832334,
+          "r_AOGR": 0.542748082700457
+        }
+      },
+      "polish": {
+        "11": {
+          "method": "Powell (bounded, normalised x, penalty 10*sum(max(g,0)); feasible-only accept)",
+          "n_evals": 400,
+          "wall_s": 234.99192786216736,
+          "scipy_message": "Maximum number of function evaluations has been exceeded.",
+          "LCOE_nsga": 0.1441629289373736,
+          "LCOE_polished": 0.14411652504195752
+        }
+      }
+    },
+    "selection_rule": "Fixed no-capture reference: C0 at minimum LCOE over T_SOFC, P_sys, j, U_f, S/C, T_pre, r_AOGR with the V1.1.0 constraints; best of NSGA-II (pop 48 x 100 gen) + bounded Powell polish over two seeds; values re-simulated locally. Alternatives max_eta and knee for sensitivity."
+  },
+  "Propane": {
+    "primary": {
+      "id": "C0_Propane_primary_A-2026-12-15",
+      "rule": "primary",
+      "x": {
+        "T_SOFC_C": 753.9787347470469,
+        "P_sys_bar": 1.000005552820348,
+        "j_A_cm2": 0.4147447434816677,
+        "U_f": 0.8529116602979604,
+        "S_C": 1.4376597037902268,
+        "T_pre_C": 676.7343954132155,
+        "r_AOGR": 0.5765115211460128
+      },
+      "extra": {
+        "aC_max_allowed": 0.5
+      },
+      "LCOE_USD_kWh": 0.21196175194378464,
+      "I_gross_t_kWh": 0.00034961105580985267,
+      "I_fossil_t_kWh": 0.00034961105580985267,
+      "eta_el_net": 0.6651526333537114,
+      "P_net_kW": 66.51526333537115,
+      "V_cell_V": 0.8035194507877823,
+      "Supplementary_fuel_LHV_kW": 0.0,
+      "Specific_CO2_kg_kWh": 0.34961105580985263,
+      "Status": "PASS",
+      "seed": 11,
+      "LCOE_source_run": 0.21196175194379088,
+      "LCOE_rel_diff_local_vs_source": 2.9462884016794634e-14,
+      "T_SOFC_C": 753.9787347470469
+    },
+    "max_eta": {
+      "id": "C0_Propane_max_eta_A-2026-12-15",
+      "rule": "max_eta",
+      "x": {
+        "T_SOFC_C": 718.5153601237215,
+        "P_sys_bar": 1.000049886871704,
+        "j_A_cm2": 0.2000017590345779,
+        "U_f": 0.8770576004390015,
+        "S_C": 1.6949979655771994,
+        "T_pre_C": 669.6266259900146,
+        "r_AOGR": 0.5862106041388787
+      },
+      "extra": {
+        "aC_max_allowed": 0.5
+      },
+      "LCOE_USD_kWh": 0.24233547555896698,
+      "I_gross_t_kWh": 0.0003249687838258144,
+      "I_fossil_t_kWh": 0.0003249687838258144,
+      "eta_el_net": 0.7155909305619352,
+      "P_net_kW": 71.55909305619352,
+      "V_cell_V": 0.8486985894004142,
+      "Supplementary_fuel_LHV_kW": 0.0,
+      "Specific_CO2_kg_kWh": 0.3249687838258144,
+      "Status": "PASS",
+      "seed": 11,
+      "LCOE_source_run": 0.2423354755589638,
+      "LCOE_rel_diff_local_vs_source": 1.3171374056707974e-14,
+      "T_SOFC_C": 718.5153601237215
+    },
+    "knee": {
+      "id": "C0_Propane_knee_A-2026-12-15",
+      "rule": "knee",
+      "x": {
+        "T_SOFC_C": 724.3141033257351,
+        "P_sys_bar": 1.0000000375367404,
+        "j_A_cm2": 0.2755544730608815,
+        "U_f": 0.8697509124331112,
+        "S_C": 1.1950987684427203,
+        "T_pre_C": 675.1477613979428,
+        "r_AOGR": 0.5767737742810258
+      },
+      "extra": {
+        "aC_max_allowed": 0.5
+      },
+      "LCOE_USD_kWh": 0.22345607283182414,
+      "I_gross_t_kWh": 0.00033298877969676846,
+      "I_fossil_t_kWh": 0.00033298877969676846,
+      "eta_el_net": 0.6983560065695259,
+      "P_net_kW": 69.8356006569526,
+      "V_cell_V": 0.8337207956203156,
+      "Supplementary_fuel_LHV_kW": 0.0,
+      "Specific_CO2_kg_kWh": 0.3329887796967685,
+      "Status": "PASS",
+      "seed": 11,
+      "LCOE_source_run": 0.2234560728318536,
+      "LCOE_rel_diff_local_vs_source": 1.317872696632498e-13,
+      "T_SOFC_C": 724.3141033257351
+    },
+    "seed_robustness": {
+      "LCOE_by_seed": {
+        "11": 0.21196175194379088
+      },
+      "rel_spread": 0.0,
+      "x_by_seed": {
+        "11": {
+          "T_SOFC_C": 753.9787347470469,
+          "P_sys_bar": 1.000005552820348,
+          "j_A_cm2": 0.4147447434816677,
+          "U_f": 0.8529116602979604,
+          "S_C": 1.4376597037902268,
+          "T_pre_C": 676.7343954132155,
+          "r_AOGR": 0.5765115211460128
+        }
+      },
+      "polish": {
+        "11": {
+          "method": "Powell (bounded, normalised x, penalty 10*sum(max(g,0)); feasible-only accept)",
+          "n_evals": 104,
+          "wall_s": 72.63078594207764,
+          "scipy_message": "Optimization terminated successfully.",
+          "LCOE_nsga": 0.2119626074108525,
+          "LCOE_polished": 0.21196175194379088
+        }
+      }
+    },
+    "selection_rule": "Fixed no-capture reference: C0 at minimum LCOE over T_SOFC, P_sys, j, U_f, S/C, T_pre, r_AOGR with the V1.1.0 constraints; best of NSGA-II (pop 48 x 100 gen) + bounded Powell polish over two seeds; values re-simulated locally. Alternatives max_eta and knee for sensitivity."
+  }
+}
