@@ -64,8 +64,9 @@ therefore change:
 - solver iteration counts (`OMR_evals`, `AOGR_iterations`);
 - near-zero closure residuals, at the 10⁻¹² level in absolute terms.
 
-Physical outputs change by at most about 10⁻¹⁰ relative. `reproduce.py baseline` and `knees` exclude the counters from the
-comparison and judge residuals in absolute terms.
+Physical outputs change by at most about 10⁻¹⁰ relative. Between Windows and Linux, the same residuals differ by about 10⁻¹¹ %
+in absolute terms. `reproduce.py baseline` and `knees` exclude the counters from the comparison and judge the residuals (element,
+mass and energy balance errors) in absolute terms.
 
 **Re-running campaigns.** Re-running a campaign on another platform can produce a different trajectory, because tiny
 floating-point differences can change selection ties. Re-deriving the published fronts from the archived evaluations is exact
